@@ -1,0 +1,280 @@
+{
+  "states": [
+    "released",
+    "seed1",
+    "seed2",
+    "seed3",
+    "seed4",
+    "seed5",
+    "mean"
+  ],
+  "metrics": [
+    "directed_pp",
+    "random_expected_pp",
+    "directed_minus_random_pp"
+  ],
+  "draws_per_design": 2000,
+  "policy_calibration_sources": 4500,
+  "test_sources": 36000,
+  "classes": 900,
+  "release": "v1.3.0",
+  "source_sha256": {
+    "analysis/acquisition_inputs.py": "0f26499816cf53dbb3e479d3038868aabaeb95b9235be509a304e7e3a465e9bb",
+    "analysis/capture_policies.py": "16cb3d0ff90262ed21a5081ef3c58c418b74dec6a8c7d56a9a5d0deb4f4379b1",
+    "extensions/adapted_continuation/replay.py": "19dac219b632e10e0412c13dc0848a2fe9d790ac0873af07fac6174cbdf13bdf",
+    "extensions/adapted_continuation/inputs/scores.npz": "b7d8b005d98e10e01bbb6af58a569d28545fc2d0a6f8f77cb4b07825e7b0ce31"
+  },
+  "max_absolute_error_vs_published_directed_draws_pp": {
+    "within": 7.216449660063518e-15,
+    "class": 7.271960811294775e-15
+  },
+  "python": "3.12.3",
+  "numpy": "2.4.6",
+  "estimates": {
+    "released": {
+      "point": {
+        "directed_pp": -1.2222222222222223,
+        "random_expected_pp": -0.808619212962963,
+        "directed_minus_random_pp": -0.4136030092592593
+      },
+      "within": {
+        "directed_pp": [
+          -1.488888888888889,
+          -0.9805555555555555
+        ],
+        "random_expected_pp": [
+          -0.9430568634259259,
+          -0.6919478298611111
+        ],
+        "directed_minus_random_pp": [
+          -0.6010927951388889,
+          -0.2230760358796296
+        ]
+      },
+      "class": {
+        "directed_pp": [
+          -1.5361111111111112,
+          -0.9110416666666671
+        ],
+        "random_expected_pp": [
+          -0.9935492746913581,
+          -0.6351937480709878
+        ],
+        "directed_minus_random_pp": [
+          -0.6070985763888889,
+          -0.2150981365740742
+        ]
+      }
+    },
+    "seed1": {
+      "point": {
+        "directed_pp": 0.42777777777777776,
+        "random_expected_pp": 0.2421391975308642,
+        "directed_minus_random_pp": 0.18563858024691357
+      },
+      "within": {
+        "directed_pp": [
+          0.15,
+          0.6611805555555551
+        ],
+        "random_expected_pp": [
+          0.12454836226851851,
+          0.3463959374999999
+        ],
+        "directed_minus_random_pp": [
+          -0.030627517361111103,
+          0.35958012731481453
+        ]
+      },
+      "class": {
+        "directed_pp": [
+          0.09722222222222222,
+          0.6944444444444444
+        ],
+        "random_expected_pp": [
+          0.0751458275462963,
+          0.3781686786265432
+        ],
+        "directed_minus_random_pp": [
+          -0.056948207947530874,
+          0.38564046103395055
+        ]
+      }
+    },
+    "seed2": {
+      "point": {
+        "directed_pp": 0.29444444444444445,
+        "random_expected_pp": 0.1666701388888889,
+        "directed_minus_random_pp": 0.12777430555555555
+      },
+      "within": {
+        "directed_pp": [
+          0.008263888888888894,
+          0.5083333333333333
+        ],
+        "random_expected_pp": [
+          0.053524606481481475,
+          0.2692225810185185
+        ],
+        "directed_minus_random_pp": [
+          -0.09232486111111111,
+          0.29864850115740715
+        ]
+      },
+      "class": {
+        "directed_pp": [
+          -0.016736111111111108,
+          0.5388888888888889
+        ],
+        "random_expected_pp": [
+          0.01831562114197531,
+          0.3058860243055554
+        ],
+        "directed_minus_random_pp": [
+          -0.1028179398148148,
+          0.3148859722222221
+        ]
+      }
+    },
+    "seed3": {
+      "point": {
+        "directed_pp": 0.25277777777777777,
+        "random_expected_pp": 0.17287021604938274,
+        "directed_minus_random_pp": 0.07990756172839503
+      },
+      "within": {
+        "directed_pp": [
+          0.005555555555555556,
+          0.5084027777777773
+        ],
+        "random_expected_pp": [
+          0.06089734182098766,
+          0.28987050925925917
+        ],
+        "directed_minus_random_pp": [
+          -0.11260202546296295,
+          0.27714884066358025
+        ]
+      },
+      "class": {
+        "directed_pp": [
+          -0.03333333333333333,
+          0.5195138888888885
+        ],
+        "random_expected_pp": [
+          0.01008798611111111,
+          0.3339523090277777
+        ],
+        "directed_minus_random_pp": [
+          -0.1181799247685185,
+          0.2754748186728394
+        ]
+      }
+    },
+    "seed4": {
+      "point": {
+        "directed_pp": 0.3194444444444444,
+        "random_expected_pp": 0.254504012345679,
+        "directed_minus_random_pp": 0.06494043209876543
+      },
+      "within": {
+        "directed_pp": [
+          0.08888888888888889,
+          0.6055555555555555
+        ],
+        "random_expected_pp": [
+          0.13322794560185183,
+          0.357264805169753
+        ],
+        "directed_minus_random_pp": [
+          -0.10749502314814814,
+          0.30201470100308625
+        ]
+      },
+      "class": {
+        "directed_pp": [
+          0.058333333333333334,
+          0.6306249999999995
+        ],
+        "random_expected_pp": [
+          0.09360572337962964,
+          0.39149763888888856
+        ],
+        "directed_minus_random_pp": [
+          -0.10946528742283951,
+          0.316838136574074
+        ]
+      }
+    },
+    "seed5": {
+      "point": {
+        "directed_pp": 0.3416666666666667,
+        "random_expected_pp": 0.267548225308642,
+        "directed_minus_random_pp": 0.0741184413580247
+      },
+      "within": {
+        "directed_pp": [
+          0.08055555555555556,
+          0.600069444444444
+        ],
+        "random_expected_pp": [
+          0.15306188464506174,
+          0.38433596450617286
+        ],
+        "directed_minus_random_pp": [
+          -0.1265548611111111,
+          0.26320997106481475
+        ]
+      },
+      "class": {
+        "directed_pp": [
+          0.036041666666666666,
+          0.6167361111111107
+        ],
+        "random_expected_pp": [
+          0.10330367476851852,
+          0.4308746180555555
+        ],
+        "directed_minus_random_pp": [
+          -0.14461980902777777,
+          0.26516695987654315
+        ]
+      }
+    },
+    "mean": {
+      "point": {
+        "directed_pp": 0.3272222222222222,
+        "random_expected_pp": 0.22074635802469134,
+        "directed_minus_random_pp": 0.10647586419753086
+      },
+      "within": {
+        "directed_pp": [
+          0.10441666666666667,
+          0.541722222222222
+        ],
+        "random_expected_pp": [
+          0.11772279166666665,
+          0.31771666087962963
+        ],
+        "directed_minus_random_pp": [
+          -0.06238308564814813,
+          0.2679500034722221
+        ]
+      },
+      "class": {
+        "directed_pp": [
+          0.06444444444444444,
+          0.5694583333333332
+        ],
+        "random_expected_pp": [
+          0.06638723032407406,
+          0.3559919448302468
+        ],
+        "directed_minus_random_pp": [
+          -0.0734596512345679,
+          0.2779457723765431
+        ]
+      }
+    }
+  }
+}

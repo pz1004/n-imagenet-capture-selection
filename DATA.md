@@ -112,6 +112,10 @@ The source IDs in all three extensions join to `data/source_index.csv`. The adap
 
 The [v1.3.0 results ZIP](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.3.0/capture-selection-results-v1.3.0.zip) collects the three extensions’ numerical summaries. Per-source files and the replay programs accompany the tagged repository. The [N-ImageNet project](https://82magnolia.github.io/n_imagenet/) distributes the raw event recordings and pretrained classifiers.
 
+## Directed versus random requests
+
+The [v1.4.0 analysis](extensions/request_allocation/README.md) reuses the chronological [scores](extensions/adapted_continuation/inputs/scores.npz) and [per-source decisions](extensions/adapted_continuation/results/decisions.csv.gz). Its [results](extensions/request_allocation/results/allocation.json) give the directed and expected uniform horizontal-minus-continuation contrasts, their paired difference, and two percentile intervals for each metric. Each [within-class](extensions/request_allocation/results/bootstrap_within.npy) and [whole-class](extensions/request_allocation/results/bootstrap_class.npy) draw array has axes for 2,000 draws, seven state summaries and three metrics, in the order listed in the results file. The seven summaries comprise the released model, five individual adaptations and their five-run mean. The [verification record](extensions/request_allocation/results/verification.json) includes file hashes and checks using the archived decisions and independent fits. The numerical summaries are also available in the [v1.4.0 results ZIP](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.4.0/capture-selection-results-v1.4.0.zip).
+
 ## File integrity
 
 `data_manifest.csv` lists the relative path, size in bytes and SHA-256 digest of each released data, table and provenance file, including the extension measurements and results. On Linux, run the following in the repository root to check every digest.

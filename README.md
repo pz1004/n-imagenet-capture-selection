@@ -4,6 +4,10 @@ When does a second physical scan improve recognition, and can the first scan ide
 
 The Mini N-ImageNet pilot used 100 classes. The confirmation used the remaining 900 classes, with 9,000 images for cutoff calibration and selector fitting and 36,000 for evaluation. With Event Histogram and up to 30,000 events per capture, confidence ranked the correct scan higher in 75.61% of vertical-only successes and 68.33% of horizontal-only successes. The equally weighted mean was 71.97%. Across all 36,000 images, selecting the more confident scan corrected 2,015 errors and lost 1,875 correct predictions relative to always using the vertical scan. Accuracy rose from 37.08% to 37.47%.
 
+## Directed versus random requests in v1.4.0
+
+Would the choice between continuing a vertical scan and switching to horizontal change if the same number of extra scans were allocated at random? On the 36,000 evaluation photographs, confidence targeting widened the released Event Histogram classifier's advantage for continuation by 0.41 percentage points. After trajectory-specific adaptation, horizontal led under either allocation. Targeting shifted horizontal minus continuation by a further +0.11 points, with a whole-class 95% interval of −0.07 to +0.28. The comparison uses the exact random expectation at each state's observed workload. [Methods, results and replay commands](extensions/request_allocation/README.md) · [v1.4.0 numerical summary](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.4.0/capture-selection-results-v1.4.0.zip)
+
 ## Adapted continuation, DiST and fusion in v1.3.0
 
 These three retrospective analyses use the same 36,000 evaluation photographs. The [release](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.3.0) includes a [numerical summary](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.3.0/capture-selection-results-v1.3.0.zip) and a separate [fusion logits download](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.3.0/fusion-transfer-logits.zip). Each analysis directory gives the replay commands and identifies its calibration data.

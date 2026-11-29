@@ -290,3 +290,13 @@
 !/extensions/fusion/results/point.json
 !/extensions/fusion/results/verification.json
 !/extensions/fusion/verify.py
+
+!/extensions/request_allocation/
+!/extensions/request_allocation/results/
+!/extensions/request_allocation/README.md
+!/extensions/request_allocation/replay.py
+!/extensions/request_allocation/results/allocation.json
+!/extensions/request_allocation/results/bootstrap_class.npy
+!/extensions/request_allocation/results/bootstrap_within.npy
+!/extensions/request_allocation/results/verification.json
+!/extensions/request_allocation/verify.py
