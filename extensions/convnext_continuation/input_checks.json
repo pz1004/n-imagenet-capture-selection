@@ -1,0 +1,23 @@
+{
+  "utc": "2026-11-30T14:47:18.106518+00:00",
+  "archive_files_sha256": {
+    "extracted_val_mode_3.zip": "fb10f2db81f4a9ae0147997bb51e6625786d437363173744607c7cca7fdf3615",
+    "extracted_val_mode_7.zip": "14ec6980bcc9f5592389448fd10e63690e93fa04a52b8ac59107f1737b3053ff",
+    "extracted_val_mode_6.zip": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11"
+  },
+  "checkpoint_sha256": "675d87cb751fb5ee00b7f5f5a1653ead89d99bd2df5cf08eb1070ae74bbe3102",
+  "original_condition": {
+    "correct": 26163,
+    "n": 50000,
+    "measured_pct": 52.326,
+    "published_pct": 52.42,
+    "tolerance_pp": 1.0,
+    "passed": true,
+    "finished_utc": "2026-11-30T07:01:11.611167+00:00",
+    "checkpoint_sha256": "675d87cb751fb5ee00b7f5f5a1653ead89d99bd2df5cf08eb1070ae74bbe3102"
+  },
+  "original_logits_sha256": "aab1c7d460a29a6b0e3ef492a7f83e2c345d6a5f75deec6c356f9fb9e11f487b",
+  "original_rows_recomputed": 50000,
+  "state_load": "strict",
+  "upstream_commit": "4e18791efe2a547d9b1c2fab8e272df0777f491e"
+}

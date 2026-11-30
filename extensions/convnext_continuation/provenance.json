@@ -1,0 +1,9 @@
+{
+  "frozen_utc": "2026-11-30T14:45:55.919457+00:00",
+  "protocol_sha256": "a74e90862f9e040ea23b57e634a6e2cd68b58fd3d16d1be18691d80561f3371f",
+  "previous_data_version": "v1.6.0",
+  "source_index_sha256": "f22c7aecb76f22fefdf2f24086a5700ff2a2b5a879acc4976f66b01551ad0cbd",
+  "class_map_sha256": "8e51451f7d596d33b4a6d06de7c91a2493efff1b6feb75d4f745a0c7499dd346",
+  "prior_model_provenance_sha256": "df0b7bad215aa646b0769dd13143ff0b21208f3c28bba1f39a816170631f7b04",
+  "ordered_request_ids_sha256": "86f3844747af60e83c8d74aa34e7a206c75fd4a348daf43b6876afefb3dc96f0"
+}

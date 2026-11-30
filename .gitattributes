@@ -14,3 +14,5 @@ extensions/variant5/PROTOCOL.md -text -eol
 extensions/convnext/PROTOCOL.md -text -eol
 extensions/reference_continuation/PROTOCOL.md -text -eol
 extensions/square_budgets/PROTOCOL.md -text -eol
+extensions/convnext_continuation/PROTOCOL.md -text -eol
+extensions/window_placement/PROTOCOL.md -text -eol

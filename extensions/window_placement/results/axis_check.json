@@ -1,0 +1,50 @@
+{
+  "calibration_sources_sha256": "8912438ee619c6d39df1edaf5eb06dcd1613d50aeadb5f5c019695110d65e039",
+  "archive_inventory": {
+    "vertical": {
+      "recording_members": 50000,
+      "other_files_by_suffix": {}
+    },
+    "horizontal": {
+      "recording_members": 50000,
+      "other_files_by_suffix": {}
+    },
+    "square": {
+      "recording_members": 50000,
+      "other_files_by_suffix": {},
+      "inspected_npz_schema": true
+    }
+  },
+  "npz_keys": [
+    "event_data"
+  ],
+  "event_fields": [
+    "x",
+    "y",
+    "t",
+    "p"
+  ],
+  "known_axis_gate_passed": false,
+  "by_recording": {
+    "vertical": {
+      "n": 900,
+      "counts": {
+        "vertical": 773,
+        "ambiguous": 96,
+        "horizontal": 31
+      },
+      "coverage": 0.8933333333333333,
+      "agreement_given_decisive": 0.9614427860696517
+    },
+    "horizontal": {
+      "n": 900,
+      "counts": {
+        "horizontal": 500,
+        "ambiguous": 286,
+        "vertical": 114
+      },
+      "coverage": 0.6822222222222222,
+      "agreement_given_decisive": 0.8143322475570033
+    }
+  }
+}

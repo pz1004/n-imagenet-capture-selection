@@ -1,6 +1,12 @@
 # Data guide
 
-The study tables contain predictions and measurements for physical event-camera scans of ImageNet validation photographs. Kim et al. released the N-ImageNet recordings and ResNet-34 checkpoints. Kihara et al. released the two-channel ConvNeXt-Base event classifier used in the independent replication. The whole-image gradient measurements use the ILSVRC 2012 source photographs. [N-ImageNet project](https://82magnolia.github.io/n_imagenet/) · [ConvNeXt-Base event teacher](https://github.com/snskysk/event2rgb-distillation/tree/4e18791efe2a547d9b1c2fab8e272df0777f491e) · [ImageNet downloads](https://www.image-net.org/challenges/LSVRC/2012/2012-downloads.php)
+The study tables contain predictions and measurements for physical event-camera scans of ImageNet validation photographs. Kim et al. released the N-ImageNet recordings and ResNet-34 checkpoints. Yasuki et al. released the two-channel ConvNeXt-Base event classifier used in the independent replication. The whole-image gradient measurements use the ILSVRC 2012 source photographs. [N-ImageNet project](https://82magnolia.github.io/n_imagenet/) · [ConvNeXt-Base event teacher](https://github.com/snskysk/event2rgb-distillation/tree/4e18791efe2a547d9b1c2fab8e272df0777f491e) · [ImageNet downloads](https://www.image-net.org/challenges/LSVRC/2012/2012-downloads.php)
+
+## Chronological ConvNeXt and window placement
+
+The [chronological ConvNeXt comparison](extensions/convnext_continuation/) includes per-photograph outcomes, ordered requests, window completion, paired counts and both within-class and whole-class bootstrap draws, including comparisons with Event Histogram. Four source-indexed prediction tables and logit arrays are in the [chronological logits ZIP](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.7.0/convnext-continuation-logits.zip).
+
+The [window-placement and score analysis](extensions/window_placement/) uses the earlier two Histogram request lists and follow-up conventions, together with both classifiers’ first-scan score tables. It adds the crossed comparisons, paired margin-minus-MSP intervals and calibration-only motion-axis records. The [cumulative result ZIP](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.7.0/capture-selection-results-v1.7.0.zip) collects these results and the numerical payload of v1.6.0. The [tagged source](https://github.com/pz1004/n-imagenet-capture-selection/tree/v1.7.0) includes CPU replay and raw-regeneration instructions.
 
 ## Matching images and scans
 

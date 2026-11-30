@@ -1,0 +1,88 @@
+{
+  "verified_utc": "2026-11-30T14:55:00.455538+00:00",
+  "public_regenerator_sha256": "c791efec789d9af7aaefa51bd09c970222e2f5c7ca41d0a8c05046e3ad4232f2",
+  "protocol_frozen_before_first": true,
+  "requests_sealed_before_followups": true,
+  "all_36000_window_bounds_matched_histogram": true,
+  "valid_windows": {
+    "first": 36000,
+    "continue": 35616,
+    "horizontal": 35790,
+    "square": 35963
+  },
+  "raw_first_smoke": {
+    "mode": "first",
+    "source_id": "n01860187/ILSVRC2012_val_00010035",
+    "metadata_exact": true,
+    "compared_class_logits": 1000,
+    "max_abs": 0.0
+  },
+  "raw_continuation_smokes": {
+    "complete": {
+      "source_id": "n03297495/ILSVRC2012_val_00037578",
+      "all_fields_identical": true,
+      "logits_identical_including_missing": true,
+      "raw_events": 137765,
+      "max_logit_error": 0
+    },
+    "incomplete": {
+      "source_id": "n03787032/ILSVRC2012_val_00010755",
+      "all_fields_identical": true,
+      "logits_identical_including_missing": true,
+      "raw_events": 54378,
+      "max_logit_error": null
+    },
+    "utc": "2026-11-30T14:51:56.408031+00:00",
+    "regenerator_sha256": "c791efec789d9af7aaefa51bd09c970222e2f5c7ca41d0a8c05046e3ad4232f2"
+  },
+  "verified_1000_class_rows": 144000,
+  "quotas_and_paired_source_counts_verified": true,
+  "replicate_draws_verified": {
+    "within_class": 2000,
+    "whole_class": 2000
+  },
+  "separate_replay": {
+    "utc": "2026-11-30T14:54:20.408156+00:00",
+    "source_count": 36000,
+    "classes": 900,
+    "original_condition_correct": 26163,
+    "original_condition_n": 50000,
+    "chronological_source_window_checks": {
+      "first": {
+        "rows": 36000,
+        "complete_recordings": 36000,
+        "all_boundaries_and_timestamps_match_histogram_recordings": true,
+        "maximum_calibration_tensor_discrepancy": 0.0,
+        "maximum_calibration_gpu_logit_discrepancy": 0.0044918060302734375
+      },
+      "continue": {
+        "rows": 36000,
+        "complete_recordings": 35616,
+        "all_boundaries_and_timestamps_match_histogram_recordings": true,
+        "maximum_calibration_tensor_discrepancy": 0.0,
+        "maximum_calibration_gpu_logit_discrepancy": 0.004872322082519531
+      },
+      "horizontal": {
+        "rows": 36000,
+        "complete_recordings": 35790,
+        "all_boundaries_and_timestamps_match_histogram_recordings": true,
+        "maximum_calibration_tensor_discrepancy": 0.0,
+        "maximum_calibration_gpu_logit_discrepancy": 0.0035753250122070312
+      },
+      "square": {
+        "rows": 36000,
+        "complete_recordings": 35963,
+        "all_boundaries_and_timestamps_match_histogram_recordings": true,
+        "maximum_calibration_tensor_discrepancy": 0.0,
+        "maximum_calibration_gpu_logit_discrepancy": 0.004275798797607422
+      }
+    },
+    "request_mask_sha256": "86f3844747af60e83c8d74aa34e7a206c75fd4a348daf43b6876afefb3dc96f0",
+    "protocol_sha256": "a74e90862f9e040ea23b57e634a6e2cd68b58fd3d16d1be18691d80561f3371f",
+    "comparison_sha256": "ac1f500f1771f75ce02c0c0ee9a821b8fd11876fdf2a17aa288a49efdd63a62f",
+    "both_resampling_designs_verified": true,
+    "n_draws_each_design": 2000,
+    "verified_saved_rows_and_logits": 144000,
+    "replication_result": "Verified both models, both request lists, and all 4,000 paired bootstrap draws and model differences."
+  }
+}
