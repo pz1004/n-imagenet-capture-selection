@@ -1,0 +1,17 @@
+{
+  "utc_verified": "2026-11-30T08:35:43.269627+00:00",
+  "source_rows_recomputed": 81000,
+  "source_path_logit_vectors": 162000,
+  "rows_per_path": [
+    9000,
+    36000,
+    36000
+  ],
+  "curve_points": 1111,
+  "draws_reproduced": 4000,
+  "contrasts_per_draw": 3,
+  "independent_calibration_refits": 103,
+  "both_quota_endpoints_and_bound_checked": true,
+  "archive_input_hashes_verified": true,
+  "verification_sha256": "a27a23b391aa0351fd231cc9b3262d8b256cb068c3f8577ee9c06dc672922fa4"
+}

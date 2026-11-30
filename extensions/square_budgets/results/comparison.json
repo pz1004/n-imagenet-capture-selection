@@ -1,0 +1,180 @@
+{
+  "utc_finished": "2026-11-30T08:34:05.432672+00:00",
+  "protocol_sha256": "2c29046073afb251ef1d7a06c753e927496f585df851667eeacbfec410cecf31",
+  "n_test": 36000,
+  "draws_per_design": 2000,
+  "draw_columns": [
+    "histogram_entropy_minus_msp",
+    "histogram_ridge_minus_msp",
+    "convnext_entropy_minus_msp"
+  ],
+  "checks": {
+    "histogram": {
+      "mask_exactly_reproduced": true,
+      "rescues_losses": [
+        1379,
+        798
+      ]
+    },
+    "convnext": {
+      "mask_exactly_reproduced": true,
+      "rescues_losses": [
+        1514,
+        913
+      ]
+    }
+  },
+  "at_30_percent": [
+    {
+      "model": "histogram",
+      "policy": "msp",
+      "budget_pct": 30,
+      "requests": 10800,
+      "accuracy_pct": 38.69722222222222,
+      "gain_pp": 1.613888888888889,
+      "corrections": 1379,
+      "losses": 798
+    },
+    {
+      "model": "histogram",
+      "policy": "entropy",
+      "budget_pct": 30,
+      "requests": 10800,
+      "accuracy_pct": 38.19722222222222,
+      "gain_pp": 1.113888888888889,
+      "corrections": 1232,
+      "losses": 831
+    },
+    {
+      "model": "histogram",
+      "policy": "margin",
+      "budget_pct": 30,
+      "requests": 10800,
+      "accuracy_pct": 38.897222222222226,
+      "gain_pp": 1.8138888888888889,
+      "corrections": 1534,
+      "losses": 881
+    },
+    {
+      "model": "histogram",
+      "policy": "ridge",
+      "budget_pct": 30,
+      "requests": 10800,
+      "accuracy_pct": 38.84166666666667,
+      "gain_pp": 1.7583333333333333,
+      "corrections": 1449,
+      "losses": 816
+    },
+    {
+      "model": "histogram",
+      "policy": "oracle",
+      "budget_pct": 30,
+      "requests": 10800,
+      "accuracy_pct": 47.888888888888886,
+      "gain_pp": 10.805555555555555,
+      "corrections": 3890,
+      "losses": 0
+    },
+    {
+      "model": "histogram",
+      "policy": "uniform",
+      "budget_pct": 30,
+      "requests": 10800,
+      "accuracy_pct": 36.37916666666667,
+      "gain_pp": -0.7041666666666667,
+      "corrections": 1167.0,
+      "losses": 1420.5
+    },
+    {
+      "model": "convnext",
+      "policy": "msp",
+      "budget_pct": 30,
+      "requests": 10800,
+      "accuracy_pct": 47.23888888888889,
+      "gain_pp": 1.6694444444444445,
+      "corrections": 1514,
+      "losses": 913
+    },
+    {
+      "model": "convnext",
+      "policy": "entropy",
+      "budget_pct": 30,
+      "requests": 10800,
+      "accuracy_pct": 47.01111111111111,
+      "gain_pp": 1.4416666666666667,
+      "corrections": 1345,
+      "losses": 826
+    },
+    {
+      "model": "convnext",
+      "policy": "margin",
+      "budget_pct": 30,
+      "requests": 10800,
+      "accuracy_pct": 47.19722222222222,
+      "gain_pp": 1.6277777777777778,
+      "corrections": 1583,
+      "losses": 997
+    },
+    {
+      "model": "convnext",
+      "policy": "oracle",
+      "budget_pct": 30,
+      "requests": 10800,
+      "accuracy_pct": 54.80277777777778,
+      "gain_pp": 9.233333333333333,
+      "corrections": 3324,
+      "losses": 0
+    },
+    {
+      "model": "convnext",
+      "policy": "uniform",
+      "budget_pct": 30,
+      "requests": 10800,
+      "accuracy_pct": 45.19027777777778,
+      "gain_pp": -0.37916666666666665,
+      "corrections": 997.2,
+      "losses": 1133.7
+    }
+  ],
+  "contrasts": {
+    "histogram_entropy_minus_msp": {
+      "estimate_pp": -0.5,
+      "within_ci95_pp": [
+        -0.6584027777777778,
+        -0.33604166666666707
+      ],
+      "whole_class_ci95_pp": [
+        -0.675,
+        -0.325
+      ]
+    },
+    "histogram_ridge_minus_msp": {
+      "estimate_pp": 0.1444444444444457,
+      "within_ci95_pp": [
+        -0.06951388888888889,
+        0.32784722222222185
+      ],
+      "whole_class_ci95_pp": [
+        -0.09444444444444444,
+        0.3611111111111111
+      ]
+    },
+    "convnext_entropy_minus_msp": {
+      "estimate_pp": -0.2277777777777743,
+      "within_ci95_pp": [
+        -0.3972222222222222,
+        -0.06937500000000038
+      ],
+      "whole_class_ci95_pp": [
+        -0.39444444444444443,
+        -0.05277777777777778
+      ]
+    }
+  },
+  "environment": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "numpy": "2.4.6",
+    "platform": "Linux-6.18.33.1-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+  },
+  "production_code_sha256": "3dc8019520282ced2e027e5c1144a8e320d8c4979840f0477f212ff9d62eee00"
+}

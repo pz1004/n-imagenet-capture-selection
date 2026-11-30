@@ -1,0 +1,49 @@
+{
+  "utc": "2026-11-30T08:42:28.372231+00:00",
+  "n_test": 36000,
+  "verified_window_rows_including_incomplete": 180000,
+  "original_gate_reconstructed_from_logits": {
+    "correct": 23662,
+    "n": 50000,
+    "published_percent": 47.73
+  },
+  "protocol": "b62902d33e3cdd3ce23abe0505f6ed251b94febbb4b9cfcc0f455f8d7898ed96",
+  "comparison": "b76355d20b0dabfd73bcd40fb95d56aeb334b9764be3db8500f5b9d58e14ce64",
+  "checks": [
+    "official label joins",
+    "raw index boundaries and completeness",
+    "all five sets of prediction and maximum softmax rows against logits",
+    "request identities and fallback",
+    "policy counts and all bootstrap draws"
+  ],
+  "interval_reconstruction": {
+    "prefix": [
+      {
+        "design": "within_class",
+        "draws": 2000,
+        "columns": 30,
+        "max_abs_error_pp": 1.7763568394002505e-15
+      },
+      {
+        "design": "whole_class",
+        "draws": 2000,
+        "columns": 30,
+        "max_abs_error_pp": 1.7763568394002505e-15
+      }
+    ],
+    "original_mask": [
+      {
+        "design": "within_class",
+        "draws": 2000,
+        "columns": 18,
+        "max_abs_error_pp": 4.440892098500626e-16
+      },
+      {
+        "design": "whole_class",
+        "draws": 2000,
+        "columns": 18,
+        "max_abs_error_pp": 8.881784197001252e-16
+      }
+    ]
+  }
+}

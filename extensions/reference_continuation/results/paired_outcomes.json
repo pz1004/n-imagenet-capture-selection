@@ -1,0 +1,25 @@
+{
+  "window": "prefix",
+  "requests": 10800,
+  "all_requested": {
+    "both_correct": 730,
+    "square_only_correct": 1133,
+    "continuation_only_correct": 1155,
+    "both_incorrect": 7782
+  },
+  "first_incorrect_requested": {
+    "both_correct": 473,
+    "square_only_correct": 918,
+    "continuation_only_correct": 831,
+    "both_incorrect": 7252
+  },
+  "first_correct_requested": {
+    "both_correct": 257,
+    "square_only_correct": 215,
+    "continuation_only_correct": 324,
+    "both_incorrect": 530
+  },
+  "discordant_correctness": 2288,
+  "square_minus_continuation_correct": -22,
+  "accuracy_difference_pp_all_sources": -0.06111111111111111
+}
