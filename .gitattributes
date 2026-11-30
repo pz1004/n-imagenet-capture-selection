@@ -11,3 +11,4 @@ extensions/**/*.gz binary
 extensions/**/*.npy binary
 extensions/**/*.npz binary
 extensions/variant5/PROTOCOL.md -text -eol
+extensions/convnext/PROTOCOL.md -text -eol

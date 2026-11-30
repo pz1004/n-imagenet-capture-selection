@@ -1,0 +1,196 @@
+{
+  "frozen_utc": "2026-11-30T06:57:26.6699749Z",
+  "protocol_sha256": "315dcecaa7590edf8225c36b3df6ea506a24c682f3344dec474be34202d714f5",
+  "upstream_commit": "4e18791efe2a547d9b1c2fab8e272df0777f491e",
+  "checkpoint": {
+    "file": "convnext_B_dist.tar",
+    "bytes": 354495106,
+    "sha256": "675d87cb751fb5ee00b7f5f5a1653ead89d99bd2df5cf08eb1070ae74bbe3102",
+    "release_id": "1KbpnhpOgl6priG6DIb1ILZYEEsdEOXZv",
+    "state_dict_tensors": 344,
+    "epoch": 59,
+    "missing": [],
+    "unexpected": [],
+    "input_kernel": [
+      128,
+      2,
+      4,
+      4
+    ],
+    "classifier": [
+      1000,
+      1024
+    ],
+    "source_config_sha256": "e34334cc4e502a522a145fbfa9c77141f733f23034456a05b2b6929ffc15c331"
+  },
+  "teacher_index_verification": {
+    "author_val_list_sha256": "e9c87d54df4ba7610b6af01fad4f5e9f12ad76f8479934bbad0117ffb58b1fa1",
+    "drive_file_id": "1BjCht6T5gHu5KnOy9PT3FwCXR4wFKJO0",
+    "matched_original_ids": 50000,
+    "matched_label_rows": 1000,
+    "author_mapping_sha256": "ce992cb56b41587454d48525550b30772d741b57b966d5bec019e24255224f1a"
+  },
+  "source_index_sha256": "f22c7aecb76f22fefdf2f24086a5700ff2a2b5a879acc4976f66b01551ad0cbd",
+  "class_map_sha256": "8e51451f7d596d33b4a6d06de7c91a2493efff1b6feb75d4f745a0c7499dd346",
+  "three_way_unique_source_intersection": 50000,
+  "classes_in_each_archive": 1000,
+  "matched_frozen_calibration_sources": 9000,
+  "matched_frozen_test_sources": 36000,
+  "original_recording_top1_count": 26163,
+  "request_id_file_sha256": "3d0891421ca17b7298a1b1b0224517c3ac5cd6b9bbe62bc474b19c18911c0a09",
+  "first_square_production_batch_utc": "2026-11-30T07:03:14.468Z",
+  "measured_inference_environment": {
+    "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "batch": 32,
+    "threads": 10,
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.4",
+    "torchvision": "0.26.0+cu128",
+    "python": "3.12.3",
+    "tf32_matmul": true,
+    "tf32_cudnn": true
+  },
+  "conditions": {
+    "original": {
+      "n": 50000,
+      "started_utc": "2026-11-30T06:59:11.611958+00:00",
+      "completed_utc": "2026-11-30T07:01:11.506447+00:00",
+      "archive": {
+        "filename": "extracted_val.zip",
+        "size_bytes": 17708135817,
+        "sha256": "d4c1534c75572a7fec0c56e34463d20b787fb747152fb99982ba9778ead45e50"
+      },
+      "parity": [
+        {
+          "source_id": "n01860187/ILSVRC2012_val_00033823",
+          "label": 100,
+          "start": 55785,
+          "stop": 85785,
+          "input_max_abs": 0.0,
+          "logit_cpu_max_abs": 0.0,
+          "argmax": 6,
+          "logit_gpu_max_abs": 0.0049228668212890625
+        },
+        {
+          "source_id": "n03297495/ILSVRC2012_val_00039493",
+          "label": 550,
+          "start": 35764,
+          "stop": 65764,
+          "input_max_abs": 0.0,
+          "logit_cpu_max_abs": 0.0,
+          "argmax": 550,
+          "logit_gpu_max_abs": 0.0034346580505371094
+        },
+        {
+          "source_id": "n15075141/ILSVRC2012_val_00006953",
+          "label": 999,
+          "start": 35758,
+          "stop": 65758,
+          "input_max_abs": 0.0,
+          "logit_cpu_max_abs": 0.0,
+          "argmax": 521,
+          "logit_gpu_max_abs": 0.004887580871582031
+        }
+      ],
+      "window_ids_checked": 50000,
+      "prediction_files": {
+        "predictions.csv": "f62c92c99e11dcaa92d92115807b49e78ea40ab23c9c2231a5a825d1f69b312d",
+        "logits.npy": "aab1c7d460a29a6b0e3ef492a7f83e2c345d6a5f75deec6c356f9fb9e11f487b"
+      }
+    },
+    "vertical": {
+      "n": 45000,
+      "started_utc": "2026-11-30T07:01:11.659295+00:00",
+      "completed_utc": "2026-11-30T07:03:09.529900+00:00",
+      "archive": {
+        "filename": "extracted_val_mode_6.zip",
+        "size_bytes": 19363326293,
+        "sha256": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11"
+      },
+      "parity": [
+        {
+          "source_id": "n01860187/ILSVRC2012_val_00033823",
+          "label": 100,
+          "start": 64382,
+          "stop": 94382,
+          "input_max_abs": 0.0,
+          "logit_cpu_max_abs": 0.0,
+          "argmax": 100,
+          "logit_gpu_max_abs": 0.0051441192626953125
+        },
+        {
+          "source_id": "n03297495/ILSVRC2012_val_00039493",
+          "label": 550,
+          "start": 41338,
+          "stop": 71338,
+          "input_max_abs": 0.0,
+          "logit_cpu_max_abs": 0.0,
+          "argmax": 550,
+          "logit_gpu_max_abs": 0.004156827926635742
+        },
+        {
+          "source_id": "n15075141/ILSVRC2012_val_00006953",
+          "label": 999,
+          "start": 46139,
+          "stop": 76139,
+          "input_max_abs": 0.0,
+          "logit_cpu_max_abs": 0.0,
+          "argmax": 478,
+          "logit_gpu_max_abs": 0.004344463348388672
+        }
+      ],
+      "window_ids_checked": 45000,
+      "prediction_files": {
+        "predictions.csv": "944397db8241111b86d32ab82d7fc8ddbc1d5235ecade10df2f3842100dbeacf",
+        "logits.npy": "00a8e0eb2cae1113f98d907277a5775bb07f9a5b9519e1b1d59640c238619b96"
+      }
+    },
+    "variant5": {
+      "n": 45000,
+      "started_utc": "2026-11-30T07:03:09.672261+00:00",
+      "completed_utc": "2026-11-30T07:04:56.910823+00:00",
+      "archive": {
+        "filename": "extracted_val_mode_3.zip",
+        "size_bytes": 17430582438,
+        "sha256": "fb10f2db81f4a9ae0147997bb51e6625786d437363173744607c7cca7fdf3615"
+      },
+      "parity": [
+        {
+          "source_id": "n01860187/ILSVRC2012_val_00033823",
+          "label": 100,
+          "start": 40130,
+          "stop": 70130,
+          "input_max_abs": 0.0,
+          "logit_cpu_max_abs": 0.0,
+          "argmax": 100,
+          "logit_gpu_max_abs": 0.005563259124755859
+        },
+        {
+          "source_id": "n03297495/ILSVRC2012_val_00039493",
+          "label": 550,
+          "start": 27250,
+          "stop": 57250,
+          "input_max_abs": 0.0,
+          "logit_cpu_max_abs": 0.0,
+          "argmax": 550,
+          "logit_gpu_max_abs": 0.006306320428848267
+        },
+        {
+          "source_id": "n15075141/ILSVRC2012_val_00006953",
+          "label": 999,
+          "start": 35665,
+          "stop": 65665,
+          "input_max_abs": 0.0,
+          "logit_cpu_max_abs": 0.0,
+          "argmax": 916,
+          "logit_gpu_max_abs": 0.004240274429321289
+        }
+      ],
+      "window_ids_checked": 45000,
+      "prediction_files": {
+        "predictions.csv": "cdd570602579844aa764300e8cd232dfb128007752051dd6f32e916482241209",
+        "logits.npy": "bb63eaa00d8bc11d4032b65839e0de3677c242323a13dbc2ab28f055bc2e7e94"
+      }
+    }
+  }
+}

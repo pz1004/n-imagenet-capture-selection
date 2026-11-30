@@ -26,10 +26,10 @@ N = 30000
 NAMES = {"original": ("hash","first"), "vertical": ("hash",), "horizontal": ("hash",),
          "variant1": ("first","second"), "variant2": ("first",)}
 
-def build_encoder(temp):
+def build_encoder(temp, source=HERE / "encode.cpp"):
     library = temp / "encode.so"
     subprocess.run(["g++", "-std=c++17", "-O3", "-ffp-contract=off", "-fPIC", "-shared",
-                    str(HERE/"encode.cpp"), "-o", str(library)], check=True)
+                    str(source), "-o", str(library)], check=True)
     lib = ctypes.CDLL(str(library))
     arg = lambda t: np.ctypeslib.ndpointer(dtype=t, flags=("C_CONTIGUOUS",))
     lib.encode_dist.argtypes = [arg(np.int32), arg(np.float64), ctypes.c_int, arg(np.float32)]

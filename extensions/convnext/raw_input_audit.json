@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-11-30T07:01:11.877512+00:00",
+  "task": "Independent audit of raw input identity and split before paired analysis",
+  "procedures": [
+    "Stream SHA-256 over every byte of each local ZIP and compare to release record",
+    "Enumerate the central-directory non-directory members (all .npz), require exactly 50,000 unique synset/filename identifiers and 50,000 unique filename stems per archive, and exact equality of the three sets",
+    "Join all frozen confirmation source IDs by synset/filename. Verify the first 100 classes account for exactly 5,000 excluded photographs.",
+    "Retrieve mapping.txt directly from the pinned teacher release; follow its sorted-synset evaluation map for the first 1,000 classes, and compare every label with the frozen class map and the confirmation manifest."
+  ],
+  "archives": {
+    "extracted_val.zip": {
+      "size_bytes": 17708135817,
+      "verified_sha256": "d4c1534c75572a7fec0c56e34463d20b787fb747152fb99982ba9778ead45e50"
+    },
+    "extracted_val_mode_6.zip": {
+      "size_bytes": 19363326293,
+      "verified_sha256": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11"
+    },
+    "extracted_val_mode_3.zip": {
+      "size_bytes": 17430582438,
+      "verified_sha256": "fb10f2db81f4a9ae0147997bb51e6625786d437363173744607c7cca7fdf3615"
+    }
+  },
+  "teacher_source_commit": "4e18791efe2a547d9b1c2fab8e272df0777f491e",
+  "directly_fetched_author_mapping_sha256": "ce992cb56b41587454d48525550b30772d741b57b966d5bec019e24255224f1a",
+  "three_way_unique_source_intersection": 50000,
+  "classes_in_each_archive": 1000,
+  "duplicate_source_ids": 0,
+  "class_map_discrepancies": 0,
+  "matched_frozen_calibration_sources": 9000,
+  "matched_frozen_test_sources": 36000,
+  "classes_with_10_calibration_and_40_test_sources": 900,
+  "excluded_mini_pilot_classes": 100
+}

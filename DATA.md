@@ -1,6 +1,6 @@
 # Data guide
 
-The study tables contain predictions and measurements for physical event-camera scans of images from the ImageNet validation set. The event recordings and classifier weights come from Kim et al.'s N-ImageNet release. The whole-image gradient measurements use the ILSVRC 2012 source photographs. The original inputs are available through their respective providers. [N-ImageNet project](https://82magnolia.github.io/n_imagenet/) · [ImageNet downloads](https://www.image-net.org/challenges/LSVRC/2012/2012-downloads.php)
+The study tables contain predictions and measurements for physical event-camera scans of ImageNet validation photographs. Kim et al. released the N-ImageNet recordings and ResNet-34 checkpoints. Kihara et al. released the two-channel ConvNeXt-Base event classifier used in the independent replication. The whole-image gradient measurements use the ILSVRC 2012 source photographs. [N-ImageNet project](https://82magnolia.github.io/n_imagenet/) · [ConvNeXt-Base event teacher](https://github.com/snskysk/event2rgb-distillation/tree/4e18791efe2a547d9b1c2fab8e272df0777f491e) · [ImageNet downloads](https://www.image-net.org/challenges/LSVRC/2012/2012-downloads.php)
 
 ## Matching images and scans
 
@@ -11,7 +11,7 @@ Join records on `source_id`, which combines the class synset and the ImageNet va
 | `mini` | 100 | 1,000 | 4,000 | 100 |
 | `full` | 900 other classes | 9,000 | 36,000 | 1,000 |
 
-Every class contributes 10 calibration and 40 test images. Within class, the split orders sources by the first 64 bits of SHA-256 of `split/` followed by the source ID. The first 10 enter calibration. Both checkpoints, windows and scan directions use the same split within a cohort. The test sources were held out from the study's cutoff calibration and selector fitting.
+Every class contributes 10 calibration and 40 test images. Within class, the split orders sources by the first 64 bits of SHA-256 of `split/` followed by the source ID. The first 10 enter calibration. All classifiers, observation windows and scan directions use the same split within a cohort. The test sources were held out from the study's cutoff calibration and selector fitting.
 
 ## Per-image measurements
 
@@ -115,6 +115,10 @@ The [v1.3.0 results ZIP](https://github.com/pz1004/n-imagenet-capture-selection/
 ## Directed versus random requests
 
 The [v1.4.0 analysis](extensions/request_allocation/README.md) reuses the chronological [scores](extensions/adapted_continuation/inputs/scores.npz) and [per-source decisions](extensions/adapted_continuation/results/decisions.csv.gz). Its [results](extensions/request_allocation/results/allocation.json) give the directed and expected uniform horizontal-minus-continuation contrasts, their paired difference, and two percentile intervals for each metric. Each [within-class](extensions/request_allocation/results/bootstrap_within.npy) and [whole-class](extensions/request_allocation/results/bootstrap_class.npy) draw array has axes for 2,000 draws, seven state summaries and three metrics, in the order listed in the results file. The seven summaries comprise the released model, five individual adaptations and their five-run mean. The [verification record](extensions/request_allocation/results/verification.json) includes file hashes and checks using the archived decisions and independent fits. The numerical summaries are also available in the [v1.4.0 results ZIP](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.4.0/capture-selection-results-v1.4.0.zip).
+
+## ConvNeXt-Base square requests
+
+The [v1.5.0 extension](extensions/convnext/README.md) supplies the [decision on each test photograph](extensions/convnext/results/decisions.csv.gz), [paired estimates](extensions/convnext/results/comparison.json), [within-class draws](extensions/convnext/results/bootstrap_within.npy), [whole-class draws](extensions/convnext/results/bootstrap_whole_class.npy) and [original-condition gate](extensions/convnext/original_gate.json). The [separate logit bundle](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.5.0/convnext-base-logits.zip) contains all 140,000 prediction rows and their 1,000-class logit vectors across the original square, reference vertical and 6-mm square recordings. The CSVs identify each recording, crop and split. Only the 36,000 test photographs entered the request comparison.
 
 ## File integrity
 

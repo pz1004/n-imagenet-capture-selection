@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-11-30T07:03:13.903195+00:00",
+  "evidence": {
+    "vertical": {
+      "predictions.csv": "944397db8241111b86d32ab82d7fc8ddbc1d5235ecade10df2f3842100dbeacf",
+      "logits.npy": "00a8e0eb2cae1113f98d907277a5775bb07f9a5b9519e1b1d59640c238619b96"
+    },
+    "requested": 10800,
+    "source_ids_sha256": "3d0891421ca17b7298a1b1b0224517c3ac5cd6b9bbe62bc474b19c18911c0a09",
+    "protocol_sha256": "315dcecaa7590edf8225c36b3df6ea506a24c682f3344dec474be34202d714f5",
+    "analysis_sha256": "c77db53356b08d8a0cd8f5b929ce910ba14d7acab770d2a0f8204793967bb07d"
+  }
+}
