@@ -1,0 +1,39 @@
+{
+  "point_estimates_recomputed_by_direct_policy_correct_counts": true,
+  "draws_verified_with_replacement_per_design": 16,
+  "confidence_intervals_verified_from_all_draws_per_design": 2000,
+  "statistic_axes": {
+    "state": [
+      "released",
+      "seed1",
+      "seed2",
+      "seed3",
+      "seed4",
+      "seed5",
+      "adapted_mean",
+      "adapted_minus_released"
+    ],
+    "metric": [
+      "directed",
+      "uniform",
+      "directed_minus_uniform",
+      "released_list",
+      "common_complete",
+      "cal_uniform",
+      "cal_directed",
+      "uniform_error",
+      "directed_error"
+    ],
+    "alternative": [
+      "horizontal",
+      "square"
+    ],
+    "draw_axes": [
+      "draw",
+      "state",
+      "metric",
+      "alternative"
+    ]
+  },
+  "paired_json_sha256": "125145ff751a46ea9d93ecf0d1580babcc1fbe56f56573e64a6d26c00ca2a204"
+}

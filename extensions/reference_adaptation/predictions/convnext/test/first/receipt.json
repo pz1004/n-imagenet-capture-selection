@@ -1,0 +1,53 @@
+{
+  "stage": "first",
+  "started_utc": "2026-11-30T14:47:19.464172+00:00",
+  "finished_utc": "2026-11-30T14:49:00.231005+00:00",
+  "n": 36000,
+  "protocol_sha256": "a74e90862f9e040ea23b57e634a6e2cd68b58fd3d16d1be18691d80561f3371f",
+  "code_sha256": "2dd2cf3240b563a0805b6d430bc96e9e9b587f8b257805a1d16788f4314dfc72",
+  "archive": {
+    "filename": "extracted_val_mode_6.zip",
+    "size_bytes": 19363326293,
+    "sha256": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11"
+  },
+  "checkpoint_sha256": "675d87cb751fb5ee00b7f5f5a1653ead89d99bd2df5cf08eb1070ae74bbe3102",
+  "calibration_parity": [
+    {
+      "source_id": "n03297495/ILSVRC2012_val_00039493",
+      "start": 0,
+      "stop": 30000,
+      "input_max_abs": 0.0,
+      "upstream_logit_max_abs": 0.0036325454711914062,
+      "predicted_class": 550,
+      "matching_hash_window_logit_max_abs": 0.0027098655700683594
+    },
+    {
+      "source_id": "n01860187/ILSVRC2012_val_00033823",
+      "start": 0,
+      "stop": 30000,
+      "input_max_abs": 0.0,
+      "upstream_logit_max_abs": 0.0044918060302734375,
+      "predicted_class": 6,
+      "matching_hash_window_logit_max_abs": 0.0031256675720214844
+    },
+    {
+      "source_id": "n15075141/ILSVRC2012_val_00006953",
+      "start": 0,
+      "stop": 30000,
+      "input_max_abs": 0.0,
+      "upstream_logit_max_abs": 0.0043354034423828125,
+      "predicted_class": 478,
+      "matching_hash_window_logit_max_abs": 0.0026733875274658203
+    }
+  ],
+  "batch_size": 32,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "tf32_matmul": true,
+  "tf32_cudnn": true,
+  "files": {
+    "predictions.csv": "719d4de2cbfe5bcc4f88aa908e36365547edf89506b09f59840e345dc4c1da71",
+    "logits.npy": "a7d7328758c32e5abe1b993890f6b3b40e97761c05b1b0e35742f4d38b807706"
+  }
+}

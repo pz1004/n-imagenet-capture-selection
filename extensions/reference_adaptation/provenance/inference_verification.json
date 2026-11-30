@@ -1,0 +1,85 @@
+{
+  "n_source_state_window_vectors_checked": 985507,
+  "checks": {
+    "histogram/policy/first": {
+      "n": 4500,
+      "scored_per_state": 4500,
+      "receipt_sha256": "4074a8cf8a3566d4fd5cf0c3a3815e02c38cf4d6950d9a23df6d49392e5af283",
+      "mask_sha256": [
+        "b1df32ecd29e55ab42e7ae5e9272cf0b55f697f46e85fabd56997e1d21a3ff78",
+        "fd33e49e451b62ba3f723d0446d4dcf56dd2bcfde17731d9468ec7d6a38d6374",
+        "02f75c996cf9967f97a65a8bf811a217db3214ec695ec9a76c280e14d917b241",
+        "ad69f70141b8e6a98b8f59276fc623167110cec4b36c221cb0675f9c62ea61d8",
+        "416795a48924b128486c07e250f331ee5aed6d7c8718841c300d995b0a394e39",
+        "d3efb4e00ba2cdacebce4cd46efb1c7b821bebacc89801a9419e7b66c91d299b"
+      ]
+    },
+    "histogram/policy/continue": {
+      "n": 4500,
+      "scored_per_state": 4438,
+      "receipt_sha256": "a338e4e93e1886a7470afbe15d34e4b1caf43ec77c7b28195291f87428e2355c"
+    },
+    "histogram/policy/horizontal": {
+      "n": 4500,
+      "scored_per_state": 4467,
+      "receipt_sha256": "ce2ed8d189c4a1ca17b43c5a82ef28f54cd7ff862a16fef701d7644ec5489734"
+    },
+    "histogram/policy/square": {
+      "n": 4500,
+      "scored_per_state": 4494,
+      "receipt_sha256": "5b2a13ccd212ee6ff3ed4469711ff8cdbb9388ac38b0ce4376fa5f311950a0ae"
+    },
+    "histogram/test/first": {
+      "n": 36000,
+      "scored_per_state": 36000,
+      "receipt_sha256": "5241a6a4d56214cf4ddf18741003d029726b6901288ae5da2c1719da148ab205",
+      "mask_sha256": [
+        "b14763c5e5c6fca7f9683951c9623ab2e997f5f03951fcab3f9b8d86843c93a3",
+        "9beb211e270959caca50a76f06a8074ab3f08492bad81394e6d226a98d39e757",
+        "b3d1248f8c66b89107bddd49f8fb70da2795ccdd46a72e5202bf1d137fe035cf",
+        "1cee5b790382519f6ac1892b451ff38978725c54011c2cd7549206c5c20882c2",
+        "14ab05c180d5214098758bb635db68981e057474dd855cf65d505fff977e790e",
+        "5b207a4b30200eaa4ce4e2245fe224b5d2916652e6a7b0c0dc3a419b60b54972"
+      ]
+    },
+    "histogram/test/continue": {
+      "n": 36000,
+      "scored_per_state": 35616,
+      "receipt_sha256": "73c9b504ccda2f4508a61441ffcf8da0210f94f9ba6b759ac55e0822d5f07819"
+    },
+    "histogram/test/horizontal": {
+      "n": 36000,
+      "scored_per_state": 35790,
+      "receipt_sha256": "952350c7e0ab1522076423d2c33b7e35645d286fc01b8c8a82cceff8c82d3602"
+    },
+    "histogram/test/square": {
+      "n": 36000,
+      "scored_per_state": 35963,
+      "receipt_sha256": "844778887fe85cabe77b50225fc833ba2e0de1eaa073b5e6f63408e2b25a278d"
+    },
+    "convnext/policy/first": {
+      "n": 4500,
+      "scored_per_state": 4500,
+      "receipt_sha256": "d5153d6a931620f942c3617f574da459c9cef52b40fcea9b2b2255658cb3399c"
+    },
+    "convnext/policy/continue": {
+      "n": 4500,
+      "scored_per_state": 4438,
+      "receipt_sha256": "f8b3b94e1924cf78f7e7010f58737f10f7eb1a438fdde16299b8f46409fa69b2"
+    },
+    "convnext/policy/horizontal": {
+      "n": 4500,
+      "scored_per_state": 4467,
+      "receipt_sha256": "6f8a3d2969be744ffd023666e11d7985effd673a04b8c5a1cbaf61501e553489"
+    },
+    "convnext/policy/square": {
+      "n": 4500,
+      "scored_per_state": 4494,
+      "receipt_sha256": "79005dacbc988c904fa9485a1a7dfab281bbc3a93bff61acc300fb925c9286fb"
+    }
+  },
+  "histogram_forecast_seal_sha256": "f054eb2ac1c19d853196a4bdaf67b399ea470b9c7db44b88a92980e6889dcda4",
+  "statistical_forecast_seal_sha256": "aad7bc06e12a04a0553459b855d008f7604048da78203236054056c73b284b45",
+  "test_request_mask_receipt_sha256": "5e062df1247f9bbca77772f6214b979b0baa5e655d181bd8179910c3e4300025",
+  "verified_calibration_before_test_followups": true
+}

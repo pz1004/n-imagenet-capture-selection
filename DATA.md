@@ -132,6 +132,12 @@ The [reference continuation analysis](extensions/reference_continuation/README.m
 
 The [budget curves](extensions/square_budgets/README.md) cover 101 exact quotas. Released tables include the per-source scores, fitted Histogram model, 30% comparisons and bootstrap draws. The [Histogram budget logits](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.6.0/histogram-square-budget-logits.zip) cover 9,000 calibration and 36,000 test photographs for each of the reference vertical and 6-mm square recordings. For ConvNeXt-Base, use the [v1.5.0 logits](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.5.0/convnext-base-logits.zip). The [cumulative numerical summary](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.6.0/capture-selection-results-v1.6.0.zip) and both current logit bundles accompany [v1.6.0](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.6.0). Upstream providers distribute the original event recordings and checkpoints.
 
+## Reference adaptation and calibration forecasts
+
+The [reference adaptation extension](extensions/reference_adaptation/README.md) contains chronological source/block predictions, 15 condition-specific batch-normalization states, request lists and protocols, sealed forecasts, source-level terminal decisions and both bootstrap designs. The two disjoint calibration subsets each contain 4,500 photographs. All classifiers use the same 36,000 test photographs. The [standalone table](extensions/reference_adaptation/results/histogram/standalone_recording_conditions.csv) reports observation windows and eligible populations for comparisons across study conditions.
+
+The [self-contained CPU result archive](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.8.0/capture-selection-results-v1.8.0.zip) includes the frozen split and prior records needed to reproduce the new estimates. The four [release assets](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.8.0) named reference-first, reference-continue, reference-horizontal and reference-square supply full 1,000-way logits. Extract them alongside the CPU replay. Source CSV rows index each array, and the stage receipts pin their SHA-256 digests.
+
 ## File integrity
 
 `data_manifest.csv` lists the relative path, size in bytes and SHA-256 digest of each released data, table and provenance file, including the extension measurements and results. On Linux, run the following in the repository root to check every digest.

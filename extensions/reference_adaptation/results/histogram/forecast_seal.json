@@ -1,0 +1,95 @@
+{
+  "n_policy": 4500,
+  "quota": 1350,
+  "forecast_pp": {
+    "released": {
+      "horizontal": {
+        "uniform": -4.246666666666667,
+        "directed": -1.888888888888889
+      },
+      "square": {
+        "uniform": -0.6933333333333334,
+        "directed": -0.37777777777777777
+      }
+    },
+    "seed1": {
+      "horizontal": {
+        "uniform": -0.9,
+        "directed": -0.4222222222222222
+      },
+      "square": {
+        "uniform": -0.34,
+        "directed": -0.17777777777777778
+      }
+    },
+    "seed2": {
+      "horizontal": {
+        "uniform": -1.0333333333333334,
+        "directed": -0.6444444444444445
+      },
+      "square": {
+        "uniform": -0.42000000000000004,
+        "directed": -0.26666666666666666
+      }
+    },
+    "seed3": {
+      "horizontal": {
+        "uniform": -1.0133333333333334,
+        "directed": -0.5111111111111112
+      },
+      "square": {
+        "uniform": -0.30000000000000004,
+        "directed": 0.2888888888888889
+      }
+    },
+    "seed4": {
+      "horizontal": {
+        "uniform": -0.78,
+        "directed": -0.2
+      },
+      "square": {
+        "uniform": -0.2066666666666667,
+        "directed": -0.13333333333333333
+      }
+    },
+    "seed5": {
+      "horizontal": {
+        "uniform": -1.0866666666666667,
+        "directed": -0.8
+      },
+      "square": {
+        "uniform": -0.38,
+        "directed": -0.4222222222222222
+      }
+    },
+    "adapted_mean": {
+      "horizontal": {
+        "uniform": -0.9626666666666669,
+        "directed": -0.5155555555555555
+      },
+      "square": {
+        "uniform": -0.32933333333333337,
+        "directed": -0.1422222222222222
+      }
+    },
+    "adapted_minus_released": {
+      "horizontal": {
+        "uniform": 3.2840000000000003,
+        "directed": 1.3733333333333335
+      },
+      "square": {
+        "uniform": 0.364,
+        "directed": 0.23555555555555557
+      }
+    }
+  },
+  "statistical_protocol_sha256": "451a3049262e73b6d1f60b291b020700e18948012c7bf469b2c555d5171873ab",
+  "manifest_sha256": "97543b377f4e606bd7984767e6e5436fe509a8585f5f556f68e7a481f965bb01",
+  "source_csv_sha256": {
+    "first": "7927dc6914c2413afe16765f8e5d66646d43585193385a7ed893bf3158930cda",
+    "continue": "4c5cb6dd67f85f95749b3791ed4b4a6b835eea54e7799d1f69af3f095a9df6dc",
+    "horizontal": "7c0820b023cbbee8be469d006952b7de1047a7901aed78c6a89e8e6e962f3f95",
+    "square": "b94b00c9c595f29a684ea677dc3e75cc3abe834a3a40759941f0246ac06d0bfe"
+  },
+  "sealed_utc": "2026-11-30T15:35:15.141457+00:00"
+}

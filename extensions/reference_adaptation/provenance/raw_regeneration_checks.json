@@ -1,0 +1,20 @@
+{
+  "histogram": {
+    "source_id": "n04204238/ILSVRC2012_val_00013624",
+    "window": "square",
+    "seed": 5,
+    "device": "cpu",
+    "compared_to_recorded_device": "cuda",
+    "same_class": 790,
+    "max_absolute_logit_error": 0.003814697265625
+  },
+  "convnext": {
+    "source_id": "n04204238/ILSVRC2012_val_00048927",
+    "window": "first",
+    "seed": 0,
+    "device": "cpu",
+    "compared_to_recorded_device": "cuda",
+    "same_class": 464,
+    "max_absolute_logit_error": 0.0039920806884765625
+  }
+}

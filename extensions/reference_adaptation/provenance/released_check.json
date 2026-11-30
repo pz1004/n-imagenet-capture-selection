@@ -1,0 +1,21 @@
+{
+  "verified_utc": "2026-11-30T15:32:11.013059+00:00",
+  "chronological_cohort_correct": {
+    "first": 13767,
+    "continue": 14326,
+    "horizontal": 13731,
+    "square": 14304
+  },
+  "n": 36000,
+  "released_request_ids_sha256": "b14763c5e5c6fca7f9683951c9623ab2e997f5f03951fcab3f9b8d86843c93a3",
+  "receipts": {
+    "first": "21afc3ec48f0ba98f947968e91252a04202fe2f7f4a308c2a6ffbdd6320e00ce",
+    "continue": "f73618e8dc24ee64dd98f7e6eae646dcfc3090486533b89b20e4f50034edb218",
+    "horizontal": "4291ab5cbea9c438372bfb104fc7b3243c9d5197ae60e90194caffc805a0f4f9",
+    "square": "7094a3c18beac0600d6f412767e6eab03c8a2779de02090f109fabe55083fc59"
+  },
+  "archive_sha256": {
+    "vertical": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11",
+    "horizontal": "14ec6980bcc9f5592389448fd10e63690e93fa04a52b8ac59107f1737b3053ff"
+  }
+}
