@@ -1,0 +1,15 @@
+{
+  "verified_complete_test_sources_per_state": 36000,
+  "states": 7,
+  "decision_cells_checked": 2268000,
+  "draw_indices_verified_independently_per_design": [
+    0,
+    1,
+    57,
+    1827,
+    1999
+  ],
+  "draw_designs": 2,
+  "scores_verified_per_draw": 315,
+  "maximum_pointwise_draw_error_pp": 2.1316282072803006e-14
+}

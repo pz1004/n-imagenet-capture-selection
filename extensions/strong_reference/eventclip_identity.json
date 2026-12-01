@@ -1,0 +1,10 @@
+{
+  "checkpoint_sha256": "e6cf3567c299703cf59cea39163b0ef9d1018300eec718cd92d57fc1aa393ebb",
+  "archive_sha256": "a8f96ce6a375dcd8251887db99a625959b8a94985c30913be7ef44d8f5e036f0",
+  "class_order_sha256": "70002b0ff5de60a3a17a82dbfcff291931f96225ddf941ad2e182fc39e183d15",
+  "scale": 100.0,
+  "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "torch": "2.11.0+cu128",
+  "native_published_top1": 53.2,
+  "script_sha256": "323439adf698708043bbbd0bef1f4b8b2c6a1b26ad869a5f383b43ae9a714aac"
+}

@@ -1,0 +1,18 @@
+{
+  "stage": "native",
+  "started_utc": "2026-12-01T13:38:21.899648+00:00",
+  "finished_utc": "2026-12-01T13:39:58.433333+00:00",
+  "count": 50000,
+  "correct": 26590,
+  "logit_argmax_correct": 26524,
+  "accuracy": 53.18,
+  "files": {
+    "predictions.csv": "d1030d2305c80d7a83b538f90d421550974e158ea95174eab976d08fcdab400a",
+    "logits.npy": "b7edba64ad8d18338b522c05cf982e41c76d75ced8d2de7c8d248d7e00c91ca6"
+  },
+  "model": "fine-tuned EventCLIP ViT-B/16",
+  "published_accuracy": 53.2,
+  "native_decision": "mean softmax probability over valid views",
+  "tolerance_pp": 1.0,
+  "passed": true
+}

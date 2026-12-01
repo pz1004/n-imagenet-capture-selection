@@ -1,0 +1,14 @@
+{
+  "stage": "first",
+  "started_utc": "2026-12-01T13:41:16.432019+00:00",
+  "finished_utc": "2026-12-01T13:41:54.019170+00:00",
+  "count": 36000,
+  "correct": 14992,
+  "logit_argmax_correct": 14992,
+  "accuracy": 41.644444444444446,
+  "files": {
+    "predictions.csv": "42b3ef749091da21fae2fab646cad8101a9216557eaeb9b48299fe6d6bf5bf1c",
+    "logits.npy": "5d7003e02a879a1980f6f5affd0cde49e16668ac6686f0a41d32e6730e1b9c18"
+  },
+  "model": "fine-tuned EventCLIP ViT-B/16"
+}
