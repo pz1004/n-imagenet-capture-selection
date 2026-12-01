@@ -1,0 +1,59 @@
+[
+  {
+    "start": "vertical",
+    "state": "histogram",
+    "first_accuracy": 38.24166666666667,
+    "requested": 10800,
+    "common": 34755,
+    "common_requested": 10427,
+    "requested_complete": {
+      "vertical": 10679,
+      "horizontal": 10737,
+      "square": 10786
+    },
+    "all_complete": {
+      "vertical": 35616,
+      "horizontal": 35790,
+      "square": 35963
+    },
+    "boundary_tie": false
+  },
+  {
+    "start": "horizontal",
+    "state": "histogram",
+    "first_accuracy": 24.144444444444442,
+    "requested": 10800,
+    "common": 34755,
+    "common_requested": 10484,
+    "requested_complete": {
+      "vertical": 10781,
+      "horizontal": 10576,
+      "square": 10792
+    },
+    "all_complete": {
+      "vertical": 35903,
+      "horizontal": 34991,
+      "square": 35963
+    },
+    "boundary_tie": false
+  },
+  {
+    "start": "square",
+    "state": "histogram",
+    "first_accuracy": 35.49722222222223,
+    "requested": 10800,
+    "common": 34755,
+    "common_requested": 10471,
+    "requested_complete": {
+      "vertical": 10777,
+      "horizontal": 10747,
+      "square": 10736
+    },
+    "all_complete": {
+      "vertical": 35903,
+      "horizontal": 35790,
+      "square": 35766
+    },
+    "boundary_tie": false
+  }
+]

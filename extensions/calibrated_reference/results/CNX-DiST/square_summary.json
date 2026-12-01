@@ -1,0 +1,33 @@
+{
+  "action": "square",
+  "model": "CNX-DiST",
+  "rules": {
+    "average": {
+      "correct": 17621,
+      "rescues": 1323,
+      "losses": 644
+    },
+    "stack": {
+      "correct": 17689,
+      "rescues": 1366,
+      "losses": 619
+    },
+    "product": {
+      "correct": 17653,
+      "rescues": 1353,
+      "losses": 642
+    }
+  },
+  "complete_policy": 1347,
+  "complete_test": 10790,
+  "params": [
+    0.38917444430092785,
+    0.37667147068216933,
+    -0.21053938732796004,
+    0.49100452602292743,
+    0.4471259859202679,
+    3.159798811491754e-15,
+    9.0
+  ],
+  "max_gradient": 9.997399671950014e-09
+}

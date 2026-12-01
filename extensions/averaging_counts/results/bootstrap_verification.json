@@ -1,0 +1,15 @@
+{
+  "classifiers": 3,
+  "draws_per_design_and_classifier": 2000,
+  "bootstrap_designs": [
+    "within_class",
+    "whole_class"
+  ],
+  "category_order": [
+    "error_kept",
+    "correct_protected",
+    "averaging_only_rescue",
+    "averaging_only_loss"
+  ],
+  "archived_full_cohort_accuracy_and_contrast_draw_values_reproduced_exactly": 480000
+}

@@ -1,0 +1,24 @@
+{
+  "source_photos": 36000,
+  "requests": 10800,
+  "classes": 900,
+  "models": [
+    "R34-Hist",
+    "CNX-DiST",
+    "EventCLIP"
+  ],
+  "input_sha256": {
+    "estimates.csv": "e1ec5a72d632747927617f9a8210532d2e31d3519454064c7de964aea2bc7a71",
+    "decisions_histogram.csv.gz": "20d6a31c47646da2d7a52360d225da955bfea8e35b80e774a8f381712c44bd9a",
+    "decisions_convnext.csv.gz": "6717717f2d4cd8abd7d80b68898174ffa3caf7aa77243b46b9943e4d694f29b9",
+    "decisions_eventclip.csv.gz": "0bcb3c3217503f644c8e9b7f3b51f0bbaf174433287717dc7e35c89bbb995115"
+  },
+  "category_rows_reconciled_exactly": 24,
+  "archived_point_estimates_reconciled": 120,
+  "max_float_error_points": 1.1407541578023483e-14,
+  "random_switch_pattern_met_by_model": {
+    "R34-Hist": false,
+    "CNX-DiST": true
+  },
+  "random_switch_pattern_met_by_both_convolutional_models": false
+}

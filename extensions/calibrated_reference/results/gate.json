@@ -1,0 +1,13 @@
+{
+  "passes": false,
+  "positive_square_over_continuation": {
+    "R34-Hist": false,
+    "CNX-DiST": true,
+    "EventCLIP": false
+  },
+  "historical_average_checks": [
+    "R34-Hist",
+    "CNX-DiST",
+    "EventCLIP"
+  ]
+}

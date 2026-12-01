@@ -1,0 +1,33 @@
+{
+  "action": "horizontal",
+  "model": "EventCLIP",
+  "rules": {
+    "average": {
+      "correct": 15797,
+      "rescues": 1419,
+      "losses": 614
+    },
+    "stack": {
+      "correct": 15923,
+      "rescues": 1456,
+      "losses": 525
+    },
+    "product": {
+      "correct": 15918,
+      "rescues": 1502,
+      "losses": 576
+    }
+  },
+  "complete_policy": 1338,
+  "complete_test": 10750,
+  "params": [
+    0.6295775935001554,
+    0.5262379282818156,
+    -0.22787297034317888,
+    0.7696760110232603,
+    0.6443510913762951,
+    3.5960929329822977e-09,
+    5.0
+  ],
+  "max_gradient": 9.952331268998915e-09
+}

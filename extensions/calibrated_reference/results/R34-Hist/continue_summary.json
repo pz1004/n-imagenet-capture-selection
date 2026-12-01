@@ -1,0 +1,33 @@
+{
+  "action": "continue",
+  "model": "R34-Hist",
+  "rules": {
+    "average": {
+      "correct": 14435,
+      "rescues": 1129,
+      "losses": 461
+    },
+    "stack": {
+      "correct": 14343,
+      "rescues": 1163,
+      "losses": 587
+    },
+    "product": {
+      "correct": 14381,
+      "rescues": 1065,
+      "losses": 451
+    }
+  },
+  "complete_policy": 1325,
+  "complete_test": 10679,
+  "params": [
+    0.671918989593245,
+    0.7144363503890658,
+    -0.724431800805054,
+    0.580724521047977,
+    0.5276409239394287,
+    4.850547047352549e-14,
+    6.0
+  ],
+  "max_gradient": 9.879167102433417e-09
+}

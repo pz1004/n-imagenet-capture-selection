@@ -1,0 +1,13 @@
+{
+  "full_class_decisions_checked": 972000,
+  "model_action_draw_cells_checked": 45,
+  "max_absolute_weighted_gradient": 8.572005427524843e-09,
+  "checked_rows_including_point": [
+    0,
+    2,
+    179,
+    2002,
+    2179
+  ],
+  "across_all_draws": "All archived averaging contrasts matched 2,000 within-class and 2,000 whole-class draws per model in report.py."
+}

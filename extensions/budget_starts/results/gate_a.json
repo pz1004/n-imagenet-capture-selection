@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "model": "R34-Hist",
+      "horizontal_cont_pct": 97.92592592592592,
+      "square_cont_pct": 99.4074074074074,
+      "horizontal_to_vertical_replacement": [
+        5.083333333333332,
+        4.597222222222221,
+        5.558402777777777
+      ],
+      "horizontal_to_vertical_average": [
+        4.925000000000001,
+        4.455486111111111,
+        5.380625
+      ]
+    },
+    {
+      "model": "CNX-DiST",
+      "horizontal_cont_pct": 97.52777777777777,
+      "square_cont_pct": 99.48148148148148,
+      "horizontal_to_vertical_replacement": [
+        5.613888888888887,
+        5.188819444444445,
+        6.038888888888884
+      ],
+      "horizontal_to_vertical_average": [
+        5.3416666666666615,
+        4.930555555555557,
+        5.730555555555554
+      ]
+    },
+    {
+      "model": "EventCLIP",
+      "horizontal_cont_pct": 97.78703703703704,
+      "square_cont_pct": 99.31481481481481,
+      "horizontal_to_vertical_replacement": [
+        2.947222222222223,
+        2.516597222222221,
+        3.37777777777778
+      ],
+      "horizontal_to_vertical_average": [
+        2.986111111111107,
+        2.6055555555555543,
+        3.369444444444447
+      ]
+    }
+  ]
+}
