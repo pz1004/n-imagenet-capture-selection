@@ -4,6 +4,10 @@ When does a second physical scan improve recognition, and can the first scan ide
 
 The Mini N-ImageNet pilot used 100 classes. The confirmation used the remaining 900 classes, with 9,000 images for cutoff calibration and selector fitting and 36,000 for evaluation. With Event Histogram and up to 30,000 events per capture, confidence ranked the correct scan higher in 75.61% of vertical-only successes and 68.33% of horizontal-only successes. The equally weighted mean was 71.97%. Across all 36,000 images, selecting the more confident scan corrected 2,015 errors and lost 1,875 correct predictions relative to always using the vertical scan. Accuracy rose from 37.08% to 37.47%.
 
+## Same-axis and event-count controls in v1.12.0
+
+In the 20-ms vertical-start replay, a separate vertical recording with a different nominal frequency and amplitude outperformed the square by 0.75–2.90 cohort accuracy points under directed requests. The square itself improved on uninterrupted continuation. The release adds paired same-axis comparisons, event-count and normalization controls, per-item cutoffs, label-budget projections and the standalone technical appendix. [Code and results](extensions/recording_controls/README.md) · [v1.12.0 release](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.12.0)
+
 ## Event count and elapsed time in v1.11.0
 
 When the first vertical scan triggered a follow-up on 30% of photographs, a second 30,000-event block gave similar cohort accuracy whether it came from the same vertical recording or a separate 6-mm square scan. At a fixed duration of 20 ms, the square improved accuracy by 0.44–1.14 percentage points across three classifiers and two decision rules. All six paired whole-class intervals excluded zero. The release includes the recording-length audit, per-photograph decisions, logits, bootstrap draws, error and orientation analyses, and calibration-fitted action selectors. [Block-study results and replay](extensions/block_study/README.md) · [v1.11.0 release](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.11.0)

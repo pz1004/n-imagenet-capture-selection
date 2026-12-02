@@ -1,0 +1,212 @@
+[
+  {
+    "model": "R34-Hist",
+    "action": "stop",
+    "delay_ms": 0,
+    "time_ms": 12.50419672222222,
+    "accuracy_pct": 38.24166666666667
+  },
+  {
+    "model": "R34-Hist",
+    "action": "continue",
+    "delay_ms": 0,
+    "time_ms": 15.900740916666665,
+    "accuracy_pct": 40.09722222222222
+  },
+  {
+    "model": "R34-Hist",
+    "action": "horizontal",
+    "delay_ms": 0,
+    "time_ms": 16.648737138888887,
+    "accuracy_pct": 38.93333333333334
+  },
+  {
+    "model": "R34-Hist",
+    "action": "horizontal",
+    "delay_ms": 5,
+    "time_ms": 18.148737138888887,
+    "accuracy_pct": 38.93333333333334
+  },
+  {
+    "model": "R34-Hist",
+    "action": "horizontal",
+    "delay_ms": 10,
+    "time_ms": 19.648737138888887,
+    "accuracy_pct": 38.93333333333334
+  },
+  {
+    "model": "R34-Hist",
+    "action": "horizontal",
+    "delay_ms": 20,
+    "time_ms": 22.648737138888887,
+    "accuracy_pct": 38.93333333333334
+  },
+  {
+    "model": "R34-Hist",
+    "action": "square",
+    "delay_ms": 0,
+    "time_ms": 16.598159916666667,
+    "accuracy_pct": 40.28611111111111
+  },
+  {
+    "model": "R34-Hist",
+    "action": "square",
+    "delay_ms": 5,
+    "time_ms": 18.098159916666667,
+    "accuracy_pct": 40.28611111111111
+  },
+  {
+    "model": "R34-Hist",
+    "action": "square",
+    "delay_ms": 10,
+    "time_ms": 19.598159916666667,
+    "accuracy_pct": 40.28611111111111
+  },
+  {
+    "model": "R34-Hist",
+    "action": "square",
+    "delay_ms": 20,
+    "time_ms": 22.598159916666667,
+    "accuracy_pct": 40.28611111111111
+  },
+  {
+    "model": "CNX-DiST",
+    "action": "stop",
+    "delay_ms": 0,
+    "time_ms": 12.50419672222222,
+    "accuracy_pct": 47.06111111111111
+  },
+  {
+    "model": "CNX-DiST",
+    "action": "continue",
+    "delay_ms": 0,
+    "time_ms": 15.892813083333332,
+    "accuracy_pct": 48.608333333333334
+  },
+  {
+    "model": "CNX-DiST",
+    "action": "horizontal",
+    "delay_ms": 0,
+    "time_ms": 16.62079758333333,
+    "accuracy_pct": 47.388888888888886
+  },
+  {
+    "model": "CNX-DiST",
+    "action": "horizontal",
+    "delay_ms": 5,
+    "time_ms": 18.12079758333333,
+    "accuracy_pct": 47.388888888888886
+  },
+  {
+    "model": "CNX-DiST",
+    "action": "horizontal",
+    "delay_ms": 10,
+    "time_ms": 19.62079758333333,
+    "accuracy_pct": 47.388888888888886
+  },
+  {
+    "model": "CNX-DiST",
+    "action": "horizontal",
+    "delay_ms": 20,
+    "time_ms": 22.62079758333333,
+    "accuracy_pct": 47.388888888888886
+  },
+  {
+    "model": "CNX-DiST",
+    "action": "square",
+    "delay_ms": 0,
+    "time_ms": 16.600110805555552,
+    "accuracy_pct": 48.94722222222222
+  },
+  {
+    "model": "CNX-DiST",
+    "action": "square",
+    "delay_ms": 5,
+    "time_ms": 18.100110805555552,
+    "accuracy_pct": 48.94722222222222
+  },
+  {
+    "model": "CNX-DiST",
+    "action": "square",
+    "delay_ms": 10,
+    "time_ms": 19.600110805555552,
+    "accuracy_pct": 48.94722222222222
+  },
+  {
+    "model": "CNX-DiST",
+    "action": "square",
+    "delay_ms": 20,
+    "time_ms": 22.600110805555552,
+    "accuracy_pct": 48.94722222222222
+  },
+  {
+    "model": "EventCLIP",
+    "action": "stop",
+    "delay_ms": 0,
+    "time_ms": 12.50419672222222,
+    "accuracy_pct": 41.644444444444446
+  },
+  {
+    "model": "EventCLIP",
+    "action": "continue",
+    "delay_ms": 0,
+    "time_ms": 15.871918166666664,
+    "accuracy_pct": 44.56944444444444
+  },
+  {
+    "model": "EventCLIP",
+    "action": "horizontal",
+    "delay_ms": 0,
+    "time_ms": 16.61621558333333,
+    "accuracy_pct": 43.88055555555556
+  },
+  {
+    "model": "EventCLIP",
+    "action": "horizontal",
+    "delay_ms": 5,
+    "time_ms": 18.11621558333333,
+    "accuracy_pct": 43.88055555555556
+  },
+  {
+    "model": "EventCLIP",
+    "action": "horizontal",
+    "delay_ms": 10,
+    "time_ms": 19.61621558333333,
+    "accuracy_pct": 43.88055555555556
+  },
+  {
+    "model": "EventCLIP",
+    "action": "horizontal",
+    "delay_ms": 20,
+    "time_ms": 22.61621558333333,
+    "accuracy_pct": 43.88055555555556
+  },
+  {
+    "model": "EventCLIP",
+    "action": "square",
+    "delay_ms": 0,
+    "time_ms": 16.56968961111111,
+    "accuracy_pct": 44.66111111111111
+  },
+  {
+    "model": "EventCLIP",
+    "action": "square",
+    "delay_ms": 5,
+    "time_ms": 18.06968961111111,
+    "accuracy_pct": 44.66111111111111
+  },
+  {
+    "model": "EventCLIP",
+    "action": "square",
+    "delay_ms": 10,
+    "time_ms": 19.56968961111111,
+    "accuracy_pct": 44.66111111111111
+  },
+  {
+    "model": "EventCLIP",
+    "action": "square",
+    "delay_ms": 20,
+    "time_ms": 22.56968961111111,
+    "accuracy_pct": 44.66111111111111
+  }
+]

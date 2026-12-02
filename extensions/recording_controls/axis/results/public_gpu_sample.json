@@ -1,0 +1,122 @@
+[
+  {
+    "condition": "variant1",
+    "window": "time20000",
+    "rows": 48,
+    "max_logit_drift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "multi_view_rows": 0,
+    "max_probability_drift": 0.0
+  },
+  {
+    "condition": "variant1",
+    "window": "events30000",
+    "rows": 71,
+    "max_logit_drift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "multi_view_rows": 0,
+    "max_probability_drift": 0.0
+  },
+  {
+    "condition": "variant1",
+    "window": "time11442",
+    "rows": 48,
+    "max_logit_drift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "multi_view_rows": 0,
+    "max_probability_drift": 0.0
+  },
+  {
+    "condition": "variant2",
+    "window": "time20000",
+    "rows": 48,
+    "max_logit_drift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "multi_view_rows": 0,
+    "max_probability_drift": 0.0
+  },
+  {
+    "condition": "variant2",
+    "window": "events30000",
+    "rows": 71,
+    "max_logit_drift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "multi_view_rows": 0,
+    "max_probability_drift": 0.0
+  },
+  {
+    "condition": "variant2",
+    "window": "time11442",
+    "rows": 48,
+    "max_logit_drift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "multi_view_rows": 0,
+    "max_probability_drift": 0.0
+  },
+  {
+    "condition": "horizontal",
+    "window": "time20000",
+    "rows": 48,
+    "max_logit_drift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "multi_view_rows": 0,
+    "max_probability_drift": 0.0
+  },
+  {
+    "condition": "horizontal",
+    "window": "time11442",
+    "rows": 48,
+    "max_logit_drift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "multi_view_rows": 0,
+    "max_probability_drift": 0.0
+  },
+  {
+    "condition": "horizontal_continue",
+    "window": "time20000",
+    "rows": 32,
+    "max_logit_drift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "multi_view_rows": 0,
+    "max_probability_drift": 0.0
+  },
+  {
+    "condition": "horizontal_continue",
+    "window": "time11442",
+    "rows": 32,
+    "max_logit_drift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "multi_view_rows": 0,
+    "max_probability_drift": 0.0
+  }
+]

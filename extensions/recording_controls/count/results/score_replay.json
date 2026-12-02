@@ -1,0 +1,159 @@
+{
+  "completed": "2026-12-02T14:19:58.015591+00:00",
+  "batches": [
+    {
+      "stage": "cap_20000_first",
+      "offset": 0,
+      "n_sources": 24,
+      "seed_count": 1,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "cap_20000_first",
+      "offset": 17016,
+      "n_sources": 24,
+      "seed_count": 1,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "cap_20000_continue",
+      "offset": 0,
+      "n_sources": 24,
+      "seed_count": 1,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "cap_20000_continue",
+      "offset": 17184,
+      "n_sources": 24,
+      "seed_count": 1,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "cap_20000_square",
+      "offset": 0,
+      "n_sources": 24,
+      "seed_count": 1,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "cap_20000_square",
+      "offset": 17112,
+      "n_sources": 24,
+      "seed_count": 1,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "match_11442_continue",
+      "offset": 0,
+      "n_sources": 4,
+      "seed_count": 5,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "match_11442_continue",
+      "offset": 12988,
+      "n_sources": 4,
+      "seed_count": 5,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "match_11442_square",
+      "offset": 0,
+      "n_sources": 4,
+      "seed_count": 5,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "match_11442_square",
+      "offset": 5008,
+      "n_sources": 4,
+      "seed_count": 5,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "match_20000_continue",
+      "offset": 0,
+      "n_sources": 4,
+      "seed_count": 5,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "match_20000_continue",
+      "offset": 13216,
+      "n_sources": 4,
+      "seed_count": 5,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "match_20000_square",
+      "offset": 0,
+      "n_sources": 4,
+      "seed_count": 5,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stage": "match_20000_square",
+      "offset": 4780,
+      "n_sources": 4,
+      "seed_count": 5,
+      "class_prob_linf": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

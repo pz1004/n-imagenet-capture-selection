@@ -2,6 +2,10 @@
 
 The study tables contain predictions and measurements for physical event-camera scans of ImageNet validation photographs. Kim et al. released the N-ImageNet recordings and ResNet-34 checkpoints. Yasuki et al. released the two-channel ConvNeXt-Base event classifier used in the independent replication. The whole-image gradient measurements use the ILSVRC 2012 source photographs. [N-ImageNet project](https://82magnolia.github.io/n_imagenet/) · [ConvNeXt-Base event teacher](https://github.com/snskysk/event2rgb-distillation/tree/4e18791efe2a547d9b1c2fab8e272df0777f491e) · [ImageNet downloads](https://www.image-net.org/challenges/LSVRC/2012/2012-downloads.php)
 
+## Same-axis and event-count controls in v1.12.0
+
+The release supplies source-ordered logits for the new recordings, five-draw mean probabilities for thinned follow-ups, capped-input probabilities, and condition-specific ResNet normalization moments and scores. The CPU results include 72 primary between-recording contrasts, all source decisions and paired draws, 80 input-control contrasts, cutoff and label-budget tables. [Archive layout and integrity](extensions/recording_controls/README.md) · [Downloads](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.12.0)
+
 ## Chronological blocks and duration-matched follow-ups
 
 The v1.11.0 release contains 99 numerical result files and four archives of per-photograph model scores for 60,000-event, 11.442-ms, 20-ms and hash-placed windows. The release manifest lists the array shapes and SHA-256 digests. [Block-study data and replay instructions](extensions/block_study/README.md) · [Release assets](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.11.0)
@@ -150,7 +154,7 @@ The [self-contained CPU result archive](https://github.com/pz1004/n-imagenet-cap
 
 ## File integrity
 
-`data_manifest.csv` lists the relative path, size in bytes and SHA-256 digest of each released data, table and provenance file, including the extension measurements and results. On Linux, run the following in the repository root to check every digest.
+`data_manifest.csv` lists the relative path, size in bytes and SHA-256 digest of each released data, table and provenance file, through the calibration and reference-fusion extensions. Subsequent releases provide file-level SHA-256 manifests with their assets. On Linux, run the following in the repository root to check every digest.
 
 ```sh
 awk -F, 'NR > 1 {print $3 "  " $1}' data_manifest.csv | sha256sum --check
