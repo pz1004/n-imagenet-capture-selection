@@ -1,0 +1,110 @@
+{
+  "model": "R34-Hist",
+  "features": [
+    "msp",
+    "entropy_nats",
+    "top2_margin",
+    "span_ms",
+    "events_per_ms",
+    "oi"
+  ],
+  "center": [
+    0.23462886723534684,
+    2.9843250655812508,
+    0.07583102593632451,
+    12.95729644268775,
+    2529.26182963567,
+    0.10560938588312849
+  ],
+  "scale": [
+    0.06968427954522431,
+    0.6432433082450877,
+    0.0585597153442105,
+    4.922403141035152,
+    634.5586868854705,
+    0.11887610981124236
+  ],
+  "intercept_slopes": [
+    -0.1031655720173147,
+    -0.24522368352225443,
+    -0.3113694506645473,
+    0.243994982190887,
+    -0.14985462909235966,
+    0.2441581492296715,
+    -0.24052871959366212
+  ],
+  "point": {
+    "n_requested": 10800.0,
+    "n_training_discordant": 253.0,
+    "n_training_square_only": 121.0,
+    "cal_chose_square": 0.0,
+    "n_selected_square": 5644.0,
+    "correct_continuation": 1994.0,
+    "correct_square": 2062.0,
+    "correct_selector": 2260.0,
+    "correct_oracle": 3058.0,
+    "gain_over_calibrated_pp": 0.7388888888888889,
+    "gain_over_stronger_pp": 0.55,
+    "oracle_fraction_calibrated_pct": 25.0,
+    "oracle_fraction_stronger_pct": 19.879518072289155
+  },
+  "bootstrap": {
+    "seed": 2026113002,
+    "draws": 2000,
+    "method": "percentile 95%, paired whole-class rerank and refit",
+    "intervals": {
+      "n_requested": [
+        10800.0,
+        10800.0
+      ],
+      "n_training_discordant": [
+        225.0,
+        283.0
+      ],
+      "n_training_square_only": [
+        100.0,
+        145.0
+      ],
+      "cal_chose_square": [
+        0.0,
+        1.0
+      ],
+      "n_selected_square": [
+        2951.325,
+        7776.474999999998
+      ],
+      "correct_continuation": [
+        1878.0,
+        2109.0
+      ],
+      "correct_square": [
+        1938.0,
+        2186.0
+      ],
+      "correct_selector": [
+        2072.975,
+        2354.0249999999996
+      ],
+      "correct_oracle": [
+        2923.0,
+        3190.0249999999996
+      ],
+      "gain_over_calibrated_pp": [
+        0.22770833333333335,
+        0.9
+      ],
+      "gain_over_stronger_pp": [
+        0.09159722222222222,
+        0.6694444444444444
+      ],
+      "oracle_fraction_calibrated_pct": [
+        8.315087066387045,
+        29.3528100845314
+      ],
+      "oracle_fraction_stronger_pct": [
+        3.3005383119361658,
+        23.829108980443895
+      ]
+    }
+  }
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "case": "Square alone corrects",
+    "eligible": 918,
+    "source_id": "n03337140/ILSVRC2012_val_00028423",
+    "hash_prefix": "13a2f9b8b0c616e4",
+    "truth": 553,
+    "blocks": [
+      {
+        "action": "first",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 464,
+        "effective": 464,
+        "pred_name": "buckle",
+        "member_sha256": "41882aa72f16f4e40a37e3ca8705ba4e329330c0fa39332063525bb416c67c04"
+      },
+      {
+        "action": "continue",
+        "start": 30000,
+        "stop": 60000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 493,
+        "effective": 493,
+        "pred_name": "chiffonier",
+        "member_sha256": "41882aa72f16f4e40a37e3ca8705ba4e329330c0fa39332063525bb416c67c04"
+      },
+      {
+        "action": "horizontal",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 745,
+        "effective": 745,
+        "pred_name": "projector",
+        "member_sha256": "9577a64978c8016f69801f59c5a3ffcec9d6ec018802a807ed67a058b751dd0f"
+      },
+      {
+        "action": "square",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 553,
+        "effective": 553,
+        "pred_name": "filing cabinet",
+        "member_sha256": "6219958189286ea7e05927b234cf4b027e51bd07ddeac87e36e430a40cad07f2"
+      }
+    ],
+    "truth_name": "filing cabinet"
+  },
+  {
+    "case": "Continuation alone corrects",
+    "eligible": 831,
+    "source_id": "n04479046/ILSVRC2012_val_00029051",
+    "hash_prefix": "1c83a6fd34b0f2c8",
+    "truth": 869,
+    "blocks": [
+      {
+        "action": "first",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 568,
+        "effective": 568,
+        "pred_name": "fur coat",
+        "member_sha256": "1e4c067131b4d9d224caa97287e98e5962d559174315e0df35069fa9c601df6a"
+      },
+      {
+        "action": "continue",
+        "start": 30000,
+        "stop": 60000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 869,
+        "effective": 869,
+        "pred_name": "trench coat",
+        "member_sha256": "1e4c067131b4d9d224caa97287e98e5962d559174315e0df35069fa9c601df6a"
+      },
+      {
+        "action": "horizontal",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 903,
+        "effective": 903,
+        "pred_name": "hair wig",
+        "member_sha256": "e26e54fcc913f1e96e860a776cf95f0a06ef6a0d846bc44f08e660db363923bf"
+      },
+      {
+        "action": "square",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 501,
+        "effective": 501,
+        "pred_name": "cloak",
+        "member_sha256": "ee5c4dc8715447b37eb524de3c21226578fbe59433a70aa29dce345469759268"
+      }
+    ],
+    "truth_name": "trench coat"
+  },
+  {
+    "case": "Square overturns",
+    "eligible": 854,
+    "source_id": "n02077923/ILSVRC2012_val_00012176",
+    "hash_prefix": "180fa5d042753974",
+    "truth": 150,
+    "blocks": [
+      {
+        "action": "first",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 150,
+        "effective": 150,
+        "pred_name": "sea lion",
+        "member_sha256": "139bd457afd27af1a30c2adc3955706ed262a017f5e81a8315a1ab01297d6de8"
+      },
+      {
+        "action": "continue",
+        "start": 30000,
+        "stop": 60000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 395,
+        "effective": 395,
+        "pred_name": "gar fish",
+        "member_sha256": "139bd457afd27af1a30c2adc3955706ed262a017f5e81a8315a1ab01297d6de8"
+      },
+      {
+        "action": "horizontal",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 58,
+        "effective": 58,
+        "pred_name": "water snake",
+        "member_sha256": "243c59e927349538b3dc8422e8a432f02b2dc29f12783163f675afc90421fbab"
+      },
+      {
+        "action": "square",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 2,
+        "effective": 2,
+        "pred_name": "great white shark",
+        "member_sha256": "72d9e5fbbd48520214f385c47f84a357bf27cd57f93581d7a40568abe492d5b3"
+      }
+    ],
+    "truth_name": "sea lion"
+  },
+  {
+    "case": "Continuation overturns",
+    "eligible": 745,
+    "source_id": "n02077923/ILSVRC2012_val_00012176",
+    "hash_prefix": "180fa5d042753974",
+    "truth": 150,
+    "blocks": [
+      {
+        "action": "first",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 150,
+        "effective": 150,
+        "pred_name": "sea lion",
+        "member_sha256": "139bd457afd27af1a30c2adc3955706ed262a017f5e81a8315a1ab01297d6de8"
+      },
+      {
+        "action": "continue",
+        "start": 30000,
+        "stop": 60000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 395,
+        "effective": 395,
+        "pred_name": "gar fish",
+        "member_sha256": "139bd457afd27af1a30c2adc3955706ed262a017f5e81a8315a1ab01297d6de8"
+      },
+      {
+        "action": "horizontal",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 58,
+        "effective": 58,
+        "pred_name": "water snake",
+        "member_sha256": "243c59e927349538b3dc8422e8a432f02b2dc29f12783163f675afc90421fbab"
+      },
+      {
+        "action": "square",
+        "start": 0,
+        "stop": 30000,
+        "n": 30000,
+        "evaluated": 1,
+        "pred": 2,
+        "effective": 2,
+        "pred_name": "great white shark",
+        "member_sha256": "72d9e5fbbd48520214f385c47f84a357bf27cd57f93581d7a40568abe492d5b3"
+      }
+    ],
+    "truth_name": "sea lion"
+  }
+]

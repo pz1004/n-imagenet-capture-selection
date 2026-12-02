@@ -1,0 +1,28 @@
+{
+  "reference_requests": 10800,
+  "completions": {
+    "30000": {
+      "histogram": 10679,
+      "convnext": 10696,
+      "eventclip": 10705
+    },
+    "60000": {
+      "histogram": 7543,
+      "convnext": 7636,
+      "eventclip": 7713
+    },
+    "90000": {
+      "histogram": 48,
+      "convnext": 47,
+      "eventclip": 57
+    },
+    "120000": {
+      "histogram": 1,
+      "convnext": 1,
+      "eventclip": 1
+    }
+  },
+  "bmax": 30000,
+  "time30_us": 11442,
+  "median_span_raw_us": 11442.0
+}

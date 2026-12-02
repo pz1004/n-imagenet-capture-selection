@@ -1,0 +1,24 @@
+{
+  "scenario": "B",
+  "triggers": [
+    {
+      "window": "time",
+      "budget": 20000,
+      "rule": "averaging",
+      "models": [
+        "convnext",
+        "eventclip"
+      ]
+    },
+    {
+      "window": "time",
+      "budget": 20000,
+      "rule": "replacement",
+      "models": [
+        "convnext",
+        "eventclip"
+      ]
+    }
+  ],
+  "all_longer_and_equal_time_intervals_nonpositive_or_cross_and_upper_below_1": false
+}

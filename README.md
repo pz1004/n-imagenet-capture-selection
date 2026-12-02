@@ -4,6 +4,10 @@ When does a second physical scan improve recognition, and can the first scan ide
 
 The Mini N-ImageNet pilot used 100 classes. The confirmation used the remaining 900 classes, with 9,000 images for cutoff calibration and selector fitting and 36,000 for evaluation. With Event Histogram and up to 30,000 events per capture, confidence ranked the correct scan higher in 75.61% of vertical-only successes and 68.33% of horizontal-only successes. The equally weighted mean was 71.97%. Across all 36,000 images, selecting the more confident scan corrected 2,015 errors and lost 1,875 correct predictions relative to always using the vertical scan. Accuracy rose from 37.08% to 37.47%.
 
+## Event count and elapsed time in v1.11.0
+
+When the first vertical scan triggered a follow-up on 30% of photographs, a second 30,000-event block gave similar cohort accuracy whether it came from the same vertical recording or a separate 6-mm square scan. At a fixed duration of 20 ms, the square improved accuracy by 0.44–1.14 percentage points across three classifiers and two decision rules. All six paired whole-class intervals excluded zero. The release includes the recording-length audit, per-photograph decisions, logits, bootstrap draws, error and orientation analyses, and calibration-fitted action selectors. [Block-study results and replay](extensions/block_study/README.md) · [v1.11.0 release](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.11.0)
+
 ## Starting trajectory, request budget and fusion in v1.10.0
 
 At a 30% request quota, replacing a horizontal first prediction with a vertical follow-up gained 2.95–5.61 percentage points over continuing horizontally across the three classifiers. From a 6-mm-diagonal square start, the gain over square continuation was 0.62–1.64 points. From vertical, the square and continuation met the retrospective one-point equivalence criterion under replacement and arithmetic averaging. [Starting-trajectory replay](extensions/budget_starts/README.md) · [Budget sweep and paired tests](extensions/budget_inference/README.md)

@@ -1,0 +1,65 @@
+{
+  "rows": [
+    {
+      "window": "events",
+      "budget": 30000,
+      "model": "eventclip",
+      "allocation": "directed",
+      "rule": "replacement",
+      "point_pp": -0.058333333333333334,
+      "whole_lo": -0.4000694444444445,
+      "whole_hi": 0.26666666666666666,
+      "first_accuracy": 41.644444444444446,
+      "square_complete_requested": 10788,
+      "continue_complete_requested": 10705,
+      "per_requested_pp": -0.19444444444444445
+    },
+    {
+      "window": "events",
+      "budget": 30000,
+      "model": "eventclip",
+      "allocation": "directed",
+      "rule": "averaging",
+      "point_pp": 0.09166666666666666,
+      "whole_lo": -0.23055555555555557,
+      "whole_hi": 0.3945138888888885,
+      "first_accuracy": 41.644444444444446,
+      "square_complete_requested": 10788,
+      "continue_complete_requested": 10705,
+      "per_requested_pp": 0.3055555555555555
+    },
+    {
+      "window": "events",
+      "budget": 30000,
+      "model": "eventclip",
+      "allocation": "random",
+      "rule": "replacement",
+      "point_pp": -0.4725,
+      "whole_lo": -0.7491875,
+      "whole_hi": -0.20075000000000046,
+      "first_accuracy": 41.644444444444446,
+      "square_complete_requested": 10788,
+      "continue_complete_requested": 10705,
+      "per_requested_pp": -1.575
+    },
+    {
+      "window": "events",
+      "budget": 30000,
+      "model": "eventclip",
+      "allocation": "random",
+      "rule": "averaging",
+      "point_pp": 0.005,
+      "whole_lo": -0.16920833333333332,
+      "whole_hi": 0.17666666666666667,
+      "first_accuracy": 41.644444444444446,
+      "square_complete_requested": 10788,
+      "continue_complete_requested": 10705,
+      "per_requested_pp": 0.016666666666666666
+    }
+  ],
+  "timing": {},
+  "bootstrap_seed": 2026113002,
+  "n": 36000,
+  "quota": 10800,
+  "bootstrap_draws": 2000
+}

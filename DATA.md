@@ -2,6 +2,10 @@
 
 The study tables contain predictions and measurements for physical event-camera scans of ImageNet validation photographs. Kim et al. released the N-ImageNet recordings and ResNet-34 checkpoints. Yasuki et al. released the two-channel ConvNeXt-Base event classifier used in the independent replication. The whole-image gradient measurements use the ILSVRC 2012 source photographs. [N-ImageNet project](https://82magnolia.github.io/n_imagenet/) · [ConvNeXt-Base event teacher](https://github.com/snskysk/event2rgb-distillation/tree/4e18791efe2a547d9b1c2fab8e272df0777f491e) · [ImageNet downloads](https://www.image-net.org/challenges/LSVRC/2012/2012-downloads.php)
 
+## Chronological blocks and duration-matched follow-ups
+
+The v1.11.0 release contains 99 numerical result files and four archives of per-photograph model scores for 60,000-event, 11.442-ms, 20-ms and hash-placed windows. The release manifest lists the array shapes and SHA-256 digests. [Block-study data and replay instructions](extensions/block_study/README.md) · [Release assets](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.11.0)
+
 ## Reference fusion and stronger-model verification
 
 The [reference fusion analysis](extensions/reference_fusion/README.md) reuses the four reference block logit archives published in [v1.8.0](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.8.0). The seven decision tables each contain all 36,000 test sources in the frozen order. Each table gives the action-specific replacement, probability-average and confidence-selector classes, plus the first-scan request indicator. Initial and follow-up classes use the full [1,000-class mapping](data/class_map.csv). The [results archive](https://github.com/pz1004/n-imagenet-capture-selection/releases/download/v1.9.0/capture-selection-results-v1.9.0.zip) contains these tables, estimates, count breakdowns and paired bootstrap draws. Its checksum file is attached to the release.

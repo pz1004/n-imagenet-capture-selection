@@ -1,0 +1,219 @@
+{
+  "n_common": 24212,
+  "request_overlap": 5976,
+  "counts": {
+    "all.prefix_requests.prefix_outcomes": {
+      "n": 36000,
+      "requested": 10800,
+      "square_only": 1225,
+      "continue_only": 1246
+    },
+    "all.prefix_requests.hash_outcomes": {
+      "n": 36000,
+      "requested": 10800,
+      "square_only": 1259,
+      "continue_only": 1214
+    },
+    "all.hash_requests.prefix_outcomes": {
+      "n": 36000,
+      "requested": 10800,
+      "square_only": 1379,
+      "continue_only": 1179
+    },
+    "all.hash_requests.hash_outcomes": {
+      "n": 36000,
+      "requested": 10800,
+      "square_only": 1429,
+      "continue_only": 1030
+    },
+    "common_complete.prefix_requests.prefix_outcomes": {
+      "n": 24212,
+      "requested": 7356,
+      "square_only": 855,
+      "continue_only": 848
+    },
+    "common_complete.prefix_requests.hash_outcomes": {
+      "n": 24212,
+      "requested": 7356,
+      "square_only": 859,
+      "continue_only": 827
+    },
+    "common_complete.hash_requests.prefix_outcomes": {
+      "n": 24212,
+      "requested": 7360,
+      "square_only": 977,
+      "continue_only": 778
+    },
+    "common_complete.hash_requests.hash_outcomes": {
+      "n": 24212,
+      "requested": 7360,
+      "square_only": 904,
+      "continue_only": 761
+    }
+  },
+  "prefix_anchor_draws_verified": 2000,
+  "rows": [
+    {
+      "model": "eventclip",
+      "metric": "all.prefix_requests.prefix_outcomes",
+      "point_pp": -0.058333333333333334,
+      "whole_class_lo": -0.4000694444444445,
+      "whole_class_hi": 0.26666666666666666,
+      "within_class_lo": -0.32784722222222223,
+      "within_class_hi": 0.20555555555555555
+    },
+    {
+      "model": "eventclip",
+      "metric": "all.prefix_requests.hash_outcomes",
+      "point_pp": 0.125,
+      "whole_class_lo": -0.175,
+      "whole_class_hi": 0.4583333333333333,
+      "within_class_lo": -0.13055555555555556,
+      "within_class_hi": 0.4083333333333333
+    },
+    {
+      "model": "eventclip",
+      "metric": "all.hash_requests.prefix_outcomes",
+      "point_pp": 0.5555555555555556,
+      "whole_class_lo": 0.21097222222222223,
+      "whole_class_hi": 0.9027777777777778,
+      "within_class_lo": 0.3027083333333333,
+      "within_class_hi": 0.8361111111111111
+    },
+    {
+      "model": "eventclip",
+      "metric": "all.hash_requests.hash_outcomes",
+      "point_pp": 1.1083333333333334,
+      "whole_class_lo": 0.8027083333333334,
+      "whole_class_hi": 1.4333333333333333,
+      "within_class_lo": 0.8499305555555555,
+      "within_class_hi": 1.3695138888888885
+    },
+    {
+      "model": "eventclip",
+      "metric": "all.hash_minus_prefix_outcomes_on_prefix_requests",
+      "point_pp": 0.18333333333333335,
+      "whole_class_lo": -0.20840277777777777,
+      "whole_class_hi": 0.6027777777777779,
+      "within_class_lo": -0.16388888888888892,
+      "within_class_hi": 0.5722222222222222
+    },
+    {
+      "model": "eventclip",
+      "metric": "all.hash_minus_prefix_outcomes_on_hash_requests",
+      "point_pp": 0.5527777777777778,
+      "whole_class_lo": 0.12777777777777777,
+      "whole_class_hi": 0.9584027777777773,
+      "within_class_lo": 0.1970833333333332,
+      "within_class_hi": 0.8972222222222221
+    },
+    {
+      "model": "eventclip",
+      "metric": "all.hash_minus_prefix_requests_on_prefix_outcomes",
+      "point_pp": 0.6138888888888889,
+      "whole_class_lo": 0.3472222222222222,
+      "whole_class_hi": 0.8916666666666666,
+      "within_class_lo": 0.34444444444444444,
+      "within_class_hi": 0.8944444444444444
+    },
+    {
+      "model": "eventclip",
+      "metric": "all.hash_minus_prefix_requests_on_hash_outcomes",
+      "point_pp": 0.9833333333333334,
+      "whole_class_lo": 0.6888888888888889,
+      "whole_class_hi": 1.2583333333333333,
+      "within_class_lo": 0.6916666666666668,
+      "within_class_hi": 1.25
+    },
+    {
+      "model": "eventclip",
+      "metric": "all.diagonal_change",
+      "point_pp": 1.1666666666666667,
+      "whole_class_lo": 0.7582638888888888,
+      "whole_class_hi": 1.5888888888888888,
+      "within_class_lo": 0.8082638888888889,
+      "within_class_hi": 1.5278472222222217
+    },
+    {
+      "model": "eventclip",
+      "metric": "common_full.prefix_requests.prefix_outcomes",
+      "point_pp": 0.028911283660994547,
+      "whole_class_lo": -0.34943741675950396,
+      "whole_class_hi": 0.39666266843022413,
+      "within_class_lo": -0.2948641542360235,
+      "within_class_hi": 0.3632131937027444
+    },
+    {
+      "model": "eventclip",
+      "metric": "common_full.prefix_requests.hash_outcomes",
+      "point_pp": 0.1321658681645465,
+      "whole_class_lo": -0.2172890655407558,
+      "whole_class_hi": 0.5194878097909408,
+      "within_class_lo": -0.19053734317809953,
+      "within_class_hi": 0.47755985676190915
+    },
+    {
+      "model": "eventclip",
+      "metric": "common_full.hash_requests.prefix_outcomes",
+      "point_pp": 0.8219064926482735,
+      "whole_class_lo": 0.41331013630316854,
+      "whole_class_hi": 1.2099602581703444,
+      "within_class_lo": 0.48125343318602987,
+      "within_class_hi": 1.1521586095353606
+    },
+    {
+      "model": "eventclip",
+      "metric": "common_full.hash_requests.hash_outcomes",
+      "point_pp": 0.5906162233603172,
+      "whole_class_lo": 0.2497238324378825,
+      "whole_class_hi": 0.9592090635123449,
+      "within_class_lo": 0.2819544357609219,
+      "within_class_hi": 0.9347683685481872
+    },
+    {
+      "model": "eventclip",
+      "metric": "common_full.hash_minus_prefix_outcomes_on_prefix_requests",
+      "point_pp": 0.10325458450355196,
+      "whole_class_lo": -0.3391527206128052,
+      "whole_class_hi": 0.5668114851304913,
+      "within_class_lo": -0.3181907558827374,
+      "within_class_hi": 0.5620854353664304
+    },
+    {
+      "model": "eventclip",
+      "metric": "common_full.hash_minus_prefix_outcomes_on_hash_requests",
+      "point_pp": -0.23129026928795637,
+      "whole_class_lo": -0.6880223338943777,
+      "whole_class_hi": 0.2605208635495626,
+      "within_class_lo": -0.6565140972935526,
+      "within_class_hi": 0.20927936052043403
+    },
+    {
+      "model": "eventclip",
+      "metric": "common_full.hash_minus_prefix_requests_on_prefix_outcomes",
+      "point_pp": 0.7929952089872789,
+      "whole_class_lo": 0.4547432960580865,
+      "whole_class_hi": 1.1217938471097895,
+      "within_class_lo": 0.43750266019974915,
+      "within_class_hi": 1.1236464199699654
+    },
+    {
+      "model": "eventclip",
+      "metric": "common_full.hash_minus_prefix_requests_on_hash_outcomes",
+      "point_pp": 0.45845035519577065,
+      "whole_class_lo": 0.11179385469214205,
+      "whole_class_hi": 0.7959172034491488,
+      "within_class_lo": 0.11979105309375496,
+      "within_class_hi": 0.7752113946769812
+    },
+    {
+      "model": "eventclip",
+      "metric": "common_full.diagonal_change",
+      "point_pp": 0.5617049396993226,
+      "whole_class_lo": 0.09905750988086569,
+      "whole_class_hi": 1.0452713332026093,
+      "within_class_lo": 0.12401258784128145,
+      "within_class_hi": 1.0021104135714802
+    }
+  ]
+}

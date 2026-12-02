@@ -1,0 +1,14 @@
+{
+  "checked_utc": "2026-12-01T17:45:07.177034+00:00",
+  "sha256": {
+    "full-confirmation/checks/split_manifest.csv": "97543b377f4e606bd7984767e6e5436fe509a8585f5f556f68e7a481f965bb01",
+    "full-confirmation/checks/class_map.csv": "8e51451f7d596d33b4a6d06de7c91a2493efff1b6feb75d4f745a0c7499dd346",
+    "extracted_val_mode_6.zip": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11",
+    "extracted_val_mode_7.zip": "14ec6980bcc9f5592389448fd10e63690e93fa04a52b8ac59107f1737b3053ff",
+    "extracted_val_mode_3.zip": "fb10f2db81f4a9ae0147997bb51e6625786d437363173744607c7cca7fdf3615",
+    "histogram.tar": "be0191be61aa77b0ecee98147a0a8212279d9a259f5c0e5b4926a9a573d520c6",
+    "convnext_B_dist.tar": "675d87cb751fb5ee00b7f5f5a1653ead89d99bd2df5cf08eb1070ae74bbe3102",
+    "ft_text_fsclip_nin_params-vitb16-all_data.pth": "e6cf3567c299703cf59cea39163b0ef9d1018300eec718cd92d57fc1aa393ebb",
+    "ViT-B-16.pt": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f"
+  }
+}
