@@ -1092,3 +1092,12 @@
 !/extensions/paired_replay/paired-results.json
 !/extensions/paired_replay/precision.py
 !/extensions/paired_replay/paired_check.py
+
+# Observation controls and class sampling
+!/extensions/observation_controls/
+!/extensions/observation_controls/README.md
+!/extensions/observation_controls/ncaltech-gradient-recognition.csv
+!/extensions/observation_controls/ncaltech-results.csv
+!/extensions/observation_controls/nimagenet-activity.csv
+!/extensions/observation_controls/nimagenet-recognition.csv
+!/extensions/observation_controls/precision-and-comparisons.json

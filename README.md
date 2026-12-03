@@ -4,6 +4,10 @@ When does a second physical scan improve recognition, and can the first scan ide
 
 The Mini N-ImageNet pilot used 100 classes. The confirmation used the remaining 900 classes, with 9,000 images for cutoff calibration and selector fitting and 36,000 for evaluation. With Event Histogram and up to 30,000 events per capture, confidence ranked the correct scan higher in 75.61% of vertical-only successes and 68.33% of horizontal-only successes. The equally weighted mean was 71.97%. Across all 36,000 images, selecting the more confident scan corrected 2,015 errors and lost 1,875 correct predictions relative to always using the vertical scan. Accuracy rose from 37.08% to 37.47%.
 
+## Observation controls in v1.14.0
+
+The five-fold N-Caltech101 replay distinguishes the start of a later commanded movement from its matching phase and includes all 8,709 recordings. The N-ImageNet controls relate source-image gradients to event rates and recognition on the same photographs. The label-budget analysis separates fixed classes from changes in the class mix. [Reproduction instructions](extensions/observation_controls/README.md) · [v1.14.0 release](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.14.0)
+
 ## Paired second observations in v1.13.0
 
 At a 30% request rate, the primary N-ImageNet comparison evaluated a square prefix and uninterrupted vertical collection on the same photographs. This release includes follow-up accuracies and probability averaging, gradient subgroups, request-score comparisons, and a check of projected annotation precision. On a second dataset, N-Caltech101, replacing continuation with a 25-ms block from the third commanded saccade cost 2.24 accuracy points across 1,742 test photographs. [Reproduction instructions](extensions/paired_replay/README.md) · [v1.13.0 release](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.13.0)
