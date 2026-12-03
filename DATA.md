@@ -2,6 +2,10 @@
 
 The study tables contain predictions and measurements for physical event-camera scans of ImageNet validation photographs. Kim et al. released the N-ImageNet recordings and ResNet-34 checkpoints. Yasuki et al. released the two-channel ConvNeXt-Base event classifier used in the independent replication. The whole-image gradient measurements use the ILSVRC 2012 source photographs. [N-ImageNet project](https://82magnolia.github.io/n_imagenet/) · [ConvNeXt-Base event teacher](https://github.com/snskysk/event2rgb-distillation/tree/4e18791efe2a547d9b1c2fab8e272df0777f491e) · [ImageNet downloads](https://www.image-net.org/challenges/LSVRC/2012/2012-downloads.php)
 
+## Continued acquisition in v1.15.0
+
+The numerical archive contains requested-item error tables, fold assignments, training records, ten new checkpoints and out-of-fold scores. The replay inputs include the original N-Caltech101 run and the N-ImageNet decisions for all candidate follow-ups. The technical companion documents additional comparisons and their chronology. [Results and replay instructions](extensions/continuation_benchmark/README.md) · [v1.15.0 release](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.15.0)
+
 ## Observation controls in v1.14.0
 
 The release includes five N-Caltech101 checkpoints, out-of-fold logits, fold assignments, event counts, source-gradient summaries, class-specific effects and replay code. N-ImageNet materials include per-source event-rate inputs, recognition comparisons and a compact precision replay. [Reproduction instructions](extensions/observation_controls/README.md) · [v1.14.0 release](https://github.com/pz1004/n-imagenet-capture-selection/releases/tag/v1.14.0)

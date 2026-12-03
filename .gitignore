@@ -1101,3 +1101,14 @@
 !/extensions/observation_controls/nimagenet-activity.csv
 !/extensions/observation_controls/nimagenet-recognition.csv
 !/extensions/observation_controls/precision-and-comparisons.json
+
+# Continuation, paired errors and saccade training seeds
+!/extensions/continuation_benchmark/
+!/extensions/continuation_benchmark/README.md
+!/extensions/continuation_benchmark/continuation-recovery.csv
+!/extensions/continuation_benchmark/phase-minus-onset.csv
+!/extensions/continuation_benchmark/recording-disagreement-contrasts.csv
+!/extensions/continuation_benchmark/recording-error-overlap.csv
+!/extensions/continuation_benchmark/saccade-disagreement-contrasts.csv
+!/extensions/continuation_benchmark/saccade-error-overlap.csv
+!/extensions/continuation_benchmark/saccade-seeds.csv
