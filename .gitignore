@@ -1084,3 +1084,11 @@
 !/extensions/recording_controls/stats/validation.json
 !/extensions/recording_controls/stats/verify.py
 !/extensions/recording_controls/timing_points.json
+
+# Paired replay and precision transport
+!/extensions/paired_replay/
+!/extensions/paired_replay/README.md
+!/extensions/paired_replay/precision.csv
+!/extensions/paired_replay/paired-results.json
+!/extensions/paired_replay/precision.py
+!/extensions/paired_replay/paired_check.py
