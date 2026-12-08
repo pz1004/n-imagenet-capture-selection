@@ -1,0 +1,203 @@
+{
+  "cells": 72,
+  "runs": {
+    "horizontal_events30000_convnext": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 11544,
+      "all_axis_complete": 35797,
+      "directed_requests": 10800,
+      "source_sha256": "1e411cf282f4edb628390c6c4db0e19ed811aecbdba9bec977b969aa355c0ad2"
+    },
+    "horizontal_events30000_eventclip": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 12680,
+      "all_axis_complete": 35797,
+      "directed_requests": 10800,
+      "source_sha256": "36590ef72b64a573d592d52470d27a0af9db635e61a6cb620f006fc3989b9c8b"
+    },
+    "horizontal_events30000_histogram": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 8692,
+      "all_axis_complete": 35797,
+      "directed_requests": 10800,
+      "source_sha256": "2848aed5a2b926a301c9cdc099dd574d6fa2aba5ca4479c342dbd1039f558690"
+    },
+    "horizontal_time11442_convnext": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 11453,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "ebb960dc595ff9e429d43a80a232fa707deecb11b40dccdd6aedf9b943f8c129"
+    },
+    "horizontal_time11442_eventclip": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 11726,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "ff249b1fdfc95cae61ea549a33c28cd4392ebbb8c48d480b18a251e0e6f8c87e"
+    },
+    "horizontal_time11442_histogram": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 8886,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "5e9de17d840db39d13adc1f5964df7e6b26d06c95c1fb85de24d1b674257694a"
+    },
+    "horizontal_time20000_convnext": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 10278,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "c811b34b602db05b6f2a69cc642897ab05c85bd17a95f5c6377647e17b2805b7"
+    },
+    "horizontal_time20000_eventclip": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 13911,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "ab09aa3165b697bc77d79812ec82ea6cd605b5867eb937e681b99bb5e7b7cc76"
+    },
+    "horizontal_time20000_histogram": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 7188,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "9872adae1d2f3b00fd78c0e6f59f6796cc91b209b3dbc52324e3af8bdb2edcb1"
+    },
+    "vertical_events30000_convnext": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 16942,
+      "all_axis_complete": 35818,
+      "directed_requests": 10800,
+      "source_sha256": "2c68dce8a89fdf9d3f9d38e2ed35ad3d2d145ae800d086e8f2558a2d46ac7926"
+    },
+    "vertical_events30000_eventclip": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 14992,
+      "all_axis_complete": 35818,
+      "directed_requests": 10800,
+      "source_sha256": "220b07d8be049ac82c4fa7a57caa1d9fbcf1e79e09cf7af80cdae82eb59206cf"
+    },
+    "vertical_events30000_histogram": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 13767,
+      "all_axis_complete": 35818,
+      "directed_requests": 10800,
+      "source_sha256": "52b0f3d10ca938e7625a60c8eb261526e7c1c1a9a43e1af7f2b8af497f572a6d"
+    },
+    "vertical_time11442_convnext": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 15765,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "3acb1d291133c49866797b72231c0820fb5c0d7827c1f1f381a364aac5e89645"
+    },
+    "vertical_time11442_eventclip": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 14004,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "0029f18c87cd00fbe3164257f545b066ab0f20753805376a8fe3e838a912455e"
+    },
+    "vertical_time11442_histogram": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 12937,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "8e57c2f0cfc890fb1b35c9ad09e62de6ec22429361e727dc22c275c20d3045db"
+    },
+    "vertical_time20000_convnext": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 11209,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "5bea91bf18c287818f556573ced9ec3dfb27b82ebae328af4456d935fd97afeb"
+    },
+    "vertical_time20000_eventclip": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 14705,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "e57451f791e16b2d0702dd61d2be9b08147a70fda5e65c826d4388678c5deac1"
+    },
+    "vertical_time20000_histogram": {
+      "bootstrap_shape": [
+        2000,
+        20
+      ],
+      "explicit_duplicate_class_draws": 12,
+      "first_correct": 8913,
+      "all_axis_complete": 36000,
+      "directed_requests": 10800,
+      "source_sha256": "e331431d423f5705b2f58287f52d54a25334a759ae89c72dff7b3309792f5291"
+    }
+  }
+}

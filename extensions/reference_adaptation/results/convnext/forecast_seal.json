@@ -1,0 +1,25 @@
+{
+  "n_policy": 4500,
+  "quota": 1350,
+  "forecast_pp": {
+    "convnext": {
+      "horizontal": {
+        "uniform": -4.04,
+        "directed": -1.9111111111111112
+      },
+      "square": {
+        "uniform": -0.18666666666666668,
+        "directed": 0.4444444444444445
+      }
+    }
+  },
+  "statistical_protocol_sha256": "451a3049262e73b6d1f60b291b020700e18948012c7bf469b2c555d5171873ab",
+  "manifest_sha256": "97543b377f4e606bd7984767e6e5436fe509a8585f5f556f68e7a481f965bb01",
+  "source_csv_sha256": {
+    "first": "017d34e0421c663c2a86eae24e7129c1d5f68c9ab5268bd92d5ebf915e7dff34",
+    "continue": "27a89469fd7c4720f6ceb314091ee82795e7ae7d9f9a0f268db1003783d54623",
+    "horizontal": "5dc8e84963a12f50cd95c68cef6db2b754572a19add055b9963035acaaea3558",
+    "square": "595bec3940015f9830c57c307f007ebb5e04978af623fe22486ed855a2d1bd16"
+  },
+  "sealed_utc": "2026-11-30T15:45:02.910701+00:00"
+}

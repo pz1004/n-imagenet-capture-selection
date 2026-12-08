@@ -1,0 +1,33 @@
+{
+  "state": [
+    "released",
+    "seed1",
+    "seed2",
+    "seed3",
+    "seed4",
+    "seed5",
+    "adapted_mean",
+    "adapted_minus_released"
+  ],
+  "metric": [
+    "directed",
+    "uniform",
+    "directed_minus_uniform",
+    "released_list",
+    "common_complete",
+    "cal_uniform",
+    "cal_directed",
+    "uniform_error",
+    "directed_error"
+  ],
+  "alternative": [
+    "horizontal",
+    "square"
+  ],
+  "draw_axes": [
+    "draw",
+    "state",
+    "metric",
+    "alternative"
+  ]
+}

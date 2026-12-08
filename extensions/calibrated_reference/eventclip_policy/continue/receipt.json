@@ -1,0 +1,22 @@
+{
+  "mode": "continue",
+  "rows": 4500,
+  "split": "policy",
+  "archive_sha256": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11",
+  "checkpoint_sha256": "e6cf3567c299703cf59cea39163b0ef9d1018300eec718cd92d57fc1aa393ebb",
+  "max_anchor_logit_error": 0.024538040161132812,
+  "anchor_ids": [
+    "n04204238/ILSVRC2012_val_00048927",
+    "n07717556/ILSVRC2012_val_00032116",
+    "n04146614/ILSVRC2012_val_00015048",
+    "n03124043/ILSVRC2012_val_00010789",
+    "n02974003/ILSVRC2012_val_00044931",
+    "n04328186/ILSVRC2012_val_00035731",
+    "n04606251/ILSVRC2012_val_00009749",
+    "n03065424/ILSVRC2012_val_00029746"
+  ],
+  "files": {
+    "logits.npy": "5ad72114fc1674cd6630109eabe193bdfaab89265b1a36d33b0897aeabff561e",
+    "predictions.csv": "0ff51021d8575eb40e4b2f3cf3b0adb780975ae70e116e66589019d982df6ca6"
+  }
+}

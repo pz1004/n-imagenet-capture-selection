@@ -1,0 +1,63 @@
+{
+  "classifier": "R34-Hist",
+  "assumed_switch_overhead_ms": 10,
+  "window_ms": 10,
+  "n": 36000,
+  "quota": 10800,
+  "fusion": "mean of all available class probability vectors",
+  "horizon_ms_after_first_start": {
+    "stop": 10,
+    "ordinary": 20,
+    "extended": 30,
+    "square": 30
+  },
+  "complete_all": {
+    "square": 36000,
+    "first": 36000,
+    "ordinary": 35998,
+    "extra": 35997
+  },
+  "complete_requested": {
+    "square": 10800,
+    "first": 10800,
+    "ordinary": 10798,
+    "extra": 10800
+  },
+  "inference_ms_charged": 0,
+  "accuracy_pct": {
+    "stop": 37.55,
+    "ordinary": 39.69722222222222,
+    "extended": 40.541666666666664,
+    "square": 40.147222222222226
+  },
+  "whole_class_draws": 2000,
+  "contrasts": {
+    "square_minus_ordinary": {
+      "cohort_pp": 0.45,
+      "ci95": [
+        0.11937500000000001,
+        0.825069444444444
+      ],
+      "corrections": 1105,
+      "losses": 943
+    },
+    "extended_minus_ordinary": {
+      "cohort_pp": 0.8444444444444444,
+      "ci95": [
+        0.6582638888888889,
+        1.0583333333333333
+      ],
+      "corrections": 605,
+      "losses": 301
+    },
+    "square_minus_extended": {
+      "cohort_pp": -0.39444444444444443,
+      "ci95": [
+        -0.7389583333333334,
+        -0.016666666666666666
+      ],
+      "corrections": 978,
+      "losses": 1120
+    }
+  }
+}

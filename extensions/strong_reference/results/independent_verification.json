@@ -1,0 +1,72 @@
+{
+  "native_and_constrained_original": {
+    "native": {
+      "correct": 26590,
+      "count": 50000,
+      "accuracy": 53.18,
+      "mean_logit_argmax_correct": 26524
+    },
+    "original30k": {
+      "correct": 22373,
+      "count": 50000,
+      "accuracy": 44.746,
+      "mean_logit_argmax_correct": 22373
+    }
+  },
+  "verified_class_count": 1000,
+  "calibration_parity_pairs": 18,
+  "eventbind_calibration_prompt_max_abs_shift": 3.1317195892333984,
+  "policy": {
+    "test_sources": 36000,
+    "request_count": 10800,
+    "logit_mixture_argmax_checks": 108000,
+    "contrasts_per_draw": 13,
+    "resampling_designs": 2,
+    "paired_draws_per_design": 2000,
+    "largest_absolute_draw_error_pp": 4.440892098500626e-16,
+    "verified_counts": {
+      "replace.continue": {
+        "correct": 15889,
+        "rescues": 1654,
+        "losses": 757,
+        "correct_third_class": 0,
+        "completed": 10705
+      },
+      "average.continue": {
+        "correct": 16045,
+        "rescues": 1520,
+        "losses": 467,
+        "correct_third_class": 88,
+        "completed": 10705
+      },
+      "replace.horizontal": {
+        "correct": 15525,
+        "rescues": 1487,
+        "losses": 954,
+        "correct_third_class": 0,
+        "completed": 10750
+      },
+      "average.horizontal": {
+        "correct": 15797,
+        "rescues": 1419,
+        "losses": 614,
+        "correct_third_class": 100,
+        "completed": 10750
+      },
+      "replace.square": {
+        "correct": 15868,
+        "rescues": 1713,
+        "losses": 837,
+        "correct_third_class": 0,
+        "completed": 10788
+      },
+      "average.square": {
+        "correct": 16078,
+        "rescues": 1622,
+        "losses": 536,
+        "correct_third_class": 107,
+        "completed": 10788
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "completed": "2026-11-30T15:40:44.836513+00:00",
+  "split": "test",
+  "mode": "horizontal",
+  "n": 36000,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "cuda": "12.8",
+  "prior_anchor_logit_max_absolute_error": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0
+  },
+  "test_prefix_released_max_abs": 0.0,
+  "chronological_parity": {
+    "sources": [
+      "n04204238/ILSVRC2012_val_00013624",
+      "n04204238/ILSVRC2012_val_00023494",
+      "n04204238/ILSVRC2012_val_00049804",
+      "n04204238/ILSVRC2012_val_00037482",
+      "n04204238/ILSVRC2012_val_00012266",
+      "n03297495/ILSVRC2012_val_00017000",
+      "n03297495/ILSVRC2012_val_00028777",
+      "n03297495/ILSVRC2012_val_00027575",
+      "n03297495/ILSVRC2012_val_00030154",
+      "n03297495/ILSVRC2012_val_00023386",
+      "n02088238/ILSVRC2012_val_00000992",
+      "n02088238/ILSVRC2012_val_00008311",
+      "n02088238/ILSVRC2012_val_00015405",
+      "n02088238/ILSVRC2012_val_00027114",
+      "n02088238/ILSVRC2012_val_00023939",
+      "n03337140/ILSVRC2012_val_00005667",
+      "n03337140/ILSVRC2012_val_00030471",
+      "n03337140/ILSVRC2012_val_00022144",
+      "n03337140/ILSVRC2012_val_00045967",
+      "n03337140/ILSVRC2012_val_00032599",
+      "n02447366/ILSVRC2012_val_00009254",
+      "n02447366/ILSVRC2012_val_00036141",
+      "n02447366/ILSVRC2012_val_00034872",
+      "n02447366/ILSVRC2012_val_00043982",
+      "n02447366/ILSVRC2012_val_00044044",
+      "n04081281/ILSVRC2012_val_00007483",
+      "n04081281/ILSVRC2012_val_00038151",
+      "n04081281/ILSVRC2012_val_00043286",
+      "n04081281/ILSVRC2012_val_00043267",
+      "n04081281/ILSVRC2012_val_00048227",
+      "n03467068/ILSVRC2012_val_00011622",
+      "n03467068/ILSVRC2012_val_00049891"
+    ],
+    "prefix_or_continuation_tensors_verified": 32,
+    "old_hash_logits_max_abs": 0.0
+  },
+  "protocol_sha256": "1dda0dd1564f88cccfa0eec753e7315d4d7ca10fe81cde0c0d97f4405ce57c87",
+  "source_sha256": "3acee18c78b140703913048a34da160c9f0128c0d5e6c975ba68210f4fc8afa0",
+  "archive_sha256": "14ec6980bcc9f5592389448fd10e63690e93fa04a52b8ac59107f1737b3053ff",
+  "state_sha256": {
+    "1": "9d9784f7fb81fb9279eb83f6892bee8ea939c9490cd84495d337fd0de98d11f5",
+    "2": "09922fcc3c95b54e20ceb99d12ef420d46cd58b67d68a123a49a3758a5d39ef7",
+    "3": "7b6d5dee5fe4f7d7ef926e9f1b94c3322dd357e1cdcbd53660f09abf3c8e60b8",
+    "4": "c2f72a60efd80d86fccd46a3c96818e23316aa18544b624fb55e0c1d50f28568",
+    "5": "859daf4f665d29be43e3006ffd59c7bbae4fa7864a6f90740d1da128d9d442f1"
+  },
+  "files": {
+    "logits_s4.npy": "64593b04a40163504cb5d48b40ff852ab211bab252f5d8f7354399f259aaba52",
+    "logits_s3.npy": "24e60ab999b6a23dc4aa989425fa586acca2f0f309fde81c51dc2390d95b2ac9",
+    "logits_s2.npy": "e40b5a972acff6c220eff1541ec8fde172fb90521524bf5138590d43e3806f91",
+    "logits_s1.npy": "aa615f0e8a5b1c153bb1a90255620201699ad6984ca4a5066041c096aecc1ba4",
+    "logits_s5.npy": "7ffcb997557407e498d3bcab5df7623c76b078fe391ca936fcc96475e4332a4f",
+    "predictions.csv.gz": "447cb7c3e5507daab9be618ea884fb09f6c5b1eb9cd3fa1d9b2a6c50d14a8aa5",
+    "logits_s0.npy": "ca75530891ef96e67016ec134cb5744f3a010c66ed27528d131402fb2ac92ee6"
+  }
+}

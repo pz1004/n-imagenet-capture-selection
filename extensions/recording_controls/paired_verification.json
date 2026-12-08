@@ -1,0 +1,8 @@
+{
+  "direct_from_source_class_comparisons": 360,
+  "shared_raw_estimate_and_interval_triples": 24,
+  "test_photographs": 36000,
+  "whole_classes": 900,
+  "fallback_per_source": "verified for every axis follow-up, rule and budget",
+  "nominal_requested_per_classifier": 10800
+}

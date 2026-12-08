@@ -1,0 +1,8 @@
+{
+  "whole_class_convnext.npy": "e730f815c26760866588c8a4dd5e35213f03c090dfe7fe0efa8f58d904f07b6f",
+  "whole_class_eventclip.npy": "eedd36028d51b82f17bac01841a2eab514d48d167e334c892907bc503e3c2174",
+  "whole_class_histogram.npy": "a15e1107e98526b88c8971b1cd99fea914b977dfa3f3a9b3884d9586416c1222",
+  "within_class_convnext.npy": "01859749d54daf45cd22dce4d719263518e39e47021a2c0feb8f126751100ee5",
+  "within_class_eventclip.npy": "a23fc6bd038c740db500af0088995655d24487d350a2fce6629c0c202d050452",
+  "within_class_histogram.npy": "8225f0889d5ff7ca800fdcc7e45c2fc954ea6eb5775823fa36c78ba943d360f7"
+}

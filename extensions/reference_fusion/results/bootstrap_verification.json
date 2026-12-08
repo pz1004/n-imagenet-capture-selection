@@ -1,0 +1,7 @@
+{
+  "draws_per_design": 2000,
+  "maximum_absolute_replacement_error_pp": 1.3766765505351941e-14,
+  "state_rows_checked": 8,
+  "allocations_per_row": 3,
+  "contrasts": 2
+}

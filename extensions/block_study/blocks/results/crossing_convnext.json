@@ -1,0 +1,219 @@
+{
+  "n_common": 24212,
+  "request_overlap": 6017,
+  "counts": {
+    "all.prefix_requests.prefix_outcomes": {
+      "n": 36000,
+      "requested": 10800,
+      "square_only": 1187,
+      "continue_only": 1119
+    },
+    "all.prefix_requests.hash_outcomes": {
+      "n": 36000,
+      "requested": 10800,
+      "square_only": 1086,
+      "continue_only": 1071
+    },
+    "all.hash_requests.prefix_outcomes": {
+      "n": 36000,
+      "requested": 10800,
+      "square_only": 1233,
+      "continue_only": 1109
+    },
+    "all.hash_requests.hash_outcomes": {
+      "n": 36000,
+      "requested": 10800,
+      "square_only": 1307,
+      "continue_only": 979
+    },
+    "common_complete.prefix_requests.prefix_outcomes": {
+      "n": 24212,
+      "requested": 7342,
+      "square_only": 827,
+      "continue_only": 739
+    },
+    "common_complete.prefix_requests.hash_outcomes": {
+      "n": 24212,
+      "requested": 7342,
+      "square_only": 755,
+      "continue_only": 749
+    },
+    "common_complete.hash_requests.prefix_outcomes": {
+      "n": 24212,
+      "requested": 7270,
+      "square_only": 867,
+      "continue_only": 719
+    },
+    "common_complete.hash_requests.hash_outcomes": {
+      "n": 24212,
+      "requested": 7270,
+      "square_only": 797,
+      "continue_only": 698
+    }
+  },
+  "prefix_anchor_draws_verified": 2000,
+  "rows": [
+    {
+      "model": "convnext",
+      "metric": "all.prefix_requests.prefix_outcomes",
+      "point_pp": 0.18888888888888888,
+      "whole_class_lo": -0.15569444444444444,
+      "whole_class_hi": 0.5389583333333329,
+      "within_class_lo": -0.050069444444444444,
+      "within_class_hi": 0.45555555555555555
+    },
+    {
+      "model": "convnext",
+      "metric": "all.prefix_requests.hash_outcomes",
+      "point_pp": 0.041666666666666664,
+      "whole_class_lo": -0.26666666666666666,
+      "whole_class_hi": 0.33611111111111114,
+      "within_class_lo": -0.19729166666666664,
+      "within_class_hi": 0.2833333333333333
+    },
+    {
+      "model": "convnext",
+      "metric": "all.hash_requests.prefix_outcomes",
+      "point_pp": 0.34444444444444444,
+      "whole_class_lo": 0.011041666666666672,
+      "whole_class_hi": 0.7194444444444444,
+      "within_class_lo": 0.094375,
+      "within_class_hi": 0.6138888888888889
+    },
+    {
+      "model": "convnext",
+      "metric": "all.hash_requests.hash_outcomes",
+      "point_pp": 0.9111111111111111,
+      "whole_class_lo": 0.6138888888888889,
+      "whole_class_hi": 1.2445138888888885,
+      "within_class_lo": 0.675,
+      "within_class_hi": 1.1861111111111111
+    },
+    {
+      "model": "convnext",
+      "metric": "all.hash_minus_prefix_outcomes_on_prefix_requests",
+      "point_pp": -0.14722222222222223,
+      "whole_class_lo": -0.505625,
+      "whole_class_hi": 0.20277777777777778,
+      "within_class_lo": -0.45555555555555555,
+      "within_class_hi": 0.1527777777777778
+    },
+    {
+      "model": "convnext",
+      "metric": "all.hash_minus_prefix_outcomes_on_hash_requests",
+      "point_pp": 0.5666666666666667,
+      "whole_class_lo": 0.20277777777777783,
+      "whole_class_hi": 0.925,
+      "within_class_lo": 0.24444444444444446,
+      "within_class_hi": 0.8972222222222221
+    },
+    {
+      "model": "convnext",
+      "metric": "all.hash_minus_prefix_requests_on_prefix_outcomes",
+      "point_pp": 0.15555555555555556,
+      "whole_class_lo": -0.10284722222222221,
+      "whole_class_hi": 0.4334722222222215,
+      "within_class_lo": -0.09444444444444444,
+      "within_class_hi": 0.4195138888888885
+    },
+    {
+      "model": "convnext",
+      "metric": "all.hash_minus_prefix_requests_on_hash_outcomes",
+      "point_pp": 0.8694444444444445,
+      "whole_class_lo": 0.6221527777777777,
+      "whole_class_hi": 1.150069444444444,
+      "within_class_lo": 0.6305555555555555,
+      "within_class_hi": 1.1416666666666666
+    },
+    {
+      "model": "convnext",
+      "metric": "all.diagonal_change",
+      "point_pp": 0.7222222222222222,
+      "whole_class_lo": 0.3443055555555556,
+      "whole_class_hi": 1.1333333333333333,
+      "within_class_lo": 0.3861111111111111,
+      "within_class_hi": 1.0584027777777774
+    },
+    {
+      "model": "convnext",
+      "metric": "common_full.prefix_requests.prefix_outcomes",
+      "point_pp": 0.3634561374525029,
+      "whole_class_lo": -0.03735571780677912,
+      "whole_class_hi": 0.7767884845842452,
+      "within_class_lo": 0.05365689098336156,
+      "within_class_hi": 0.6843949307975415
+    },
+    {
+      "model": "convnext",
+      "metric": "common_full.prefix_requests.hash_outcomes",
+      "point_pp": 0.02478110028085247,
+      "whole_class_lo": -0.3140324516757641,
+      "whole_class_hi": 0.3972749924671306,
+      "within_class_lo": -0.27674657580707135,
+      "within_class_hi": 0.3342709816917753
+    },
+    {
+      "model": "convnext",
+      "metric": "common_full.hash_requests.prefix_outcomes",
+      "point_pp": 0.6112671402610276,
+      "whole_class_lo": 0.20389591573072552,
+      "whole_class_hi": 1.0660786194499325,
+      "within_class_lo": 0.2960782633259735,
+      "within_class_hi": 0.9142905379000039
+    },
+    {
+      "model": "convnext",
+      "metric": "common_full.hash_requests.hash_outcomes",
+      "point_pp": 0.40888815463406575,
+      "whole_class_lo": 0.07860328286092626,
+      "whole_class_hi": 0.7794532059091043,
+      "within_class_lo": 0.11185231235077545,
+      "within_class_hi": 0.7361235833051021
+    },
+    {
+      "model": "convnext",
+      "metric": "common_full.hash_minus_prefix_outcomes_on_prefix_requests",
+      "point_pp": -0.33867503717165043,
+      "whole_class_lo": -0.7566187762073078,
+      "whole_class_hi": 0.07477768331705005,
+      "within_class_lo": -0.7108826249331649,
+      "within_class_hi": 0.041210985855301134
+    },
+    {
+      "model": "convnext",
+      "metric": "common_full.hash_minus_prefix_outcomes_on_hash_requests",
+      "point_pp": -0.20237898562696183,
+      "whole_class_lo": -0.6230184458565133,
+      "whole_class_hi": 0.21448053838274297,
+      "within_class_lo": -0.5698636181032926,
+      "within_class_hi": 0.20540635484765762
+    },
+    {
+      "model": "convnext",
+      "metric": "common_full.hash_minus_prefix_requests_on_prefix_outcomes",
+      "point_pp": 0.2478110028085247,
+      "whole_class_lo": -0.07857450070585932,
+      "whole_class_hi": 0.5780978314206867,
+      "within_class_lo": -0.058349441856733145,
+      "within_class_hi": 0.5446854967745289
+    },
+    {
+      "model": "convnext",
+      "metric": "common_full.hash_minus_prefix_requests_on_hash_outcomes",
+      "point_pp": 0.3841070543532133,
+      "whole_class_lo": 0.09101526310657512,
+      "whole_class_hi": 0.7095864800783591,
+      "within_class_lo": 0.09895299067621136,
+      "within_class_hi": 0.7084265948469831
+    },
+    {
+      "model": "convnext",
+      "metric": "common_full.diagonal_change",
+      "point_pp": 0.04543201718156287,
+      "whole_class_lo": -0.41219807892347576,
+      "whole_class_hi": 0.5085446520783039,
+      "within_class_lo": -0.3516782204806555,
+      "within_class_hi": 0.44181560186443586
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "protocol_frozen_utc": "2026-11-30T08:31:54.991264+00:00",
+  "protocol_sha256": "2c29046073afb251ef1d7a06c753e927496f585df851667eeacbfec410cecf31",
+  "input_archives": {
+    "histogram": "histogram-square-budget-logits.zip",
+    "convnext": "convnext-base-logits.zip"
+  },
+  "source_index_sha256": "f22c7aecb76f22fefdf2f24086a5700ff2a2b5a879acc4976f66b01551ad0cbd"
+}

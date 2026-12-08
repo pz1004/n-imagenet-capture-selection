@@ -1,0 +1,39 @@
+{
+  "stage_archives": {
+    "native": {
+      "filename": "extracted_val.zip",
+      "size_bytes": 17708135817,
+      "sha256": "d4c1534c75572a7fec0c56e34463d20b787fb747152fb99982ba9778ead45e50"
+    },
+    "original30k": {
+      "filename": "extracted_val.zip",
+      "size_bytes": 17708135817,
+      "sha256": "d4c1534c75572a7fec0c56e34463d20b787fb747152fb99982ba9778ead45e50"
+    },
+    "first": {
+      "filename": "extracted_val_mode_6.zip",
+      "size_bytes": 19363326293,
+      "sha256": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11"
+    },
+    "continue": {
+      "filename": "extracted_val_mode_6.zip",
+      "size_bytes": 19363326293,
+      "sha256": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11"
+    },
+    "horizontal": {
+      "filename": "extracted_val_mode_7.zip",
+      "size_bytes": 18174636440,
+      "sha256": "14ec6980bcc9f5592389448fd10e63690e93fa04a52b8ac59107f1737b3053ff"
+    },
+    "square": {
+      "filename": "extracted_val_mode_3.zip",
+      "size_bytes": 17430582438,
+      "sha256": "fb10f2db81f4a9ae0147997bb51e6625786d437363173744607c7cca7fdf3615"
+    }
+  },
+  "eventclip_commit": "4d7911e3b05e869589d5a496683ba32ba586c3f7",
+  "clip_commit": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+  "nerv_commit": "1708e4ea638aba54ca31191fbce26191b385f1e0",
+  "eventbind_commit": "6a1cc8abd087a9b6ce6ebd4cd844033da61fadfd",
+  "eventbind_sha256": "38663c1a3065ea5b14fefa19bfa79265071685caa743c10859f5c7e7aeba9320"
+}

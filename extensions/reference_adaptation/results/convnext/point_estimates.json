@@ -1,0 +1,62 @@
+{
+  "convnext": {
+    "horizontal": {
+      "directed": {
+        "estimate": -1.9861111111111112
+      },
+      "uniform": {
+        "estimate": -4.319166666666667
+      },
+      "directed_minus_uniform": {
+        "estimate": 2.3330555555555557
+      },
+      "released_list": {
+        "estimate": -1.9861111111111112
+      },
+      "common_complete": {
+        "estimate": -2.0277691722758893
+      },
+      "cal_uniform": {
+        "estimate": -4.04
+      },
+      "cal_directed": {
+        "estimate": -1.9111111111111112
+      },
+      "uniform_error": {
+        "estimate": -2.053888888888889
+      },
+      "directed_error": {
+        "estimate": 0.07499999999999996
+      }
+    },
+    "square": {
+      "directed": {
+        "estimate": 0.18888888888888888
+      },
+      "uniform": {
+        "estimate": -0.4791666666666667
+      },
+      "directed_minus_uniform": {
+        "estimate": 0.6680555555555556
+      },
+      "released_list": {
+        "estimate": 0.18888888888888888
+      },
+      "common_complete": {
+        "estimate": 0.15208268792069168
+      },
+      "cal_uniform": {
+        "estimate": -0.18666666666666668
+      },
+      "cal_directed": {
+        "estimate": 0.4444444444444445
+      },
+      "uniform_error": {
+        "estimate": -0.37555555555555553
+      },
+      "directed_error": {
+        "estimate": 0.2555555555555556
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "draw_axes": [
+    "bootstrap",
+    "state",
+    "rule",
+    "allocation",
+    "metric"
+  ],
+  "state": [
+    "released",
+    "seed1",
+    "seed2",
+    "seed3",
+    "seed4",
+    "seed5",
+    "convnext",
+    "adapted_mean"
+  ],
+  "rule": [
+    "replacement",
+    "average",
+    "selector"
+  ],
+  "allocation": [
+    "directed",
+    "uniform",
+    "directed_minus_uniform"
+  ],
+  "metric": [
+    "continue_accuracy",
+    "horizontal_accuracy",
+    "square_accuracy",
+    "horizontal_minus_continue",
+    "square_minus_continue"
+  ]
+}

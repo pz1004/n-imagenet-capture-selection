@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "trajectory": "square",
+      "budget": 11442,
+      "action": "prefix",
+      "source_id": "n03026506/ILSVRC2012_val_00022121",
+      "events": 354,
+      "exception": [
+        "native_dist_constant_tick",
+        "native_eventclip_sparse"
+      ],
+      "upstream_frame_difference": 0.0,
+      "native_probability_difference": 0.0,
+      "native_eventclip_class": 322,
+      "native_dist_max_difference": 0.0
+    },
+    {
+      "trajectory": "square",
+      "budget": 20000,
+      "action": "prefix",
+      "source_id": "n02134084/ILSVRC2012_val_00042320",
+      "events": 2252,
+      "exception": [
+        "native_eventclip_sparse"
+      ],
+      "upstream_frame_difference": 0.0,
+      "native_probability_difference": 0.0,
+      "native_eventclip_class": 322,
+      "native_dist_max_difference": 0.0
+    },
+    {
+      "trajectory": "vertical",
+      "budget": 11442,
+      "action": "prefix",
+      "source_id": "n03691459/ILSVRC2012_val_00041210",
+      "events": 858,
+      "exception": [
+        "native_eventclip_sparse"
+      ],
+      "upstream_frame_difference": 0.0,
+      "native_probability_difference": 0.0,
+      "native_eventclip_class": 322,
+      "native_dist_max_difference": 0.0
+    },
+    {
+      "trajectory": "vertical",
+      "budget": 11442,
+      "action": "continuation",
+      "source_id": "n03478589/ILSVRC2012_val_00049378",
+      "events": 1845,
+      "exception": [
+        "native_dist_constant_tick",
+        "native_eventclip_sparse"
+      ],
+      "upstream_frame_difference": 0.0,
+      "native_probability_difference": 0.0,
+      "native_eventclip_class": 322,
+      "native_dist_max_difference": 0.0
+    },
+    {
+      "trajectory": "vertical",
+      "budget": 20000,
+      "action": "prefix",
+      "source_id": "n02231487/ILSVRC2012_val_00035534",
+      "events": 1957,
+      "exception": [
+        "native_eventclip_sparse"
+      ],
+      "upstream_frame_difference": 0.0,
+      "native_probability_difference": 0.0,
+      "native_eventclip_class": 322,
+      "native_dist_max_difference": 0.0
+    },
+    {
+      "trajectory": "vertical",
+      "budget": 20000,
+      "action": "continuation",
+      "source_id": "n09472597/ILSVRC2012_val_00025936",
+      "events": 1071,
+      "exception": [
+        "native_eventclip_sparse"
+      ],
+      "upstream_frame_difference": 0.0,
+      "native_probability_difference": 0.0,
+      "native_eventclip_class": 322,
+      "native_dist_max_difference": 0.0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "same_calibration_sources": true,
+  "all_top_classes_match": true,
+  "msp_difference_vs_original_probe_max": 2.0265579223632812e-06,
+  "max_difference_in_logit_perturbation_vs_original_probe": 3.337860107421875e-05,
+  "upstream_batch_vs_first_prompt_error_repeated": 2.193450927734375e-05
+}

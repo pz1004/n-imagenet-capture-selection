@@ -1,0 +1,14 @@
+{
+  "R34-Hist": {
+    "reconstructed_draws": 21,
+    "reconstructed_counts_per_draw": 5
+  },
+  "CNX-DiST": {
+    "reconstructed_draws": 21,
+    "reconstructed_counts_per_draw": 5
+  },
+  "EventCLIP": {
+    "reconstructed_draws": 21,
+    "reconstructed_counts_per_draw": 5
+  }
+}

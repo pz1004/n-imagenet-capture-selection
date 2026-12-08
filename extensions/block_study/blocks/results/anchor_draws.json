@@ -1,0 +1,26 @@
+{
+  "histogram": {
+    "shape": [
+      2000,
+      4
+    ],
+    "float_noise_max": 1.099120794378905e-14,
+    "different_above_numerical": 0
+  },
+  "convnext": {
+    "shape": [
+      2000,
+      4
+    ],
+    "float_noise_max": 1.4876988529977098e-14,
+    "different_above_numerical": 0
+  },
+  "eventclip": {
+    "shape": [
+      2000,
+      4
+    ],
+    "float_noise_max": 1.099120794378905e-14,
+    "different_above_numerical": 0
+  }
+}

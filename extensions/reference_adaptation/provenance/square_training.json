@@ -1,0 +1,21 @@
+{
+  "completed": "2026-11-30T15:32:41.111495+00:00",
+  "archive_sha256": "fb10f2db81f4a9ae0147997bb51e6625786d437363173744607c7cca7fdf3615",
+  "n_adaptation": 4500,
+  "parity_max_abs": 0.0,
+  "parity_anchors": 32,
+  "auxiliary_sets": 5,
+  "states": {
+    "1": "bc44b76f551f13e9913970e518ffbef634bbc410dc305da59291c4267cff4b03",
+    "2": "2cd3722e95d145d5e1e749d2cf863395c34794581de72cecfd12835c06106801",
+    "3": "1a2738d964792a91299f1fed1f9b5f130d377c158813f45372b72d3151f6dd7f",
+    "4": "1aa54e6f40ac66dcfccab1f1fe1273b197d4f07a53768adc51fb06208cfa1062",
+    "5": "12a089f0f594679115abfd515f830d77e8154a38ff5bb5d0fc8316cc068fba9f"
+  },
+  "protocol_sha256": "1dda0dd1564f88cccfa0eec753e7315d4d7ca10fe81cde0c0d97f4405ce57c87",
+  "trainer": "6b5da8d651657c286848cf87c34083e6493f1b5d729848f6f407d5143446e5b6",
+  "legacy_fit": "ea0dadc82ee9ed814d7099e8d62247e08f508be22d82d8918344889feb5e2086",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER"
+}

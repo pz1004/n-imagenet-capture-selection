@@ -1,0 +1,66 @@
+{
+  "examples": [
+    {
+      "source_id": "n04179913/ILSVRC2012_val_00049473",
+      "budget": 60000,
+      "views": 1,
+      "max_tensor_diff": 0.0,
+      "max_probability_diff": 0.0,
+      "max_logit_diff": 0.0,
+      "official_class": 786,
+      "fast_class": 786
+    },
+    {
+      "source_id": "n04179913/ILSVRC2012_val_00049473",
+      "budget": 110000,
+      "views": 2,
+      "max_tensor_diff": 0.0,
+      "max_probability_diff": 0.0,
+      "max_logit_diff": 0.0,
+      "official_class": 786,
+      "fast_class": 786
+    },
+    {
+      "source_id": "n07768694/ILSVRC2012_val_00010111",
+      "budget": 60000,
+      "views": 1,
+      "max_tensor_diff": 0.0,
+      "max_probability_diff": 0.0,
+      "max_logit_diff": 0.0,
+      "official_class": 246,
+      "fast_class": 246
+    },
+    {
+      "source_id": "n07768694/ILSVRC2012_val_00010111",
+      "budget": 110000,
+      "views": 2,
+      "max_tensor_diff": 0.0,
+      "max_probability_diff": 0.0,
+      "max_logit_diff": 0.0,
+      "official_class": 61,
+      "fast_class": 61
+    },
+    {
+      "source_id": "n04540053/ILSVRC2012_val_00004370",
+      "budget": 60000,
+      "views": 1,
+      "max_tensor_diff": 0.0,
+      "max_probability_diff": 0.0,
+      "max_logit_diff": 0.0,
+      "official_class": 430,
+      "fast_class": 430
+    },
+    {
+      "source_id": "n04540053/ILSVRC2012_val_00004370",
+      "budget": 110000,
+      "views": 2,
+      "max_tensor_diff": 0.0,
+      "max_probability_diff": 0.0,
+      "max_logit_diff": 0.0,
+      "official_class": 430,
+      "fast_class": 430
+    }
+  ],
+  "multiview_policy": "upstream mean of per-view class probabilities",
+  "single_view_policy": "float64 softmax of saved logits, identical to previous 30k replay"
+}

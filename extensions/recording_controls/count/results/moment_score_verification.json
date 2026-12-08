@@ -1,0 +1,274 @@
+{
+  "checks": [
+    {
+      "condition": "vertical",
+      "arm": "first",
+      "state": "bn",
+      "model": "histogram",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "first",
+      "state": "bn",
+      "model": "timestamp",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "first",
+      "state": "released",
+      "model": "timestamp",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "first",
+      "state": "bn",
+      "model": "r34dist",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "first",
+      "state": "released",
+      "model": "r34dist",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "first",
+      "state": "bn",
+      "model": "histogram",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "first",
+      "state": "bn",
+      "model": "timestamp",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "first",
+      "state": "released",
+      "model": "timestamp",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "first",
+      "state": "bn",
+      "model": "r34dist",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "first",
+      "state": "released",
+      "model": "r34dist",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "continue",
+      "state": "bn",
+      "model": "histogram",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "continue",
+      "state": "bn",
+      "model": "timestamp",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "continue",
+      "state": "released",
+      "model": "timestamp",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "continue",
+      "state": "bn",
+      "model": "r34dist",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "continue",
+      "state": "released",
+      "model": "r34dist",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "continue",
+      "state": "bn",
+      "model": "histogram",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "continue",
+      "state": "bn",
+      "model": "timestamp",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "continue",
+      "state": "released",
+      "model": "timestamp",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "continue",
+      "state": "bn",
+      "model": "r34dist",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "vertical",
+      "arm": "continue",
+      "state": "released",
+      "model": "r34dist",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "square",
+      "arm": "square",
+      "state": "bn",
+      "model": "histogram",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "square",
+      "arm": "square",
+      "state": "bn",
+      "model": "timestamp",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "square",
+      "arm": "square",
+      "state": "released",
+      "model": "timestamp",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "square",
+      "arm": "square",
+      "state": "bn",
+      "model": "r34dist",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "square",
+      "arm": "square",
+      "state": "released",
+      "model": "r34dist",
+      "start": 0,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "square",
+      "arm": "square",
+      "state": "bn",
+      "model": "histogram",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "square",
+      "arm": "square",
+      "state": "bn",
+      "model": "timestamp",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "square",
+      "arm": "square",
+      "state": "released",
+      "model": "timestamp",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "square",
+      "arm": "square",
+      "state": "bn",
+      "model": "r34dist",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    },
+    {
+      "condition": "square",
+      "arm": "square",
+      "state": "released",
+      "model": "r34dist",
+      "start": 18000,
+      "n": 20,
+      "max_abs": 0.0
+    }
+  ]
+}

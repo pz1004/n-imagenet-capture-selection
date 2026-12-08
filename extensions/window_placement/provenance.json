@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-11-30T14:45:55.454277+00:00",
+  "protocol_sha256": "fd62223a660f45b9d0533aa8e59cfaef7fb29290f847c261f070911049121ccf",
+  "input_tag": "v1.6.0",
+  "input_commit": "7d8c26ac7e207f37b8b9a1e75edd48decd62f4cf",
+  "inputs_sha256": {
+    "data/source_index.csv": "f22c7aecb76f22fefdf2f24086a5700ff2a2b5a879acc4976f66b01551ad0cbd",
+    "extensions/reference_continuation/results/prefix_decisions.csv.gz": "5edef5e148051738847a830fd0763aa61a66043a5c7056553ab5d1f6a32bbdac",
+    "extensions/reference_continuation/results/original_mask_decisions.csv.gz": "9274e7c0265ced5e7b8d19134b3fde32a8ea517fd478aabbb7944fdcd29ab8c8",
+    "extensions/square_budgets/results/histogram_test.csv.gz": "fa77f550d82f5fdcd50a4a671325c585c65687d0f315a3aabe7358b2ae3505c8",
+    "extensions/square_budgets/results/convnext_test.csv.gz": "2b8a8aa9856a49da37c2e1ed8e2ba1cd530ca9ed9c633ca8f5aaaf6661f04d93"
+  }
+}

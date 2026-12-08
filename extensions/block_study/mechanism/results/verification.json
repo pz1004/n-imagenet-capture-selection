@@ -1,0 +1,61 @@
+{
+  "model_replay_checks": {
+    "R34-Hist": {
+      "cohort": 36000,
+      "requested": 10800,
+      "verified_action_rule_cost_rows": 18
+    },
+    "CNX-DiST": {
+      "cohort": 36000,
+      "requested": 10800,
+      "verified_action_rule_cost_rows": 18
+    },
+    "EventCLIP": {
+      "cohort": 36000,
+      "requested": 10800,
+      "verified_action_rule_cost_rows": 18
+    }
+  },
+  "class_values_checked": 10800,
+  "class_permutations_each": 2000,
+  "yule_intervals_rechecked": 24,
+  "forecast_points_rechecked": 24,
+  "all_1350_label_calibration_draws_match_archive": true,
+  "full_size_forecast_error_pairs_checked": 12000,
+  "synthesis_rows": 40,
+  "source_sha256": {
+    "extensions/budget_starts/results/decisions_histogram.csv.gz": "20d6a31c47646da2d7a52360d225da955bfea8e35b80e774a8f381712c44bd9a",
+    "extensions/strong_reference/outputs/first/predictions.csv": "42b3ef749091da21fae2fab646cad8101a9216557eaeb9b48299fe6d6bf5bf1c",
+    "extensions/strong_reference/outputs/horizontal/predictions.csv": "ee5715fa88fbdcd808758e71614904c4fc92f0a3843ffb4decdc4b93d270f1b3",
+    "extensions/strong_reference/outputs/square/predictions.csv": "6c4288697c6c2bc4620114edbb5e2c5f146669fec237d7e5b9399f943ff6dee5",
+    "extensions/budget_starts/results/decisions_convnext.csv.gz": "6717717f2d4cd8abd7d80b68898174ffa3caf7aa77243b46b9943e4d694f29b9",
+    "extensions/budget_starts/results/decisions_eventclip.csv.gz": "0bcb3c3217503f644c8e9b7f3b51f0bbaf174433287717dc7e35c89bbb995115",
+    "extensions/budget_starts/results/estimates.csv": "e1ec5a72d632747927617f9a8210532d2e31d3519454064c7de964aea2bc7a71",
+    "extensions/budget_inference/results/timing.csv": "15a057eaef10a1f87632a01f5f11586d43fd1c53b4a35c510aa914f63259bc5d",
+    "extensions/reference_fusion/results/estimates.csv": "5bbd082d1ad5cb784bdb1a43812498a1fdf007360ada65d63239c21c8e2dd238",
+    "extensions/reference_adaptation/results/histogram/whole_class.npy": "1c4c54946a9082d02de236bd6293eaaafb07f28c046a5ee6f9037bf5a7da1770",
+    "extensions/reference_adaptation/results/histogram/policy_decisions.csv.gz": "d914723c2ce0a6cbbf255507ba1e617133ed661896a046084bdb7f6d50ad55dc",
+    "extensions/reference_adaptation/results/histogram/paired.json": "125145ff751a46ea9d93ecf0d1580babcc1fbe56f56573e64a6d26c00ca2a204",
+    "extensions/reference_adaptation/results/histogram/axes.json": "346a5baea6f059de4f0b8ad0355daeb0db8694801b650740e9bb8cb3f5bef5ef",
+    "extensions/reference_adaptation/results/convnext/whole_class.npy": "680d6c5cb5d1a280c2b7f0d22c0306f2da327189abe9f662a7b4de62e7e6e9f0",
+    "extensions/reference_adaptation/results/convnext/policy_decisions.csv.gz": "14c57a3699c9a5aafcec264f3808b61b2336d3b9efc4ccf5692f7446dbc7893e",
+    "extensions/reference_adaptation/results/convnext/paired.json": "01261d44020e1ac800215952f1c5c9cf3eee7c90fed81363236c6a453b9cd8aa",
+    "extensions/reference_adaptation/results/convnext/axes.json": "31364f48949135dde5d11966d347d5b9042f36af5edade44235ef7cc7992b7b4"
+  },
+  "artifact_sha256": {
+    "results/class_distribution.csv": "b3920828fb2fd682f04f4f79ec4c3313bbf6d169c09090557e454f2884cf1017",
+    "results/class_permutation.csv": "55a437cae0533c0c5281ef6e59379bf521c0544a2da6d12bc9708ebf1a7aa58d",
+    "results/cost.csv": "0f655c4dccf82c0bcd212302e32102c53af995b66795a6b83f4cccbf3a635a08",
+    "results/diversity_draws.npz": "814439f86d7624648e4ec6306c0928ecca78afb5bd2d2277d5c06c034ddb76e3",
+    "results/diversity_intervals.csv": "7a3ed76f2c6bd66763d0ab8cdadc799745d62b249792e2b6d16aeec4b6568b47",
+    "results/diversity_spearman.csv": "f22cde99ccace28d5282f4d2b37b60bf163802ec8a823555d2f0cfa656a250ec",
+    "results/forecast_main.csv": "cb1c738d84d50bb1b95fa855c5ee793204b1c16eb35a9e5523c744bed31abb90",
+    "results/joint_correctness.csv": "7557fbdaeda352e3ef6332e39e7fee7bcfa017eeda1977b08598bc660a0f565f",
+    "results/joint_matched.csv": "18270ad068d343dddd3b01ecd66577f279d853f45bc69e7d6793e7228655bc0a",
+    "results/label_budget.csv": "d574a37197c10920cc2cb45c8c15b6d6f42d6037f489c441426328a48ff3aa2e",
+    "results/label_budget_draws.npz": "307b379aa8696f882904fa568ad80cb5df833995c249c3a121e450e35f282443",
+    "results/matched_complete_q.csv": "e0ba65a93d4626f742c5ee2c486a6ac7d11525f9934bf289c8bec19439cbbb63",
+    "results/path_complete_q.csv": "f7fbc66986a039b7b309c9fc2ffe619459625ce6cde411110b2d0229f890e900",
+    "results/synthesis.csv": "af70230653f8c9f85f5167426c1e4d2dd1848a90c3e51eec0478708383df0a29"
+  }
+}

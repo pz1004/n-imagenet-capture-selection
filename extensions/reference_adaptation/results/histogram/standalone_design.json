@@ -1,0 +1,679 @@
+{
+  "rows": [
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "released",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "direct acceptance, incomplete requests fall back",
+        "n_photographs": 35507,
+        "requests_full_cohort": 10800
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_6mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "adapted seed 1",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "direct acceptance, incomplete requests fall back",
+        "n_photographs": 35507,
+        "requests_full_cohort": 10800
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_6mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "adapted seed 2",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "direct acceptance, incomplete requests fall back",
+        "n_photographs": 35507,
+        "requests_full_cohort": 10800
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_6mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "adapted seed 3",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "direct acceptance, incomplete requests fall back",
+        "n_photographs": 35507,
+        "requests_full_cohort": 10800
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_6mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "adapted seed 4",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "direct acceptance, incomplete requests fall back",
+        "n_photographs": 35507,
+        "requests_full_cohort": 10800
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_6mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "adapted seed 5",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "direct acceptance, incomplete requests fall back",
+        "n_photographs": 35507,
+        "requests_full_cohort": 10800
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_6mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "adapted five-seed mean",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "direct acceptance, incomplete requests fall back",
+        "n_photographs": 35507,
+        "requests_full_cohort": 10800
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_6mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "released",
+        "observation_windows": "hash-placed + succeeding vertical block",
+        "population": "complete continuation and 6-mm square",
+        "terminal_rule": "direct acceptance of square crop or full vertical continuation",
+        "n_photographs": 24212,
+        "requests_full_cohort": 10800
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "square_6mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "ConvNeXt-Base DiST",
+        "state": "released",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "direct acceptance, incomplete requests fall back",
+        "n_photographs": 35507,
+        "requests_full_cohort": 10800
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_6mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "released",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "locally fitted capture selector; 4500 policy-calibration photos",
+        "n_photographs": 34797,
+        "requests_full_cohort": 10905.0
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_3mm",
+        "pooled_vertical"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "adapted seed 1",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "locally fitted capture selector; 4500 policy-calibration photos",
+        "n_photographs": 34797,
+        "requests_full_cohort": 10747.0
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_3mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "adapted seed 2",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "locally fitted capture selector; 4500 policy-calibration photos",
+        "n_photographs": 34797,
+        "requests_full_cohort": 10435.0
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_3mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "adapted seed 3",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "locally fitted capture selector; 4500 policy-calibration photos",
+        "n_photographs": 34797,
+        "requests_full_cohort": 10618.0
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_3mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "adapted seed 4",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "locally fitted capture selector; 4500 policy-calibration photos",
+        "n_photographs": 34797,
+        "requests_full_cohort": 10709.0
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_3mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "adapted seed 5",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "locally fitted capture selector; 4500 policy-calibration photos",
+        "n_photographs": 34797,
+        "requests_full_cohort": 10669.0
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_3mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "adapted five-seed mean",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "locally fitted capture selector; 4500 policy-calibration photos",
+        "n_photographs": 34797,
+        "requests_full_cohort": 10635.6
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_3mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "ResNet-34 DiST",
+        "state": "released",
+        "observation_windows": "chronological 30k",
+        "population": "complete for all three follow-ups",
+        "terminal_rule": "locally fitted capture selector; 4500 policy-calibration photos",
+        "n_photographs": 34797,
+        "requests_full_cohort": 11070
+      },
+      "columns": [
+        "first_vertical",
+        "continue_vertical",
+        "horizontal",
+        "square_3mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "released",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal",
+        "square_3mm",
+        "square_6mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Timestamp",
+        "state": "released",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal",
+        "square_3mm",
+        "square_6mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "released",
+        "observation_windows": "chronological first 20 ms",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Timestamp",
+        "state": "released",
+        "observation_windows": "chronological first 20 ms",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "Ev-TTA seed 1",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Histogram",
+        "state": "BN-moments control",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Timestamp",
+        "state": "Ev-TTA seed 1",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "Timestamp",
+        "state": "BN-moments control",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "released",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal",
+        "square_3mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Timestamp",
+        "state": "released",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal",
+        "square_3mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "released",
+        "observation_windows": "chronological first 20 ms",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Timestamp",
+        "state": "released",
+        "observation_windows": "chronological first 20 ms",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "Ev-TTA seed 1",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "BN-moments control",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Timestamp",
+        "state": "Ev-TTA seed 1",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Timestamp",
+        "state": "BN-moments control",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "transfer",
+        "model": "Histogram",
+        "state": "adapted five-seed mean",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal",
+        "square_3mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "ResNet-34 DiST",
+        "state": "released",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "horizontal",
+        "square_3mm"
+      ]
+    },
+    {
+      "metadata": {
+        "pair": "reference",
+        "model": "ConvNeXt-Base DiST",
+        "state": "released",
+        "observation_windows": "hash-placed up to 30k",
+        "population": "all 36,000 available windows",
+        "terminal_rule": "single blocks; no request rule",
+        "n_photographs": 36000,
+        "requests_full_cohort": ""
+      },
+      "columns": [
+        "first_vertical",
+        "square_6mm",
+        "square_3mm"
+      ]
+    }
+  ],
+  "source_files_sha256": {
+    "full-confirmation/checks/split_manifest.csv": "97543b377f4e606bd7984767e6e5436fe509a8585f5f556f68e7a481f965bb01",
+    "full-confirmation/outputs/horizontal/events30k/predictions.csv": "ca1b25db9da9ce0c8481fc659502feeb8272ecbc31bb37105c7922637c0813ec",
+    "full-confirmation/outputs/horizontal/time20/predictions.csv": "42f0415ea000648c578bf6f31bef2cc3d52423789fc9cb268c32c03f01c48c9b",
+    "full-confirmation/outputs/original/events30k/predictions.csv": "a7d2cee7e4332f4aac2a8b04bc75e881709886294ad922f43b9504cd182eb41c",
+    "full-confirmation/outputs/vertical/events30k/predictions.csv": "356137a796d7f365068a456efc60f9ae17ff7bea61a5882f39b121b54c3fbd1c",
+    "full-confirmation/outputs/vertical/time20/predictions.csv": "2da6ee3ea43d3a64118e4b9a033987cbad3562d549ee4446ce0f56177168e165",
+    "revision-adaptation/outputs/horizontal/predictions.csv": "279ef0bf57691e4e02781a04780eca53f2492995e6959fb1ab22593726396df9",
+    "revision-adaptation/outputs/variant1/predictions.csv": "fe89d2dd53bc7d27aef52e673d348eac9996c70e219c2c90f8b7d2c938dfb202",
+    "revision-adaptation/outputs/variant2/predictions.csv": "10ce98c476ba0bf3f1ac6861b96af1330803bb88d49747cd42ce2e67ed08cf63",
+    "revision-adaptation/outputs/vertical/predictions.csv": "596da8a5fe8a9671a94ebfa4d12ccd8700ab3e99a96c86eb33869cb5cf9f877f",
+    "revision-adapted-continuation/results/decisions.csv.gz": "20c710ada1ec8da213878da36cfafc1f7a600c1f3816686598126a5a45010ded",
+    "revision-continuation/variant1/sources.csv": "e1b327a58d3bd10106fb9e6a183309308aa3390620d408eb2f9c83a5c70158d8",
+    "revision-convnext-reference/results/prefix_decisions.csv.gz": "6d51910a444739c8b43095c69310ba5724fb0b130895f0859cd591abb8f69976",
+    "revision-dist/horizontal/sources.csv": "2e510b058dee6375abe9aad1bc29f4e43fbd226302097faa1c69ec384eaa34f6",
+    "revision-dist/original/sources.csv": "e6b0d0afb4c8a080df2452be9271e73bbd6b1220d5bccff95303b5f1539b9fa2",
+    "revision-dist/results/chrono_decisions_4500.csv.gz": "8efe053490f337701d327243f07b30ae47761a59e8f17fbbc9f64b7337278d76",
+    "revision-dist/variant1/sources.csv": "64fe78e1023538834098ed27b8f1e206c18aa186daeb4ccbc12df2940d7447fa",
+    "revision-dist/variant2/sources.csv": "4c317fbf341cf2dda6081425555510f99e0f22c7e1c68cf0ea4943b4a337ddf3",
+    "revision-dist/vertical/sources.csv": "2b43a3423cca42012c6cfa2b66c9e77a91f43627ca525e9234a188a2570fad33",
+    "revision-independent-backbone/outputs/original/predictions.csv": "f62c92c99e11dcaa92d92115807b49e78ea40ab23c9c2231a5a825d1f69b312d",
+    "revision-independent-backbone/outputs/variant5/predictions.csv": "cdd570602579844aa764300e8cd232dfb128007752051dd6f32e916482241209",
+    "revision-independent-backbone/outputs/vertical/predictions.csv": "944397db8241111b86d32ab82d7fc8ddbc1d5235ecade10df2f3842100dbeacf",
+    "revision-multiseed/outputs/original/predictions.csv.gz": "bf664c433aed0a307bbd527286c9712e18a5816f082895f38228bbadf387340f",
+    "revision-multiseed/outputs/variant1/predictions.csv.gz": "8b95e9485b8c766c8501b00c9a83cf099cea91384ca53344b9339873e68025cf",
+    "revision-multiseed/outputs/variant2/predictions.csv.gz": "f6798d6060a752266b94c3d140acda2de27fb391f9054a69f2289caaf22417d5",
+    "revision-reference-adaptation/outputs/test/continue/predictions.csv.gz": "41f55e368bf8a4e7b2e40e9e9bc56c5487b836f3c193de3d7bd893e875f8c1f4",
+    "revision-reference-adaptation/outputs/test/first/predictions.csv.gz": "0d88075d6d280ef00a80616ca3d1c15ebef6a3e3c94766d53d9047343932d0c6",
+    "revision-reference-adaptation/outputs/test/horizontal/predictions.csv.gz": "447cb7c3e5507daab9be618ea884fb09f6c5b1eb9cd3fa1d9b2a6c50d14a8aa5",
+    "revision-reference-adaptation/outputs/test/square/predictions.csv.gz": "fc035ed98cce1a8905ad9e9cee305284d46bbddea756018c3fe9c680ed144192",
+    "revision-reference-continuation/results/original_mask_decisions.csv.gz": "9274e7c0265ced5e7b8d19134b3fde32a8ea517fd478aabbb7944fdcd29ab8c8",
+    "revision-reference-continuation/results/prefix_decisions.csv.gz": "5edef5e148051738847a830fd0763aa61a66043a5c7056553ab5d1f6a32bbdac",
+    "revision-transfer/outputs/test/variant1/events30k/predictions.csv": "252707bd3629754e61c68193ec7ceae061baa11fb730de56c08c2999dd88426f",
+    "revision-transfer/outputs/test/variant1/time20/predictions.csv": "716dd0e3dd40d95e58bcee4e4c5f9a16490badb7784fab53de1015d647f8c11d",
+    "revision-transfer/outputs/test/variant2/events30k/predictions.csv": "529f5035674e709e9e69f9b3547cb1a79286624fbaf68f150ad76eb9e0ed736a",
+    "revision-transfer/outputs/test/variant2/time20/predictions.csv": "2906bd5f54f6e52208f6655546572690affef582a29e7bfe34a540a813d0cf1f",
+    "revision-variant5/outputs/test/predictions.csv": "f711d898b00a87fc7dc6dda277186400d20df5fbb3a31e804f9ba70d4bb5d69d"
+  },
+  "fields": [
+    "pair",
+    "model",
+    "state",
+    "observation_windows",
+    "population",
+    "terminal_rule",
+    "n_photographs",
+    "requests_full_cohort",
+    "first_vertical_pct",
+    "continue_vertical_pct",
+    "horizontal_pct",
+    "square_3mm_pct",
+    "square_6mm_pct",
+    "pooled_vertical_pct"
+  ],
+  "ordering": "label, frozen split hash, source_id",
+  "bits": "numpy.packbits, axis=source, default big byte order"
+}

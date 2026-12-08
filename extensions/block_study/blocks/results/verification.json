@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-01T17:49:57.108226+00:00",
+  "case_models": [
+    "events30000_histogram",
+    "events30000_convnext",
+    "events30000_eventclip",
+    "events60000_histogram",
+    "events60000_convnext",
+    "events60000_eventclip",
+    "time11442_histogram",
+    "time11442_convnext",
+    "time11442_eventclip",
+    "time20000_histogram",
+    "time20000_convnext",
+    "time20000_eventclip"
+  ],
+  "paired_sources": 36000,
+  "points": 48,
+  "intervals": 48,
+  "independently_recomputed_draw_statistics": 1536,
+  "raw_timestamp_anomalies": {
+    "vertical": [
+      {
+        "source_id": "n04458633/ILSVRC2012_val_00049132",
+        "raw_events": 142449,
+        "monotone_events": 142448,
+        "until_us": 46703
+      }
+    ],
+    "horizontal": [],
+    "square": [
+      {
+        "source_id": "n03095699/ILSVRC2012_val_00049475",
+        "raw_events": 83291,
+        "monotone_events": 83290,
+        "until_us": 33558
+      },
+      {
+        "source_id": "n04606251/ILSVRC2012_val_00047231",
+        "raw_events": 131864,
+        "monotone_events": 131863,
+        "until_us": 48142
+      }
+    ]
+  },
+  "protocol_sha256": "d9a2bf1a99eae553f568f6ea6086d9a46e175dfc9223bb5ec309627128621b18",
+  "matched_60k_sha256": "129498d7de331b1a0785354cc267cc84214db6f21f36f73a2673306f3f811c73"
+}

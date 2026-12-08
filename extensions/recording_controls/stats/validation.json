@@ -1,0 +1,16 @@
+{
+  "public_inputs_verified": 55,
+  "published_numerical_files_reproduced": 15,
+  "absolute_tolerance": 1e-09,
+  "relative_tolerance": 1e-09,
+  "inputs_sha256": "56e3896680b725fefd3e09f7e2b28ac37d5db3dfde96d06ee187d5710828ba12",
+  "source_sha256": {
+    "replay.py": "042c5f0257a15dbd9cdfd4866636473a4027091598914de2ec62a3a91c59669c",
+    "analyze.py": "68d1aeabd7f44056637ce95c78d58a0ef9ef16b264b2f18ac3cd0cfa991aa299",
+    "precision.py": "fd67116425ddadea0b9c5ee40192a1a82b4bda4ef9a33cda8f029db802dea2c3",
+    "verify.py": "50323b18000f89a497767cec459bdcc8650016b2d82349d4d307cac37aca8299"
+  },
+  "source_tag": "v1.11.0",
+  "anonymous_download_origin": "https://raw.githubusercontent.com/pz1004/n-imagenet-capture-selection/v1.11.0/",
+  "public_input_bytes": 60541224
+}

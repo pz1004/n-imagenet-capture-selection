@@ -1,0 +1,82 @@
+{
+  "utc": "2026-11-30T15:35:14.541112+00:00",
+  "forecast_pp": {
+    "0": {
+      "square": {
+        "uniform_pp": -0.6933333333333334,
+        "directed_pp": -0.37777777777777777
+      },
+      "horizontal": {
+        "uniform_pp": -4.246666666666666,
+        "directed_pp": -1.8888888888888888
+      }
+    },
+    "1": {
+      "square": {
+        "uniform_pp": -0.34,
+        "directed_pp": -0.17777777777777778
+      },
+      "horizontal": {
+        "uniform_pp": -0.8999999999999999,
+        "directed_pp": -0.4222222222222222
+      }
+    },
+    "2": {
+      "square": {
+        "uniform_pp": -0.42,
+        "directed_pp": -0.26666666666666666
+      },
+      "horizontal": {
+        "uniform_pp": -1.0333333333333332,
+        "directed_pp": -0.6444444444444445
+      }
+    },
+    "3": {
+      "square": {
+        "uniform_pp": -0.3,
+        "directed_pp": 0.28888888888888886
+      },
+      "horizontal": {
+        "uniform_pp": -1.0133333333333332,
+        "directed_pp": -0.5111111111111111
+      }
+    },
+    "4": {
+      "square": {
+        "uniform_pp": -0.20666666666666667,
+        "directed_pp": -0.13333333333333333
+      },
+      "horizontal": {
+        "uniform_pp": -0.7799999999999999,
+        "directed_pp": -0.2
+      }
+    },
+    "5": {
+      "square": {
+        "uniform_pp": -0.38,
+        "directed_pp": -0.4222222222222222
+      },
+      "horizontal": {
+        "uniform_pp": -1.0866666666666667,
+        "directed_pp": -0.8
+      }
+    }
+  },
+  "mean_adapted_forecast_pp": {
+    "square": {
+      "uniform_pp": -0.3293333333333333,
+      "directed_pp": -0.1422222222222222
+    },
+    "horizontal": {
+      "uniform_pp": -0.9626666666666666,
+      "directed_pp": -0.5155555555555555
+    }
+  },
+  "policy_stage_sha256": {
+    "first": "4074a8cf8a3566d4fd5cf0c3a3815e02c38cf4d6950d9a23df6d49392e5af283",
+    "continue": "a338e4e93e1886a7470afbe15d34e4b1caf43ec77c7b28195291f87428e2355c",
+    "horizontal": "ce2ed8d189c4a1ca17b43c5a82ef28f54cd7ff862a16fef701d7644ec5489734",
+    "square": "5b2a13ccd212ee6ff3ed4469711ff8cdbb9388ac38b0ce4376fa5f311950a0ae"
+  },
+  "protocol_sha256": "1dda0dd1564f88cccfa0eec753e7315d4d7ca10fe81cde0c0d97f4405ce57c87"
+}

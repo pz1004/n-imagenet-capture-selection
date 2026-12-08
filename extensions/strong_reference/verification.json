@@ -1,0 +1,54 @@
+{
+  "modes": {
+    "native": {
+      "rows": 50000,
+      "evaluated": 50000,
+      "standalone_correct_on_evaluated": 26590
+    },
+    "original30k": {
+      "rows": 50000,
+      "evaluated": 50000,
+      "standalone_correct_on_evaluated": 22373
+    },
+    "first": {
+      "rows": 36000,
+      "evaluated": 36000,
+      "standalone_correct_on_evaluated": 14992
+    },
+    "continue": {
+      "rows": 36000,
+      "evaluated": 35616,
+      "standalone_correct_on_evaluated": 15117
+    },
+    "horizontal": {
+      "rows": 36000,
+      "evaluated": 35790,
+      "standalone_correct_on_evaluated": 12589
+    },
+    "square": {
+      "rows": 36000,
+      "evaluated": 35963,
+      "standalone_correct_on_evaluated": 14737
+    }
+  },
+  "all_four_raw_sha256_verified": true,
+  "archived_logits_and_row_integrity": true,
+  "same_raw_event_boundaries_as_reference_for_every_test_action": true,
+  "all_parity_probes_calibration_only": true,
+  "mask_sealed_before_any_test_followup_scores": true,
+  "requests": 10800,
+  "standalone_cli_continue": [
+    {
+      "source_id": "n04204238/ILSVRC2012_val_00048927",
+      "evaluated": true,
+      "top1": 412,
+      "max_abs_native_single_vs_production_batch": 0.02429676055908203
+    },
+    {
+      "source_id": "n03787032/ILSVRC2012_val_00010755",
+      "evaluated": false,
+      "top1": -1,
+      "max_abs_native_single_vs_production_batch": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "archives": [
+    {
+      "file": "extracted_val_mode_6.zip",
+      "sha256": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11"
+    },
+    {
+      "file": "extracted_val_mode_7.zip",
+      "sha256": "14ec6980bcc9f5592389448fd10e63690e93fa04a52b8ac59107f1737b3053ff"
+    },
+    {
+      "file": "extracted_val_mode_3.zip",
+      "sha256": "fb10f2db81f4a9ae0147997bb51e6625786d437363173744607c7cca7fdf3615"
+    }
+  ],
+  "release_repository": "https://huggingface.co/datasets/82magnolia/N-ImageNet",
+  "acquisition_description": "https://82magnolia.github.io/n_imagenet/"
+}

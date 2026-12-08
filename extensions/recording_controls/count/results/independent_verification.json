@@ -1,0 +1,246 @@
+{
+  "analyses": [
+    {
+      "dataset": "11442_match_convnext",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "11442_match_eventclip",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "11442_match_histogram",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "11442_raw_convnext",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "11442_raw_eventclip",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "11442_raw_histogram",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_bn_histogram",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_bn_r34dist",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_bn_timestamp",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_cap_convnext",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_cap_eventclip",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_cap_histogram",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_match_convnext",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_match_eventclip",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_match_histogram",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_raw_convnext",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_raw_eventclip",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_raw_histogram",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_raw_r34dist",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    },
+    {
+      "dataset": "20000_raw_timestamp",
+      "rows": 36000,
+      "paired": true,
+      "bootstrap_checks": [
+        0,
+        1,
+        137,
+        676,
+        1999
+      ]
+    }
+  ],
+  "n_contrasts": 80,
+  "max_allowed_error": 1e-10
+}

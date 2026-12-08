@@ -1,0 +1,10 @@
+{
+  "correct": 26163,
+  "n": 50000,
+  "measured_pct": 52.326,
+  "published_pct": 52.42,
+  "tolerance_pp": 1.0,
+  "passed": true,
+  "finished_utc": "2026-11-30T07:01:11.611167+00:00",
+  "checkpoint_sha256": "675d87cb751fb5ee00b7f5f5a1653ead89d99bd2df5cf08eb1070ae74bbe3102"
+}

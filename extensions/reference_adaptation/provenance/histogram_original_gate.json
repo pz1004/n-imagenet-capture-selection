@@ -1,0 +1,20 @@
+{
+  "n": 50000,
+  "lock_sha256": "e0b299d75a234867269d277f7a9016e558f9087aeb08afb8fae74600eb81aada",
+  "models": {
+    "histogram": {
+      "correct": 23662,
+      "top1_pct": 47.324,
+      "published_original_pct": 47.73,
+      "delta_pp": -0.4059999999999988
+    },
+    "timestamp": {
+      "correct": 22977,
+      "top1_pct": 45.954,
+      "published_original_pct": 45.86,
+      "delta_pp": 0.0940000000000012
+    }
+  },
+  "passed": true,
+  "screen": "Within 1 percentage point of full published Table C.1 reference on both models; a larger difference requires investigation."
+}

@@ -1,0 +1,16 @@
+{
+  "protocol_sha256": "c54855933491319eeb97cafd3e1f81fab3a1466f32b47403d5442bfd668e229b",
+  "release_sha256": {
+    "capture-selection-results-v1.8.0.zip": "1b2c42a26c81e8098a694be1d3651e5bb244c5fee9d4f776f30f188f172065af",
+    "reference-continue-logits-v1.8.0.zip": "625340c85fe4120d007160c6487e9f99a7e8adac12fbb11bda0e9c1d7b0ac0d0",
+    "reference-first-logits-v1.8.0.zip": "984769caf3d45a07e6e2052ff956fdc3d6a1a43486bd27188d0955d8534993f0",
+    "reference-horizontal-logits-v1.8.0.zip": "4c90b6e6373af48442e11a3b14ab0c235be27f60a5854d364cdd036cd1947d2e",
+    "reference-square-logits-v1.8.0.zip": "bdfa75a8f138bd4c0b9fc50c2bdea5450ea6615a4cb2bec13fdbceb82aed44d2"
+  },
+  "policy_sources": 4500,
+  "test_sources": 36000,
+  "class_map": 1000,
+  "replacement_comparisons_verified": 21,
+  "all_seven_request_lists_verified": true,
+  "maximum_logit_to_published_msp_absolute_error": 0.0
+}

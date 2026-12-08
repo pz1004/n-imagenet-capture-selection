@@ -1,0 +1,23 @@
+* text=auto eol=lf
+data/*.csv -text -eol
+tables/*.csv -text -eol
+tables/*.json -text -eol
+data/*.gz binary
+tables/*.npz binary
+provenance/** -text -eol
+extensions/**/*.csv -text -eol whitespace=trailing-space,space-before-tab,cr-at-eol
+extensions/**/*.json -text -eol
+extensions/**/*.gz binary
+extensions/**/*.npy binary
+extensions/**/*.npz binary
+extensions/variant5/PROTOCOL.md -text -eol
+extensions/convnext/PROTOCOL.md -text -eol
+extensions/reference_continuation/PROTOCOL.md -text -eol
+extensions/square_budgets/PROTOCOL.md -text -eol
+extensions/convnext_continuation/PROTOCOL.md -text -eol
+extensions/window_placement/PROTOCOL.md -text -eol
+extensions/reference_adaptation/**/*.pt binary
+extensions/reference_adaptation/PROTOCOL.md -text -eol
+extensions/reference_adaptation/STATISTICAL_PROTOCOL.md -text -eol
+extensions/reference_fusion/PROTOCOL.md -text -eol
+extensions/strong_reference/PROTOCOL.md -text -eol

@@ -1,0 +1,341 @@
+{
+  "window_draw_columns": [
+    "all.prefix_requests.prefix_outcomes",
+    "all.prefix_requests.hash_outcomes",
+    "all.hash_requests.prefix_outcomes",
+    "all.hash_requests.hash_outcomes",
+    "all.hash_minus_prefix_outcomes_on_prefix_requests",
+    "all.hash_minus_prefix_outcomes_on_hash_requests",
+    "all.hash_minus_prefix_requests_on_prefix_outcomes",
+    "all.hash_minus_prefix_requests_on_hash_outcomes",
+    "all.diagonal_change",
+    "common_full.prefix_requests.prefix_outcomes",
+    "common_full.prefix_requests.hash_outcomes",
+    "common_full.hash_requests.prefix_outcomes",
+    "common_full.hash_requests.hash_outcomes",
+    "common_full.hash_minus_prefix_outcomes_on_prefix_requests",
+    "common_full.hash_minus_prefix_outcomes_on_hash_requests",
+    "common_full.hash_minus_prefix_requests_on_prefix_outcomes",
+    "common_full.hash_minus_prefix_requests_on_hash_outcomes",
+    "common_full.diagonal_change"
+  ],
+  "margin_draw_columns": [
+    "histogram.margin_minus_msp",
+    "convnext.margin_minus_msp"
+  ],
+  "draws_per_design": 2000,
+  "requests": 10800,
+  "shared_requests": 6145,
+  "window_counts": {
+    "all": {
+      "n": 36000,
+      "cells": {
+        "prefix_requests.prefix_outcomes": {
+          "requested": 10800,
+          "square_only_correct": 1133,
+          "continue_only_correct": 1155
+        },
+        "prefix_requests.hash_outcomes": {
+          "requested": 10800,
+          "square_only_correct": 1073,
+          "continue_only_correct": 1096
+        },
+        "hash_requests.prefix_outcomes": {
+          "requested": 10800,
+          "square_only_correct": 1212,
+          "continue_only_correct": 1056
+        },
+        "hash_requests.hash_outcomes": {
+          "requested": 10800,
+          "square_only_correct": 1190,
+          "continue_only_correct": 886
+        }
+      }
+    },
+    "common_full": {
+      "n": 24212,
+      "cells": {
+        "prefix_requests.prefix_outcomes": {
+          "requested": 7317,
+          "square_only_correct": 788,
+          "continue_only_correct": 766
+        },
+        "prefix_requests.hash_outcomes": {
+          "requested": 7317,
+          "square_only_correct": 729,
+          "continue_only_correct": 750
+        },
+        "hash_requests.prefix_outcomes": {
+          "requested": 7314,
+          "square_only_correct": 869,
+          "continue_only_correct": 703
+        },
+        "hash_requests.hash_outcomes": {
+          "requested": 7314,
+          "square_only_correct": 751,
+          "continue_only_correct": 649
+        }
+      }
+    }
+  },
+  "score_counts": {
+    "histogram": {
+      "margin": {
+        "requests": 10800,
+        "corrections": 1534,
+        "losses": 881
+      },
+      "msp": {
+        "requests": 10800,
+        "corrections": 1379,
+        "losses": 798
+      },
+      "entropy": {
+        "requests": 10800,
+        "corrections": 1232,
+        "losses": 831
+      }
+    },
+    "convnext": {
+      "margin": {
+        "requests": 10800,
+        "corrections": 1583,
+        "losses": 997
+      },
+      "msp": {
+        "requests": 10800,
+        "corrections": 1514,
+        "losses": 913
+      },
+      "entropy": {
+        "requests": 10800,
+        "corrections": 1345,
+        "losses": 826
+      }
+    }
+  },
+  "window_contrasts": {
+    "all.prefix_requests.prefix_outcomes": {
+      "estimate_pp": -0.06111111111111111,
+      "within_class_ci95": [
+        -0.3055555555555556,
+        0.18333333333333332
+      ],
+      "whole_class_ci95": [
+        -0.4305555555555556,
+        0.3527777777777778
+      ]
+    },
+    "all.prefix_requests.hash_outcomes": {
+      "estimate_pp": -0.06388888888888888,
+      "within_class_ci95": [
+        -0.31118055555555557,
+        0.17784722222222185
+      ],
+      "whole_class_ci95": [
+        -0.425,
+        0.2638888888888889
+      ]
+    },
+    "all.hash_requests.prefix_outcomes": {
+      "estimate_pp": 0.43333333333333335,
+      "within_class_ci95": [
+        0.1971527777777778,
+        0.6889583333333329
+      ],
+      "whole_class_ci95": [
+        0.06659722222222222,
+        0.8194444444444444
+      ]
+    },
+    "all.hash_requests.hash_outcomes": {
+      "estimate_pp": 0.8444444444444444,
+      "within_class_ci95": [
+        0.5916666666666667,
+        1.0917361111111106
+      ],
+      "whole_class_ci95": [
+        0.49722222222222223,
+        1.1583333333333334
+      ]
+    },
+    "all.hash_minus_prefix_outcomes_on_prefix_requests": {
+      "estimate_pp": -0.002777777777777775,
+      "within_class_ci95": [
+        -0.32499999999999996,
+        0.29444444444444445
+      ],
+      "whole_class_ci95": [
+        -0.38062500000000005,
+        0.3361805555555552
+      ]
+    },
+    "all.hash_minus_prefix_outcomes_on_hash_requests": {
+      "estimate_pp": 0.4111111111111111,
+      "within_class_ci95": [
+        0.08333333333333337,
+        0.7167361111111107
+      ],
+      "whole_class_ci95": [
+        0.033263888888888885,
+        0.7611111111111111
+      ]
+    },
+    "all.hash_minus_prefix_requests_on_prefix_outcomes": {
+      "estimate_pp": 0.49444444444444446,
+      "within_class_ci95": [
+        0.23881944444444445,
+        0.75
+      ],
+      "whole_class_ci95": [
+        0.23881944444444445,
+        0.7528472222222219
+      ]
+    },
+    "all.hash_minus_prefix_requests_on_hash_outcomes": {
+      "estimate_pp": 0.9083333333333333,
+      "within_class_ci95": [
+        0.65,
+        1.1500694444444441
+      ],
+      "whole_class_ci95": [
+        0.6444444444444445,
+        1.1666666666666667
+      ]
+    },
+    "all.diagonal_change": {
+      "estimate_pp": 0.9055555555555556,
+      "within_class_ci95": [
+        0.5833333333333334,
+        1.2277777777777779
+      ],
+      "whole_class_ci95": [
+        0.5054166666666666,
+        1.277847222222222
+      ]
+    },
+    "common_full.prefix_requests.prefix_outcomes": {
+      "estimate_pp": 0.09086403436312572,
+      "within_class_ci95": [
+        -0.2071446263192512,
+        0.3923362281643696
+      ],
+      "whole_class_ci95": [
+        -0.33491155397520705,
+        0.5453070030013447
+      ]
+    },
+    "common_full.prefix_requests.hash_outcomes": {
+      "estimate_pp": -0.08673385098298364,
+      "within_class_ci95": [
+        -0.39028999189279695,
+        0.21085369077491298
+      ],
+      "whole_class_ci95": [
+        -0.4608467653350055,
+        0.30273510561211947
+      ]
+    },
+    "common_full.hash_requests.prefix_outcomes": {
+      "estimate_pp": 0.685610441103585,
+      "within_class_ci95": [
+        0.37752368714806744,
+        1.0021866497096288
+      ],
+      "whole_class_ci95": [
+        0.2696339689911776,
+        1.1259591387434322
+      ]
+    },
+    "common_full.hash_requests.hash_outcomes": {
+      "estimate_pp": 0.421278704774492,
+      "within_class_ci95": [
+        0.11136317504046803,
+        0.7301673690202853
+      ],
+      "whole_class_ci95": [
+        0.020787525918701952,
+        0.797628608717343
+      ]
+    },
+    "common_full.hash_minus_prefix_outcomes_on_prefix_requests": {
+      "estimate_pp": -0.17759788534610937,
+      "within_class_ci95": [
+        -0.5559317036254102,
+        0.20246687383921028
+      ],
+      "whole_class_ci95": [
+        -0.5982664680304758,
+        0.22610389366693712
+      ]
+    },
+    "common_full.hash_minus_prefix_outcomes_on_hash_requests": {
+      "estimate_pp": -0.26433173632909307,
+      "within_class_ci95": [
+        -0.6412961732677719,
+        0.10722313201993768
+      ],
+      "whole_class_ci95": [
+        -0.6857755797454924,
+        0.15805706010879764
+      ]
+    },
+    "common_full.hash_minus_prefix_requests_on_prefix_outcomes": {
+      "estimate_pp": 0.5947464067404593,
+      "within_class_ci95": [
+        0.27993561647300286,
+        0.921012012215688
+      ],
+      "whole_class_ci95": [
+        0.277541489327989,
+        0.9232707909038727
+      ]
+    },
+    "common_full.hash_minus_prefix_requests_on_hash_outcomes": {
+      "estimate_pp": 0.5080125557574756,
+      "within_class_ci95": [
+        0.216092678687482,
+        0.78807882757675
+      ],
+      "whole_class_ci95": [
+        0.19939479963408796,
+        0.8108867481322811
+      ]
+    },
+    "common_full.diagonal_change": {
+      "estimate_pp": 0.33041467041136624,
+      "within_class_ci95": [
+        -0.06214029831754308,
+        0.754467473467198
+      ],
+      "whole_class_ci95": [
+        -0.1196673236121723,
+        0.7573745186152635
+      ]
+    }
+  },
+  "margin_minus_msp": {
+    "histogram.margin_minus_msp": {
+      "estimate_pp": 0.2,
+      "within_class_ci95": [
+        0.019444444444444445,
+        0.36944444444444446
+      ],
+      "whole_class_ci95": [
+        0.002777777777777778,
+        0.37777777777777777
+      ]
+    },
+    "convnext.margin_minus_msp": {
+      "estimate_pp": -0.041666666666666664,
+      "within_class_ci95": [
+        -0.16944444444444445,
+        0.09729166666666629
+      ],
+      "whole_class_ci95": [
+        -0.18055555555555555,
+        0.11388888888888889
+      ]
+    }
+  }
+}

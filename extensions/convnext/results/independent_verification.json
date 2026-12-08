@@ -1,0 +1,37 @@
+{
+  "verified_utc": "2026-11-30T07:05:51.868461+00:00",
+  "verified_rows": {
+    "original": 50000,
+    "vertical": 45000,
+    "square": 45000
+  },
+  "original_correct": 26163,
+  "checks": [
+    "Reference ground truth, frozen study split, 1,000 output labels; all logit argmax and float64 maximum softmax values to 1e-14 absolute error",
+    "All raw lengths, first and last event times and hash-derived crop indices matched earlier study records",
+    "Independent stable confidence sort, request-list hash and all per-source decisions; paired correction and loss counts under directed and expected uniform policies",
+    "For each paired bootstrap draw, sorted source multiplicities by fixed score order, limited the total number of selected copies to the quota (including partial boundary multiplicities), and recomputed all seven metrics and percentile limits."
+  ],
+  "distinct_heldout_vertical_confidences": 36000,
+  "requests": 10800,
+  "tested_source_pairs": 36000,
+  "verified_bootstrap_draws_per_design": 2000,
+  "maximum_draw_discrepancy_pp": {
+    "within": 1.4210854715202004e-14,
+    "whole_class": 1.4210854715202004e-14
+  },
+  "contrast_and_intervals": {
+    "estimate": 2.048611111111111,
+    "within_ci95": [
+      1.8297083333333333,
+      2.2611666666666665
+    ],
+    "whole_class_ci95": [
+      1.802201388888889,
+      2.2975
+    ]
+  },
+  "raw_audit_sha256": "3fede2cbebf4c605df3a7e255749c1249a805d081e2323cfb729c1b036eea902",
+  "mask_sha256": "3d0891421ca17b7298a1b1b0224517c3ac5cd6b9bbe62bc474b19c18911c0a09",
+  "analysis_results_sha256": "4122dbce1930cd9228576750b9ebd04fa2c07720d0e0553230b71b2926acd778"
+}

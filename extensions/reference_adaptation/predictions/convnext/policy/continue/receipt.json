@@ -1,0 +1,47 @@
+{
+  "started": "2026-11-30T15:43:16.930764+00:00",
+  "completed": "2026-11-30T15:43:53.767245+00:00",
+  "n": 4500,
+  "mode": "continue",
+  "input_archive_sha256": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11",
+  "label_map_sha256": "8e51451f7d596d33b4a6d06de7c91a2493efff1b6feb75d4f745a0c7499dd346",
+  "protocol_sha256": "451a3049262e73b6d1f60b291b020700e18948012c7bf469b2c555d5171873ab",
+  "code_sha256": "0a95608a9d661b941d83b4b7d4e0904216c78582ab9b2bae420cc023003e5847",
+  "model_sha256": "675d87cb751fb5ee00b7f5f5a1653ead89d99bd2df5cf08eb1070ae74bbe3102",
+  "upstream_parity": [
+    {
+      "source_id": "n03297495/ILSVRC2012_val_00039493",
+      "start": 30000,
+      "stop": 60000,
+      "input_max_abs": 0.0,
+      "upstream_logit_max_abs": 0.003757953643798828,
+      "predicted_class": 550,
+      "matching_hash_window_logit_max_abs": 0.0027098655700683594
+    },
+    {
+      "source_id": "n01860187/ILSVRC2012_val_00033823",
+      "start": 30000,
+      "stop": 60000,
+      "input_max_abs": 0.0,
+      "upstream_logit_max_abs": 0.004872322082519531,
+      "predicted_class": 100,
+      "matching_hash_window_logit_max_abs": 0.0031256675720214844
+    },
+    {
+      "source_id": "n15075141/ILSVRC2012_val_00006953",
+      "start": 30000,
+      "stop": 60000,
+      "input_max_abs": 0.0,
+      "upstream_logit_max_abs": 0.003268003463745117,
+      "predicted_class": 478,
+      "matching_hash_window_logit_max_abs": 0.0026733875274658203
+    }
+  ],
+  "batch": 32,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "torch": "2.11.0+cu128",
+  "files": {
+    "predictions.csv.gz": "27a89469fd7c4720f6ceb314091ee82795e7ae7d9f9a0f268db1003783d54623",
+    "logits_s0.npy": "7dd3360ba4685e840a71713b57c95180003f7d7da28b2e6fbeb5158702464bdc"
+  }
+}

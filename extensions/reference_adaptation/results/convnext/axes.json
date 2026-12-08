@@ -1,0 +1,26 @@
+{
+  "state": [
+    "convnext"
+  ],
+  "metric": [
+    "directed",
+    "uniform",
+    "directed_minus_uniform",
+    "released_list",
+    "common_complete",
+    "cal_uniform",
+    "cal_directed",
+    "uniform_error",
+    "directed_error"
+  ],
+  "alternative": [
+    "horizontal",
+    "square"
+  ],
+  "draw_axes": [
+    "draw",
+    "state",
+    "metric",
+    "alternative"
+  ]
+}

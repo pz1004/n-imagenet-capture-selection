@@ -1,0 +1,84 @@
+{
+  "fusion": {
+    "models": {
+      "R34-Hist": {
+        "replacement_points": -0.06111111111111111,
+        "averaging_points": 0.18888888888888888,
+        "averaging_increment_points": 0.25,
+        "paired_whole_class_interval_points": [
+          0.0777777777777778,
+          0.41666666666666663
+        ]
+      },
+      "ConvNeXt-DiST": {
+        "replacement_points": 0.18888888888888888,
+        "averaging_points": 0.3388888888888889,
+        "averaging_increment_points": 0.15000000000000002,
+        "paired_whole_class_interval_points": [
+          -0.027777777777777735,
+          0.3222222222222222
+        ]
+      },
+      "EventCLIP": {
+        "replacement_points": -0.058333333333333334,
+        "averaging_points": 0.09166666666666666,
+        "averaging_increment_points": 0.15,
+        "paired_whole_class_interval_points": [
+          -0.030625,
+          0.3194444444444445
+        ]
+      }
+    },
+    "released_comparisons": 63,
+    "same_sign": 61,
+    "exceptions": [
+      {
+        "model": "R34-Hist",
+        "budget": "30k",
+        "start": "V",
+        "action": "S",
+        "comparator": "C"
+      },
+      {
+        "model": "EventCLIP",
+        "budget": "30k",
+        "start": "V",
+        "action": "S",
+        "comparator": "C"
+      }
+    ]
+  },
+  "ncaltech": {
+    "test_photographs": 1742,
+    "requests": 523,
+    "additional_nominal_elapsed_ms": 175,
+    "continuation_events_median": 14851.0,
+    "third_events_median": 1530.0,
+    "fewer_events_third": 523,
+    "corrections": 34,
+    "losses": 73,
+    "replacement_points": -2.2388059701492535,
+    "whole_class_reranked_interval_points": [
+      -3.352867541115539,
+      -0.905970622430548
+    ],
+    "contrasts_including_zero": 7,
+    "total_contrasts": 8
+  },
+  "cnx_horizontal_to_vertical_gradient": {
+    "panel": {
+      "high_minus_low_per_100_requests": 2.2685076868660254,
+      "whole_class_reranked_interval": [
+        -0.17229429594620704,
+        4.770496785417343
+      ]
+    },
+    "long640": {
+      "high_minus_low_per_100_requests": 2.568550701027508,
+      "whole_class_reranked_interval": [
+        0.10634174244996901,
+        4.96446393345868
+      ]
+    }
+  }
+}

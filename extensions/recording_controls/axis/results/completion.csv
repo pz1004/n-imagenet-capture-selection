@@ -1,0 +1,7 @@
+start,window,cohort,directed_histogram,directed_convnext,directed_eventclip
+vertical,events30000,35818,10747,10749,10751
+vertical,time11442,36000,10800,10800,10800
+vertical,time20000,36000,10800,10800,10800
+horizontal,events30000,35797,10755,10745,10742
+horizontal,time11442,36000,10800,10800,10800
+horizontal,time20000,36000,10800,10800,10800

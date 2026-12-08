@@ -1,0 +1,60 @@
+{
+  "condition": "square",
+  "rows": 36000,
+  "short_prefix_supplements": 37,
+  "sha256": {
+    "continue/eventclip/logits.npy": "e4d4d6e0b9b7a696bdfdfd25c1f64ba5f71e7cb8c4996f3038672d257dd45e7c",
+    "continue/eventclip/predictions.csv": "44b5e192ccdb4885aba2e6001f671a5361b3b83aaedabb65d00435963ff4015a",
+    "continue/histogram/logits.npy": "141f4e5b5dc250297b8fda1fe3213960e700b500ff8ac10d32da8e6df2398985",
+    "continue/histogram/predictions.csv": "ddd25681c3d6720c9ba31c0836093a3bc99a93a1cadb85ec7e5cb9460e486401",
+    "continue/convnext/logits.npy": "4b3c3d70962f3086668b2b77a764967be5d901fb9689a3840a57fdbec324220d",
+    "continue/convnext/predictions.csv": "4d6cae62c765f1bc7abf5858db1ad4688ed4a085b25db4da13333000febfd45f",
+    "short_prefix/eventclip/logits.npy": "83eca716f26de4e41546b3d96ce23a80402f16b5786924ba343b2b798a09c919",
+    "short_prefix/eventclip/predictions.csv": "347deea602d5e9a96180d0a1337d9b3c1321f9d6e6fbdb67376587d535743962",
+    "short_prefix/histogram/logits.npy": "f3f72a67d900066fd28d04607f923c9f1459c2c7c17b80bbbea70ad1e7af33a6",
+    "short_prefix/histogram/predictions.csv": "a233b0e3e473f2d207516ee3f742b5d0fc577663f4e33bb99a73633dd2206cf2",
+    "short_prefix/convnext/logits.npy": "abbba5ae429db86265288356c72b01c50f12c9401b2bae15e544b23727959dd2",
+    "short_prefix/convnext/predictions.csv": "46e2e93090a13c422b13c1e73e896bdcfcb621221f29f069fbbc2b6aff7fcc91"
+  },
+  "started": "2026-12-01T14:46:50.643315+00:00",
+  "finished": "2026-12-01T14:49:20.207504+00:00",
+  "parity": [
+    {
+      "source_id": "n04204238/ILSVRC2012_val_00048927",
+      "exact_continuation_tensors": true,
+      "original_prefix_logit_max_abs": [
+        0.003285735845565796,
+        0.0024576187133789062,
+        0.04028129577636719
+      ]
+    },
+    {
+      "source_id": "n04204238/ILSVRC2012_val_00027294",
+      "exact_continuation_tensors": true,
+      "original_prefix_logit_max_abs": [
+        0.004667997360229492,
+        0.0029621124267578125,
+        0.047924041748046875
+      ]
+    },
+    {
+      "source_id": "n04204238/ILSVRC2012_val_00015859",
+      "exact_continuation_tensors": true,
+      "original_prefix_logit_max_abs": [
+        0.004574298858642578,
+        0.0024504661560058594,
+        0.022333145141601562
+      ]
+    },
+    {
+      "source_id": "n04204238/ILSVRC2012_val_00009203",
+      "exact_continuation_tensors": true,
+      "original_prefix_logit_max_abs": [
+        0.00371551513671875,
+        0.0032935142517089844,
+        0.01959228515625
+      ]
+    }
+  ],
+  "protocol_sha256": "77267491259df115129a6a137f6bc853f8eceed5b9d39c26d93539a693da57db"
+}

@@ -1,0 +1,283 @@
+{
+  "started": "2026-12-02T14:03:57.126151+00:00",
+  "inputs": {
+    "split_manifest.csv": "97543b377f4e606bd7984767e6e5436fe509a8585f5f556f68e7a481f965bb01",
+    "class_map.csv": "8e51451f7d596d33b4a6d06de7c91a2493efff1b6feb75d4f745a0c7499dd346",
+    "extracted_val_mode_6.zip": "329e56d14bc43667705b6a36177ef0bb1c0a9c4d4af18d81b1f075c858947f11",
+    "extracted_val_mode_3.zip": "fb10f2db81f4a9ae0147997bb51e6625786d437363173744607c7cca7fdf3615"
+  },
+  "controls": {
+    "11442": {
+      "n": 36000,
+      "both_valid": 36000,
+      "different_counts": 35999,
+      "not_both_complete": 0,
+      "thinned": {
+        "continue": 25979,
+        "square": 10020
+      },
+      "under_30k": {
+        "first": 18120,
+        "continue": 15989,
+        "square": 26952
+      },
+      "equal_30k": {
+        "first": 4,
+        "continue": 2,
+        "square": 4
+      }
+    },
+    "20000": {
+      "n": 36000,
+      "both_valid": 35998,
+      "different_counts": 35996,
+      "not_both_complete": 2,
+      "thinned": {
+        "continue": 26433,
+        "square": 9563
+      },
+      "under_30k": {
+        "first": 1952,
+        "continue": 1599,
+        "square": 1756
+      },
+      "equal_30k": {
+        "first": 0,
+        "continue": 1,
+        "square": 0
+      }
+    }
+  },
+  "features": [
+    {
+      "id": "n02977058/ILSVRC2012_val_00028409",
+      "arm": "first",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n02977058/ILSVRC2012_val_00028409",
+      "arm": "continue",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n02105056/ILSVRC2012_val_00028966",
+      "arm": "first",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n02105056/ILSVRC2012_val_00028966",
+      "arm": "continue",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n04270147/ILSVRC2012_val_00024034",
+      "arm": "first",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n04270147/ILSVRC2012_val_00024034",
+      "arm": "continue",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n03584829/ILSVRC2012_val_00044371",
+      "arm": "first",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n03584829/ILSVRC2012_val_00044371",
+      "arm": "continue",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n03240683/ILSVRC2012_val_00037868",
+      "arm": "first",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n03240683/ILSVRC2012_val_00037868",
+      "arm": "continue",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n04458633/ILSVRC2012_val_00010203",
+      "arm": "first",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n04458633/ILSVRC2012_val_00010203",
+      "arm": "continue",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n02100583/ILSVRC2012_val_00040257",
+      "arm": "first",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n02100583/ILSVRC2012_val_00040257",
+      "arm": "continue",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n01945685/ILSVRC2012_val_00008468",
+      "arm": "first",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n01945685/ILSVRC2012_val_00008468",
+      "arm": "continue",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n02977058/ILSVRC2012_val_00028409",
+      "arm": "square",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n02105056/ILSVRC2012_val_00028966",
+      "arm": "square",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n04270147/ILSVRC2012_val_00024034",
+      "arm": "square",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n03584829/ILSVRC2012_val_00044371",
+      "arm": "square",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n03240683/ILSVRC2012_val_00037868",
+      "arm": "square",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n04458633/ILSVRC2012_val_00010203",
+      "arm": "square",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n02100583/ILSVRC2012_val_00040257",
+      "arm": "square",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "n01945685/ILSVRC2012_val_00008468",
+      "arm": "square",
+      "max_feature_error": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "adaptation": {
+    "count": 4500,
+    "overlap_with_test": 0,
+    "source_order_sha256": "b1c0d76ca30bd8fe19008d52331f4ba52b4f1cfc657f9eb6bfb734972bdacd20"
+  },
+  "checkpoint_sha256": {
+    "histogram": "be0191be61aa77b0ecee98147a0a8212279d9a259f5c0e5b4926a9a573d520c6",
+    "convnext": "675d87cb751fb5ee00b7f5f5a1653ead89d99bd2df5cf08eb1070ae74bbe3102",
+    "eventclip": "e6cf3567c299703cf59cea39163b0ef9d1018300eec718cd92d57fc1aa393ebb",
+    "clip": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "timestamp": "8ed1e57df046a8a824317314c19a4a9d21ee91694eff9a5ae93cd818a27a8ca4",
+    "r34dist": "d02ae5621e9a5b03ecce6e4cfef877e745e1edf8a57c541879a059b83fa5c41d"
+  },
+  "finished": "2026-12-02T14:07:22.166214+00:00"
+}

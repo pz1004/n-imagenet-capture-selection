@@ -1,0 +1,93 @@
+{
+  "rows": [
+    {
+      "window": "events",
+      "budget": 60000,
+      "model": "histogram",
+      "allocation": "directed",
+      "rule": "replacement",
+      "point_pp": 0.275,
+      "whole_lo": -0.008333333333333333,
+      "whole_hi": 0.5389583333333329,
+      "first_accuracy": 22.602777777777778,
+      "square_complete_requested": 10728,
+      "continue_complete_requested": 7526,
+      "per_requested_pp": 0.9166666666666667
+    },
+    {
+      "window": "events",
+      "budget": 60000,
+      "model": "histogram",
+      "allocation": "directed",
+      "rule": "averaging",
+      "point_pp": 0.37777777777777777,
+      "whole_lo": 0.125,
+      "whole_hi": 0.6195138888888885,
+      "first_accuracy": 22.602777777777778,
+      "square_complete_requested": 10728,
+      "continue_complete_requested": 7526,
+      "per_requested_pp": 1.2592592592592593
+    },
+    {
+      "window": "events",
+      "budget": 60000,
+      "model": "histogram",
+      "allocation": "random",
+      "rule": "replacement",
+      "point_pp": -0.5908333333333333,
+      "whole_lo": -0.9058958333333333,
+      "whole_hi": -0.29075000000000045,
+      "first_accuracy": 22.602777777777778,
+      "square_complete_requested": 10728,
+      "continue_complete_requested": 7526,
+      "per_requested_pp": -1.9694444444444446
+    },
+    {
+      "window": "events",
+      "budget": 60000,
+      "model": "histogram",
+      "allocation": "random",
+      "rule": "averaging",
+      "point_pp": 0.2325,
+      "whole_lo": 0.07,
+      "whole_hi": 0.39666666666666667,
+      "first_accuracy": 22.602777777777778,
+      "square_complete_requested": 10728,
+      "continue_complete_requested": 7526,
+      "per_requested_pp": 0.775
+    }
+  ],
+  "timing": {
+    "continue": {
+      "complete_all": 24681,
+      "complete_directed": 7526,
+      "mean_events_observed_all": 55139.88488888889,
+      "median_events_observed_all": 60000.0,
+      "mean_events_directed": 55343.311203703706,
+      "mean_observed_span_directed_ms": 21.52995962962963,
+      "n_multiview": 0
+    },
+    "square": {
+      "complete_all": 35766,
+      "complete_directed": 10728,
+      "mean_events_observed_all": 59899.21225,
+      "median_events_observed_all": 60000.0,
+      "mean_events_directed": 59876.49462962963,
+      "mean_observed_span_directed_ms": 27.129112777777777,
+      "n_multiview": 0
+    },
+    "first": {
+      "complete_all": 35616,
+      "complete_directed": 10689,
+      "mean_events_observed_all": 59789.68358333333,
+      "median_events_observed_all": 60000.0,
+      "mean_events_directed": 59796.936203703706,
+      "mean_observed_span_directed_ms": 23.71690509259259,
+      "n_multiview": 0
+    }
+  },
+  "bootstrap_seed": 2026113002,
+  "n": 36000,
+  "quota": 10800,
+  "bootstrap_draws": 2000
+}
